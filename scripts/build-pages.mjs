@@ -7,7 +7,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { HOME, PAGES, PUBLIC_PAGES } from "./pages.mjs";
-import { SITE, absolute, pagePath, markdownPath, inlineLinks } from "./site.mjs";
+import { SITE, absolute, pagePath, markdownPath, inlineLinks, plainText } from "./site.mjs";
 import { generatedAiFiles } from "./ai-pages.mjs";
 import { ROOT, computeVersion, localModules, stamp } from "./stamp-version.mjs";
 import { renderArticle } from "./article-page.mjs";
@@ -25,7 +25,7 @@ function faqJsonLd(faq) {
   const data = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faq.map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })),
+    mainEntity: faq.map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text: plainText(text) } })),
   };
   return `<script type="application/ld+json">\n${JSON.stringify(data, null, 2)}\n  </script>`;
 }
@@ -33,7 +33,7 @@ function faqJsonLd(faq) {
 function faqSection(faq) {
   const items = faq.map(([question, answer]) => `    <details>
       <summary>${escapeHtml(question)}</summary>
-      <p class="answer">${escapeHtml(answer)}</p>
+      <p class="answer">${inlineLinks(escapeHtml(answer))}</p>
     </details>`).join("\n");
   return `<section class="faq" id="faq" aria-labelledby="faq-title">
     <h2 id="faq-title">Avant d’appuyer sur lecture</h2>
@@ -62,7 +62,7 @@ function guideSection(guide) {
 ${guide.steps.map((step) => `      <li>${escapeHtml(step)}</li>`).join("\n")}
     </ol>
     <h3>${escapeHtml(guide.whyTitle)}</h3>
-    <p>${escapeHtml(guide.why)}</p>
+    <p>${inlineLinks(escapeHtml(guide.why))}</p>
     <p class="manual-link"><a href="#mode-emploi">Consulter le mode d’emploi</a></p>
   </section>`;
 }

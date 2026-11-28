@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { HOME, PAGES, PUBLIC_PAGES } from "../../scripts/pages.mjs";
-import { SITE, SEARCH_BOTS, TRAINING_BOTS, BLOCKED_BOTS, EXCLUDED_PATHS, absolute, pagePath, markdownPath } from "../../scripts/site.mjs";
+import { SITE, SEARCH_BOTS, TRAINING_BOTS, BLOCKED_BOTS, EXCLUDED_PATHS, absolute, pagePath, markdownPath, plainText } from "../../scripts/site.mjs";
 import { generatedAiFiles, listMarkdownRoutes, renderMarkdown, renderRobots, escapeMarkdown } from "../../scripts/ai-pages.mjs";
 import { renderPage } from "../../scripts/build-pages.mjs";
 import { ROOT } from "../../scripts/stamp-version.mjs";
@@ -73,7 +73,7 @@ test("le même contenu source alimente le Markdown, le recueil et les données s
       assert.equal(article.dateModified, page.updated);
       assert.ok(!ld.some(data => data["@type"] === "FAQPage"));
     } else {
-    assert.deepEqual(ld.find((data) => data["@type"] === "FAQPage").mainEntity.map((q) => [q.name, q.acceptedAnswer.text]), page.faq);
+    assert.deepEqual(ld.find((data) => data["@type"] === "FAQPage").mainEntity.map((q) => [q.name, q.acceptedAnswer.text]), page.faq.map(([question, answer]) => [question, plainText(answer)]));
     const website = ld.find((data) => data["@type"] === "WebSite");
     assert.equal(website.name, SITE.name);
     assert.equal(website.url, SITE.url);

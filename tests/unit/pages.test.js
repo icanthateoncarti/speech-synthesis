@@ -94,10 +94,10 @@ test("liens dans les phrases : un vrai <a> vers une page publique, texte brut da
   const paths = new Set(PUBLIC_PAGES.map(pagePath));
   const linkPattern = /\[([^\]]+)\]\((\/[^)]*)\)/g;
   let count = 0;
-  for (const page of PUBLIC_PAGES.filter(page => page.slug)) {
-    // Seuls les paragraphes des guides et les réponses du mode d'emploi savent afficher un lien.
-    const linkable = page.kind === "article" ? page.sections.flatMap(s => s.paragraphs) : (page.manual ?? []).map(([, text]) => text);
-    const other = page.kind === "article" ? [page.title, page.description, page.intro, page.premise, ...page.sections.map(s => s.title)] : [page.title, page.description, ...page.guide.steps, page.guide.why, ...page.faq.flat(), ...(page.manual ?? []).map(([title]) => title)];
+  for (const page of PUBLIC_PAGES) {
+    // Seuls les paragraphes des guides, le « pourquoi », les réponses de la FAQ et du mode d'emploi savent afficher un lien.
+    const linkable = page.kind === "article" ? page.sections.flatMap(s => s.paragraphs) : [page.guide.why, ...page.faq.map(([, text]) => text), ...(page.manual ?? []).map(([, text]) => text)];
+    const other = page.kind === "article" ? [page.title, page.description, page.intro, page.premise, ...page.sections.map(s => s.title)] : [page.title, page.description, ...page.guide.steps, ...page.faq.map(([question]) => question), ...(page.manual ?? []).map(([title]) => title)];
     for (const text of other) assert.ok(!linkPattern.test(text), `lien non rendu ici : ${text}`), linkPattern.lastIndex = 0;
     const html = page.kind === "article" ? renderArticle(page, "test") : renderPage(home, page);
     const markdown = renderMarkdown(page, "2026-11-26");
@@ -108,5 +108,5 @@ test("liens dans les phrases : un vrai <a> vers une page publique, texte brut da
       assert.ok(!html.includes(source) && !markdown.includes(`](${href})`), `${page.slug} : syntaxe visible`);
     }
   }
-  assert.ok(count >= 3);
+  assert.ok(count >= 8);
 });

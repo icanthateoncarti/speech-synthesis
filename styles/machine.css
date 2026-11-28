@@ -553,7 +553,7 @@ html.zoomed { overflow: hidden; }
 
 /* Les gestes détaillés restent dans une rubrique distincte de la FAQ. */
 .guide .manual-link { margin-top: 16px; }
-.manual-link a { color: #1d4fd8; text-underline-offset: 3px; }
+.manual-link a, .faq .answer a, .manual .answer a, .guide p a { color: #1d4fd8; text-underline-offset: 3px; }
 .manual-link a:focus-visible { outline: 3px solid #1d4fd8; outline-offset: 3px; }
 .manual summary { font-weight: 600; }
 .manual { scroll-margin-top: 24px; }

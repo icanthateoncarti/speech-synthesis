@@ -288,7 +288,7 @@ export const HOME = {
       "Appuie sur PARLE pour écouter, ou télécharge le MP3 pour réviser en marchant, dans les transports ou quand tu sors."
     ],
     "whyTitle": "Ton cours, sans résumé automatique",
-    "why": "La radio lit le texte de ton cours sans le résumer : les explications et les exemples restent dans la lecture. Un long cours peut donc donner un long audio ; pour cibler tes révisions, sélectionne des passages dans PAGES avant de télécharger le MP3. C’est gratuit et sans compte, et tes documents restent sur ton appareil."
+    "why": "La radio lit le texte de ton cours [sans le résumer](/cours-en-podcast/) : les explications et les exemples restent dans la lecture. Un long cours peut donc donner un long audio ; [pour cibler tes révisions](/blocus-reviser-en-ecoutant/), sélectionne des passages dans PAGES avant de télécharger le MP3. C’est gratuit et sans compte, et tes documents restent sur ton appareil."
   },
   "faq": [
     [
@@ -297,11 +297,11 @@ export const HOME = {
     ],
     [
       "Est-ce utile si je suis dys ?",
-      "Oui. La radio a été créée par un étudiant dys pour réviser en écoutant ses cours. Elle lit à voix haute ton PDF ou ton PowerPoint, à la vitesse que tu choisis, pour t’éviter de déchiffrer de longs textes. Elle ne remplace pas un accompagnement ni des aménagements."
+      "Oui. La radio a été créée par un étudiant dys pour réviser en écoutant ses cours. Elle lit à voix haute ton PDF ou ton PowerPoint, à la vitesse que tu choisis, pour t’éviter de [déchiffrer de longs textes](/outil-lecture-dyslexie/). Elle ne remplace pas un accompagnement ni des aménagements."
     ],
     [
       "Est-ce que mon cours est résumé ?",
-      "Non. La radio lit le texte extrait de ton document, sans le résumer ni le reformuler : un long cours peut donc donner plusieurs heures d’audio. Tu peux choisir les passages à écouter et retirer les répétitions."
+      "Non. La radio lit le texte extrait de ton document, sans le résumer ni le reformuler : un long cours peut donc donner [plusieurs heures d’audio](/temps-lecture-voix-haute/). Tu peux [choisir les passages à écouter](/reviser-veille-examen/) et retirer les répétitions."
     ],
     [
       "Mon document reste-t-il privé ?",
