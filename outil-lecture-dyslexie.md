@@ -3,7 +3,7 @@
 > Dyslexique ? speechsynthe.si lit ton PDF ou PowerPoint à voix haute et surligne le mot lu, de 0,7× à 1,5×, avec export MP3. Et ce qu’il ne fait pas.
 
 Canonical: https://speechsynthe.si/outil-lecture-dyslexie/
-Last updated: 2026-11-28
+Last updated: 2026-11-30
 
 Tu es dyslexique, tu es dans le supérieur, et ton cours tient en quatre-vingts pages de PDF. Le lire, c’est déchiffrer ligne après ligne et arriver au bout fatigué, sans être sûr d’avoir tout compris. speechsynthe.si lit ce PDF ou ce PowerPoint à voix haute, gratuitement et sans compte. La radio a été créée par un étudiant dys pour réviser en écoutant. Cette page dit ce qu’elle fait pour un lecteur dys, et surtout ce qu’elle ne fait pas.
 
@@ -67,6 +67,7 @@ Garde le PDF sous les yeux pour les tableaux, les schémas et les formules : ent
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant de partir.
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots.
 - [Écouter ses cours pour réviser](https://speechsynthe.si/ecouter-ses-cours/) : la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3.
+- [Réviser avec un TDAH](https://speechsynthe.si/reviser-avec-un-tdah/) : si ta difficulté est surtout de rester attentif : des blocs courts à écouter, puis un test.
 
 [Écouter mon cours](https://speechsynthe.si/)
 

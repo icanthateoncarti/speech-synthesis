@@ -3,7 +3,7 @@
 > Pendant le blocus, tout ne se révise pas à l’oral. Quels cours écouter, à quel moment, à quelle vitesse, et ce qui doit rester sur papier.
 
 Canonical: https://speechsynthe.si/blocus-reviser-en-ecoutant/
-Last updated: 2026-11-28
+Last updated: 2026-11-30
 
 Le blocus commence, tu as six cours à revoir et quelques semaines devant toi. Relire chaque syllabus deux fois ne tiendra pas dans le planning, et tu te demandes si tu pourrais en écouter une partie, dans le bus ou en marchant. C’est possible : speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais tout ne se révise pas bien à l’oreille. Ce guide t’aide à trier tes cours, à placer l’écoute au bon moment du blocus, et à vérifier qu’elle sert à quelque chose.
 
@@ -90,6 +90,7 @@ Utilisée pour ce qu’elle sait faire, elle libère du temps de bureau : chaque
 - [Transformer son cours en podcast](https://speechsynthe.si/cours-en-podcast/) : un MP3 par chapitre, et pourquoi un cours lu n’est pas un résumé.
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant le trajet.
 - [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : ce qui vaut encore la peine d’être écouté la veille, et un MP3 prêt pour le trajet du matin.
+- [Réviser avec un TDAH](https://speechsynthe.si/reviser-avec-un-tdah/) : découper un cours en blocs courts à écouter en marchant, puis se tester.
 
 [Écouter mon cours](https://speechsynthe.si/)
 

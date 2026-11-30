@@ -584,7 +584,7 @@ export const ARTICLES = [{
   navLabel: "Dyslexie",
   description: "Dyslexique ? speechsynthe.si lit ton PDF ou PowerPoint à voix haute et surligne le mot lu, de 0,7× à 1,5×, avec export MP3. Et ce qu’il ne fait pas.",
   published: "2026-11-21",
-  updated: "2026-11-21",
+  updated: "2026-11-30",
   tocTitle: "Dans cette page",
   intro: "Tu es dyslexique, tu es dans le supérieur, et ton cours tient en quatre-vingts pages de PDF. Le lire, c’est déchiffrer ligne après ligne et arriver au bout fatigué, sans être sûr d’avoir tout compris. speechsynthe.si lit ce PDF ou ce PowerPoint à voix haute, gratuitement et sans compte. La radio a été créée par un étudiant dys pour réviser en écoutant. Cette page dit ce qu’elle fait pour un lecteur dys, et surtout ce qu’elle ne fait pas.",
   premise: "La radio n’est pas un logiciel de compensation complet. Elle ne change pas la police de ton document, ne colore pas les syllabes et ne résume rien. Elle fait une seule chose : elle lit le texte de ton cours, mot pour mot, et surligne à l’écran le mot qu’elle prononce. Si c’est ce dont tu as besoin pour avancer dans un syllabus, elle peut t’aider. Si tu as surtout besoin d’un affichage adapté, il te faudra un autre outil à côté.",
@@ -593,7 +593,8 @@ export const ARTICLES = [{
     { href: "/pdf-scanne-a-voix-haute/", label: "PDF scanné à voix haute", text: "faire reconnaître le texte d’un cours photocopié, et le relire avant d’écouter." },
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant de partir." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots." },
-    { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3." }
+    { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3." },
+    { href: "/reviser-avec-un-tdah/", label: "Réviser avec un TDAH", text: "si ta difficulté est surtout de rester attentif : des blocs courts à écouter, puis un test." }
   ],
   sources: [
     { href: "https://www.ffdys.com/actualites/rentree-litteraire-2021-comment-rendre-la-lecture-accessible/", label: "FFDys, « Rentrée littéraire 2021 : comment rendre la lecture accessible ? »", text: "Corine Niget, 6 septembre 2021, propos de Laetitia Branciard, vice-présidente de la FFDys." },
@@ -656,7 +657,7 @@ export const ARTICLES = [{
   navLabel: "Blocus",
   description: "Pendant le blocus, tout ne se révise pas à l’oral. Quels cours écouter, à quel moment, à quelle vitesse, et ce qui doit rester sur papier.",
   published: "2026-11-23",
-  updated: "2026-11-25",
+  updated: "2026-11-30",
   tocTitle: "Dans cette page",
   intro: "Le blocus commence, tu as six cours à revoir et quelques semaines devant toi. Relire chaque syllabus deux fois ne tiendra pas dans le planning, et tu te demandes si tu pourrais en écouter une partie, dans le bus ou en marchant. C’est possible : speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais tout ne se révise pas bien à l’oreille. Ce guide t’aide à trier tes cours, à placer l’écoute au bon moment du blocus, et à vérifier qu’elle sert à quelque chose.",
   premise: "Écouter son cours, c’est le repasser, pas le tester. La recherche sur les techniques de révision montre que relire aide moins que se tester. Ce guide utilise donc l’écoute pour sortir une partie des relectures du bureau, et garde l’essentiel du blocus pour les questions, la récitation et les exercices.",
@@ -665,7 +666,8 @@ export const ARTICLES = [{
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots." },
     { href: "/cours-en-podcast/", label: "Transformer son cours en podcast", text: "un MP3 par chapitre, et pourquoi un cours lu n’est pas un résumé." },
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant le trajet." },
-    { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "ce qui vaut encore la peine d’être écouté la veille, et un MP3 prêt pour le trajet du matin." }
+    { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "ce qui vaut encore la peine d’être écouté la veille, et un MP3 prêt pour le trajet du matin." },
+    { href: "/reviser-avec-un-tdah/", label: "Réviser avec un TDAH", text: "découper un cours en blocs courts à écouter en marchant, puis se tester." }
   ],
   sources: [
     { href: "https://doi.org/10.1177/1529100612453266", label: "Dunlosky, Rawson, Marsh, Nathan et Willingham (2013)", text: "« Improving Students’ Learning With Effective Learning Techniques », Psychological Science in the Public Interest." },
@@ -818,6 +820,80 @@ export const ARTICLES = [{
         "Elle ne vérifie pas que tu sais : seul le test le fait. Et pour un exercice, l’écouter ne t’apprend pas à le résoudre.",
         "La radio lit ton cours tel qu’il est écrit. Elle ne le résume pas, n’explique pas ce qui manque et ne décrit pas les schémas. Elle ne synchronise pas non plus tes cours entre ton ordinateur et ton téléphone : prépare le MP3 sur l’appareil que tu emporteras, ou, depuis le menu ⋯, utilise PARTAGER pour ouvrir le texte sur ton téléphone avec un lien valable 7 jours.",
         "Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée de syllabus en fond sonore, et une vraie nuit de sommeil."
+      ]
+    }
+  ]
+}, {
+  kind: "article",
+  slug: "reviser-avec-un-tdah",
+  title: "Réviser avec un TDAH : écouter ses cours, puis se tester",
+  h1: "Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester",
+  navLabel: "TDAH",
+  description: "Rester assis à lire est difficile ? Découper un cours en blocs audio, écouter en marchant, puis se tester : ce qui peut aider, et les limites.",
+  published: "2026-11-30",
+  updated: "2026-11-30",
+  tocTitle: "Dans cette page",
+  intro: "Tu as un TDAH, ou tu te reconnais dans la description, et ton cours t’attend en PDF. Souvent, le problème n’est pas de le comprendre : c’est de rester assis devant, de démarrer, puis de tenir sans décrocher au bout de deux paragraphes. Écouter ce cours pourrait-il t’aider ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qu’on sait de l’écoute pour des étudiants avec un trouble de l’attention, comment découper un cours en petits blocs, et ce que la radio ne fera pas pour toi.",
+  premise: "Ce guide ne parle ni de diagnostic ni de traitement : pour cela, adresse-toi à un professionnel de santé. Il ne promet pas non plus que l’écoute marche mieux que la lecture. Il propose une façon pratique de réviser par petits blocs, en suivant le texte des yeux puis en bougeant, avec un moment de test après chaque bloc, et il dit franchement ce qu’on ne sait pas.",
+  related: [
+    { href: "/blocus-reviser-en-ecoutant/", label: "Réviser son blocus en écoutant ses cours", text: "trier ses cours en trois piles, et le test de deux minutes après chaque écoute." },
+    { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant de sortir." },
+    { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, pour savoir combien de mots tiennent dans un bloc." },
+    { href: "/outil-lecture-dyslexie/", label: "Outil de lecture dyslexie", text: "si ta difficulté est surtout de déchiffrer le texte, plutôt que d’y rester attentif." },
+    { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3." }
+  ],
+  sources: [
+    { href: "https://www.tdah.be/tda-h/tda-h-definition", label: "TDA/H Belgique, « TDA/H : définition »", text: "page consultée le 30 novembre 2026." },
+    { href: "https://www.has-sante.fr/jcms/p_3302480/fr/trouble-du-neurodeveloppement/-tdah-reperage-diagnostic-et-prise-en-charge-des-adultes-note-de-cadrage", label: "Haute Autorité de santé, « TDAH : repérage, diagnostic et prise en charge des adultes », note de cadrage", text: "validée le 17 novembre 2021." },
+    { href: "https://doi.org/10.1007/s11881-002-0015-8", label: "Hecker, Burns, Katz, Elkind et Elkind (2002)", text: "« Benefits of assistive reading software for students with attention disorders », Annals of Dyslexia ; résumé lu dans la notice ERIC EJ657416." },
+    { href: "https://uclouvain.be/fr/peps/formulaire-de-premiere-demande-de-statut-peps-htm", label: "UCLouvain, « Formulaire de 1ère demande de statut PEPS-HTM 26-27 »", text: "page consultée le 30 novembre 2026." }
+  ],
+  sections: [
+    {
+      id: "attention", title: "1. Pas un manque de concentration : une gestion de l’attention",
+      paragraphs: [
+        "La Haute Autorité de santé décrit le TDAH de l’adulte comme « l’association de symptômes d’inattention, d’hyperactivité et/ou d’impulsivité ». L’association belge TDA/H Belgique précise un point souvent mal compris : « les personnes atteintes de TDAH ne sont pas incapables de se concentrer. C’est la gestion de leurs ressources attentionnelles qui est problématique. »",
+        "Devant un syllabus, cela peut donner trois difficultés distinctes : se mettre au travail, rester assis, et ne pas suivre la première distraction venue. Une méthode qui demande deux heures de lecture immobile les cumule toutes. Ce guide essaie plutôt de rendre chaque étape plus petite : un bloc de quelques minutes, écouté puis vérifié.",
+        "Si ta difficulté est surtout de déchiffrer les mots, et pas de rester attentif, le [guide sur la dyslexie](/outil-lecture-dyslexie/) répond mieux à ta situation."
+      ]
+    },
+    {
+      id: "etude", title: "2. Ce qu’on sait de l’écoute avec un trouble de l’attention",
+      paragraphs: [
+        "Les études sont rares. La seule que nous avons trouvée qui porte directement sur des étudiants avec un trouble de l’attention date de 2002 (Hecker et collègues). Elle a suivi 20 étudiants du supérieur qui lisaient leurs textes avec un logiciel d’aide à la lecture, qui lit le texte à voix haute. D’après son résumé, le logiciel leur a permis d’être plus attentifs à leur lecture, d’être moins distraits, de lire avec moins de stress et pendant plus longtemps. En revanche, il n’a pas changé leur compréhension.",
+        "C’est une petite étude, ancienne, faite avec un autre logiciel que le nôtre. Les étudiants y lisaient leurs textes avec l’outil ; elle ne dit rien d’une écoute en marchant, sans regarder le texte. Nous en tirons un usage prudent : pour une première écoute, suis le texte des yeux pendant que la radio le lit. Pendant la lecture, l’écran surligne le mot prononcé, ce qui aide à savoir où en est la voix quand ton attention revient.",
+        "Écouter sans regarder, en marchant ou dans le bus, sert plutôt à repasser un bloc que tu as déjà travaillé. Le risque, c’est que l’audio devienne un bruit de fond : la voix continue pendant que ton esprit est ailleurs. C’est pourquoi chaque bloc se termine par un test."
+      ]
+    },
+    {
+      id: "blocs", title: "3. Découpe ton cours en blocs courts",
+      paragraphs: [
+        "Choisis d’abord ce qui s’écoute : les passages rédigés et les définitions, pas les formules, les tableaux ni les schémas, que la radio ne décrit pas. Le [tri en trois piles du guide blocus](/blocus-reviser-en-ecoutant/) t’aide à répartir tout un cours. Pour un premier essai, ne prends pas un chapitre entier : une seule notion, quelques paragraphes.",
+        "Ouvre speechsynthe.si et glisse ton PDF ou ton PowerPoint (.pptx) sur la radio. Avec un PDF au texte sélectionnable, ouvre PAGES, touche ou clique le premier mot du passage puis le dernier, et touche « Revenir à la radio » : elle ne lira plus que ce passage. Appuie sur MP3 : le fichier ne contient que ce bloc. Tous les MP3 portent le même nom, renomme-le. Pour le bloc suivant, rouvre PAGES, touche « Effacer les marques » et marque le passage suivant ; sinon, les marques s’additionnent.",
+        "Avec un PowerPoint, chaque diapo devient un chapitre, que tu retrouves dans le menu des chapitres pendant l’écoute, et les diapos masquées sont sautées. Le MP3 d’un PowerPoint contient toutes ses diapos : pour un bloc plus court, appuie sur EFFACE, puis colle le texte de quelques diapos dans la radio.",
+        "Combien de texte par bloc ? Dans nos mesures, la voix Jessica lit environ 188 mots par minute à vitesse normale. Un bloc de 500 mots, environ une page de cours rédigé, dure donc un peu moins de trois minutes. Commence court, et allonge si tu tiens. La vitesse se règle de 0,7× à 1,5× : plus vite pour ce que tu connais déjà, plus lentement pour un passage dense."
+      ]
+    },
+    {
+      id: "bouger", title: "4. Écouter en bougeant",
+      paragraphs: [
+        "Une fois le bloc écouté une première fois en suivant le texte, le MP3 te permet de le repasser debout : en marchant, dans le bus, entre deux cours. Il s’écoute sans connexion dans ton lecteur audio habituel, sans avoir à regarder l’écran. Si les notifications te coupent, active le mode Ne pas déranger de ton téléphone pendant le bloc.",
+        "Dès quelques paragraphes, si l’audio n’est pas encore prêt, la radio peut proposer MP3 RAPIDE, avec une voix proche : ton texte est alors envoyé à Microsoft Azure. « Sur mon appareil » le garde chez toi. Tes cours ne se synchronisent pas entre ton ordinateur et ton téléphone : prépare les MP3 sur l’appareil que tu emportes."
+      ]
+    },
+    {
+      id: "decrocher", title: "5. Quand tu décroches, et après chaque bloc",
+      paragraphs: [
+        "Décrocher en route n’est pas un échec, c’est prévisible. Dans la radio, plutôt que de chercher où tu en étais, écris « reviens 3 phrases en arrière » dans COMMANDES, ou touche « ↶ 30 s ». Si tu dois t’interrompre, enregistre le cours dans MES COURS, depuis le menu ⋯ : la radio garde ta position sur ce navigateur, et tu reprends là où tu t’étais arrêté.",
+        "À la fin de chaque bloc, arrête l’audio et redis à voix haute, ou écris, ce que tu viens d’entendre, puis vérifie dans ton cours ce qui manque. C’est ce test qui t’apprend si le bloc est passé, ou si tu as décroché sans t’en rendre compte. Le guide blocus détaille ce test de deux minutes. Si un bloc ne revient toujours pas, reprends-le sur papier, en schéma ou en questions."
+      ]
+    },
+    {
+      id: "limites", title: "Aménagements, et ce que la radio ne fait pas",
+      paragraphs: [
+        "Dans les établissements belges, un TDAH peut ouvrir droit à des aménagements pour les examens. À l’UCLouvain, par exemple, la demande de statut PEPS demande une « attestation pour les troubles de l’attention, avec ou sans hyperactivité (TDAH), à faire compléter par un neurologue ». Pour l’année 2026-2027, la date limite des premières demandes était le 15 octobre 2026, et le dépôt rouvre du 15 janvier au 1er mars 2027. Chaque établissement a ses propres règles : renseigne-toi tôt auprès du service d’accompagnement de ton école ou de ton université.",
+        "La radio lit, et c’est tout. Elle n’a ni minuteur, ni rappels, ni planning, ne résume pas ton cours et ne te pose pas de questions. Elle n’est ni un diagnostic, ni un soin, ni un aménagement. Elle ne lit pas les .docx (enregistre-les en PDF), un ancien fichier .ppt doit d’abord être enregistré en .pptx, et elle ne lit pas les notes du présentateur.",
+        "Ce qu’elle peut t’apporter tient en peu de choses : une autre porte d’entrée dans un cours, par blocs de quelques minutes, le texte sous les yeux la première fois, puis dans les oreilles en bougeant, avec un test à la fin de chacun."
       ]
     }
   ]
