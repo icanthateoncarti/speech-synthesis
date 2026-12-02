@@ -3,7 +3,7 @@
 > La veille d’un examen, tout ne s’écoute pas. Les passages à réécouter, ceux à laisser sur papier, et un MP3 prêt pour le trajet du matin.
 
 Canonical: https://speechsynthe.si/reviser-veille-examen/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Ton examen est demain. Tu ne vas pas relire tout le syllabus ce soir, et tu te demandes ce que tu pourrais encore écouter : pendant le repas, dans le bus demain matin, dans la file devant l’auditoire. speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais la veille, le temps est compté et tout ne vaut pas la peine d’être écouté. Ce guide t’aide à choisir les quelques passages qui méritent encore ton oreille, à les préparer en quelques minutes, et à garder le reste de la soirée pour ce qui compte davantage.
 
@@ -63,7 +63,7 @@ Elle ne vérifie pas que tu sais : seul le test le fait. Et pour un exercice, l�
 
 La radio lit ton cours tel qu’il est écrit. Elle ne le résume pas, n’explique pas ce qui manque et ne décrit pas les schémas. Elle ne synchronise pas non plus tes cours entre ton ordinateur et ton téléphone : prépare le MP3 sur l’appareil que tu emporteras, ou, depuis le menu ⋯, utilise PARTAGER pour ouvrir le texte sur ton téléphone avec un lien valable 7 jours.
 
-Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée de syllabus en fond sonore, et une vraie nuit de sommeil.
+Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée de syllabus en fond sonore, et une vraie nuit de sommeil, sans cours dans les oreilles.
 
 ## Sources
 
@@ -75,6 +75,7 @@ Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée d
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots.
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant de partir.
 - [Écouter ses cours pour réviser](https://speechsynthe.si/ecouter-ses-cours/) : la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3, avec un cours d’exemple.
+- [Apprendre en dormant ?](https://speechsynthe.si/apprendre-en-dormant/) : pourquoi un cours écouté la nuit ne remplace pas la révision du soir.
 
 [Écouter mon cours](https://speechsynthe.si/)
 

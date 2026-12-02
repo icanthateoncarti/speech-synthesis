@@ -3,7 +3,7 @@
 > Rester assis à lire est difficile ? Découper un cours en blocs audio, écouter en marchant, puis se tester : ce qui peut aider, et les limites.
 
 Canonical: https://speechsynthe.si/reviser-avec-un-tdah/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Tu as un TDAH, ou tu te reconnais dans la description, et ton cours t’attend en PDF. Souvent, le problème n’est pas de le comprendre : c’est de rester assis devant, de démarrer, puis de tenir sans décrocher au bout de deux paragraphes. Écouter ce cours pourrait-il t’aider ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qu’on sait de l’écoute pour des étudiants avec un trouble de l’attention, comment découper un cours en petits blocs, et ce que la radio ne fera pas pour toi.
 

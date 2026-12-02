@@ -3,7 +3,7 @@
 > Donne une voix à tes vidéos : écris ton script, écoute le résultat et télécharge le MP3. Deux voix par langue, en français et en anglais. Gratuit, sans compte.
 
 Canonical: https://speechsynthe.si/voix-off/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 ## Exemples de textes
 
@@ -80,3 +80,4 @@ Importe le MP3 dans ton logiciel de montage comme une piste audio. Ajuste sa pos
 - [Réviser son blocus en écoutant ses cours : quoi écouter, et quand](https://speechsynthe.si/blocus-reviser-en-ecoutant/)
 - [Réviser la veille d’un examen : ce qui vaut encore la peine d’être écouté](https://speechsynthe.si/reviser-veille-examen/)
 - [Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester](https://speechsynthe.si/reviser-avec-un-tdah/)
+- [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)

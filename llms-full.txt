@@ -2,7 +2,7 @@
 
 > Du texte en audio pour réviser : écoute tes cours sans résumé et garde le MP3 pour sortir. Synthèse vocale gratuite en français et en anglais, sans compte.
 
-Generated: 2026-11-30
+Generated: 2026-12-02
 
 ---
 <!-- source: https://speechsynthe.si/ -->
@@ -11,7 +11,7 @@ Generated: 2026-11-30
 > Du texte en audio pour réviser : écoute tes cours sans résumé et garde le MP3 pour sortir. Synthèse vocale gratuite en français et en anglais, sans compte.
 
 Canonical: https://speechsynthe.si/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 ## Révise tes cours en les écoutant
 
@@ -102,6 +102,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 - [Réviser son blocus en écoutant ses cours : quoi écouter, et quand](https://speechsynthe.si/blocus-reviser-en-ecoutant/)
 - [Réviser la veille d’un examen : ce qui vaut encore la peine d’être écouté](https://speechsynthe.si/reviser-veille-examen/)
 - [Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester](https://speechsynthe.si/reviser-avec-un-tdah/)
+- [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 
 ---
 <!-- source: https://speechsynthe.si/pdf-en-audio/ -->
@@ -110,7 +111,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 > Écoute tes cours PDF ou PowerPoint sans résumé, en français ou en anglais. Télécharge le MP3 pour réviser en sortant. Gratuit et sans compte.
 
 Canonical: https://speechsynthe.si/pdf-en-audio/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 ## Glisse ton cours. Écoute-le en sortant.
 
@@ -201,6 +202,7 @@ Marque un chapitre « À lire » dans PAGES, choisis la voix et la vitesse, puis
 - [Réviser son blocus en écoutant ses cours : quoi écouter, et quand](https://speechsynthe.si/blocus-reviser-en-ecoutant/)
 - [Réviser la veille d’un examen : ce qui vaut encore la peine d’être écouté](https://speechsynthe.si/reviser-veille-examen/)
 - [Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester](https://speechsynthe.si/reviser-avec-un-tdah/)
+- [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 
 ---
 <!-- source: https://speechsynthe.si/text-to-speech/ -->
@@ -209,7 +211,7 @@ Marque un chapitre « À lire » dans PAGES, choisis la voix et la vitesse, puis
 > Transforme ton texte en voix : colle-le, choisis une voix et écoute ou télécharge le MP3. Synthèse vocale gratuite en français et en anglais, sans compte.
 
 Canonical: https://speechsynthe.si/text-to-speech/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 ## Colle ton texte. Écoute la suite.
 
@@ -280,6 +282,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 - [Réviser son blocus en écoutant ses cours : quoi écouter, et quand](https://speechsynthe.si/blocus-reviser-en-ecoutant/)
 - [Réviser la veille d’un examen : ce qui vaut encore la peine d’être écouté](https://speechsynthe.si/reviser-veille-examen/)
 - [Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester](https://speechsynthe.si/reviser-avec-un-tdah/)
+- [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 
 ---
 <!-- source: https://speechsynthe.si/voix-off/ -->
@@ -288,7 +291,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 > Donne une voix à tes vidéos : écris ton script, écoute le résultat et télécharge le MP3. Deux voix par langue, en français et en anglais. Gratuit, sans compte.
 
 Canonical: https://speechsynthe.si/voix-off/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 ## Exemples de textes
 
@@ -365,6 +368,7 @@ Importe le MP3 dans ton logiciel de montage comme une piste audio. Ajuste sa pos
 - [Réviser son blocus en écoutant ses cours : quoi écouter, et quand](https://speechsynthe.si/blocus-reviser-en-ecoutant/)
 - [Réviser la veille d’un examen : ce qui vaut encore la peine d’être écouté](https://speechsynthe.si/reviser-veille-examen/)
 - [Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester](https://speechsynthe.si/reviser-avec-un-tdah/)
+- [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 
 ---
 <!-- source: https://speechsynthe.si/message-repondeur/ -->
@@ -373,7 +377,7 @@ Importe le MP3 dans ton logiciel de montage comme une piste audio. Ajuste sa pos
 > Prépare ton message de répondeur sans t’enregistrer : adapte un exemple, choisis une voix et télécharge le MP3. Gratuit et sans compte.
 
 Canonical: https://speechsynthe.si/message-repondeur/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 ## Exemples de textes
 
@@ -458,6 +462,7 @@ Choisis la voix et la vitesse, puis appuie sur MP3. Garde l’onglet ouvert pend
 - [Réviser son blocus en écoutant ses cours : quoi écouter, et quand](https://speechsynthe.si/blocus-reviser-en-ecoutant/)
 - [Réviser la veille d’un examen : ce qui vaut encore la peine d’être écouté](https://speechsynthe.si/reviser-veille-examen/)
 - [Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester](https://speechsynthe.si/reviser-avec-un-tdah/)
+- [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 
 ---
 <!-- source: https://speechsynthe.si/ecouter-ses-cours/ -->
@@ -466,7 +471,7 @@ Choisis la voix et la vitesse, puis appuie sur MP3. Garde l’onglet ouvert pend
 > Un cours à réviser dans le train ou en marchant ? Prépare ton PDF ou PowerPoint, retire les répétitions et emporte le MP3. Exemple et captures à l’appui.
 
 Canonical: https://speechsynthe.si/ecouter-ses-cours/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Tu as un cours de vingt pages à revoir et un trajet devant toi. Avec speechsynthe.si, tu peux transformer le texte de ton PDF ou PowerPoint en audio, puis télécharger le MP3 pour l’écouter sans connexion. C’est gratuit et sans compte.
 
@@ -549,7 +554,7 @@ Les documents sont traités dans ton navigateur. Si tu choisis PARTAGER, une cop
 > Transforme les diapos de ton cours PowerPoint (.pptx) en MP3 à écouter hors ligne, une diapo par chapitre. Ce que la voix lit, ce qu’elle laisse de côté.
 
 Canonical: https://speechsynthe.si/powerpoint-en-mp3/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Ton prof a déposé son cours en PowerPoint et tu voudrais le réviser dans le bus ou en marchant. Avec speechsynthe.si, tu importes le fichier .pptx, la radio lit le texte de tes diapos et tu télécharges le MP3. C’est gratuit, sans compte, et ta présentation est lue sur ton appareil.
 
@@ -633,7 +638,7 @@ Dans les deux cas, l’audio sert mieux la révision si tu l’écoutes par peti
 > Ton cours PDF lu à voix haute sur ton téléphone, sans installer d’application : choisis les pages du doigt, écoute, puis garde le MP3 pour le trajet.
 
 Canonical: https://speechsynthe.si/pdf-voix-haute-telephone/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Ton cours est un PDF sur ton téléphone et tu préférerais l’écouter plutôt que de le relire sur un petit écran. Pas besoin d’installer une application : speechsynthe.si s’ouvre dans le navigateur. Tu importes le PDF, la radio le lit à voix haute, et tu peux télécharger le MP3. C’est gratuit et sans compte.
 
@@ -715,7 +720,7 @@ Tes documents restent sur ton appareil. Si tu appuies sur PARTAGER, une copie ch
 > Polycopié passé au scanner ou photos de pages : fais reconnaître le texte sur ton appareil, corrige-le, puis écoute ton cours ou garde le MP3.
 
 Canonical: https://speechsynthe.si/pdf-scanne-a-voix-haute/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Ton cours est un polycopié passé au scanner, ou une série de photos de pages réunies en PDF. Tu l’ouvres pour l’écouter et rien ne se passe : il n’y a pas de texte, seulement des images. Avec speechsynthe.si, tu peux faire reconnaître ce texte dans ton navigateur, le relire, puis l’écouter ou le télécharger en MP3. C’est gratuit et sans compte.
 
@@ -796,7 +801,7 @@ Enfin, la reconnaissance ne fonctionne que sur les PDF. Si ton PowerPoint est fa
 > Mesuré sur un cours de 669 mots : 188 mots par minute avec la voix Jessica, 175 avec Tom. Durées de 1 000 à 10 000 mots et effet de la vitesse.
 
 Canonical: https://speechsynthe.si/temps-lecture-voix-haute/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Avant de transformer un cours en audio, une question revient : combien de temps va durer l’écoute ? Nous avons mesuré la réponse avec les deux voix de synthèse françaises de speechsynthe.si, sur un texte de cours écrit pour l’occasion. Cette page donne les chiffres obtenus, la méthode, et une table pour estimer la durée de ton propre cours.
 
@@ -905,7 +910,7 @@ Ils ne disent rien de ce que tu retiens. Une heure d’écoute n’équivaut pas
 > Un « podcast » de cours peut être un dialogue d’IA qui résume, ou ton cours lu mot pour mot. Comment faire le second, gratuitement, un MP3 par chapitre.
 
 Canonical: https://speechsynthe.si/cours-en-podcast/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Tu voudrais réviser ton cours en l’écoutant, comme un podcast, dans le train ou en marchant. En cherchant comment le transformer, tu tombes surtout sur des outils d’intelligence artificielle qui fabriquent une émission à deux voix à partir de ton PDF. C’est une possibilité. Il en existe une autre : faire lire ton cours tel qu’il est écrit, et l’emporter en MP3. Ce guide explique la différence, puis montre comment faire la seconde avec speechsynthe.si, gratuitement et sans compte.
 
@@ -1000,7 +1005,7 @@ Rien n’empêche de combiner les deux formats. Un podcast généré peut t’ai
 > Un texte ou un cours en anglais à écouter ? Quand la radio prend une voix anglaise, pourquoi une phrase seule reste en français, et le cas du cours mixte.
 
 Canonical: https://speechsynthe.si/texte-anglais-voix-haute/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Tu as un article en anglais à préparer, un chapitre de ton syllabus rédigé en anglais ou un texte à lire pour ton cours de langue. Tu voudrais l’entendre lu à voix haute, avec une prononciation anglaise et pas un anglais prononcé à la française. Avec speechsynthe.si, c’est gratuit et sans compte : tu colles le texte, et la radio choisit seule une voix anglaise. Ce guide explique quand elle le fait, et les cas où elle reste en français.
 
@@ -1081,7 +1086,7 @@ Une voix de synthèse peut aussi mal prononcer un nom propre, un sigle ou un mot
 > Dyslexique ? speechsynthe.si lit ton PDF ou PowerPoint à voix haute et surligne le mot lu, de 0,7× à 1,5×, avec export MP3. Et ce qu’il ne fait pas.
 
 Canonical: https://speechsynthe.si/outil-lecture-dyslexie/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Tu es dyslexique, tu es dans le supérieur, et ton cours tient en quatre-vingts pages de PDF. Le lire, c’est déchiffrer ligne après ligne et arriver au bout fatigué, sans être sûr d’avoir tout compris. speechsynthe.si lit ce PDF ou ce PowerPoint à voix haute, gratuitement et sans compte. La radio a été créée par un étudiant dys pour réviser en écoutant. Cette page dit ce qu’elle fait pour un lecteur dys, et surtout ce qu’elle ne fait pas.
 
@@ -1158,7 +1163,7 @@ Garde le PDF sous les yeux pour les tableaux, les schémas et les formules : ent
 > Pendant le blocus, tout ne se révise pas à l’oral. Quels cours écouter, à quel moment, à quelle vitesse, et ce qui doit rester sur papier.
 
 Canonical: https://speechsynthe.si/blocus-reviser-en-ecoutant/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Le blocus commence, tu as six cours à revoir et quelques semaines devant toi. Relire chaque syllabus deux fois ne tiendra pas dans le planning, et tu te demandes si tu pourrais en écouter une partie, dans le bus ou en marchant. C’est possible : speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais tout ne se révise pas bien à l’oreille. Ce guide t’aide à trier tes cours, à placer l’écoute au bon moment du blocus, et à vérifier qu’elle sert à quelque chose.
 
@@ -1246,6 +1251,7 @@ Utilisée pour ce qu’elle sait faire, elle libère du temps de bureau : chaque
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant le trajet.
 - [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : ce qui vaut encore la peine d’être écouté la veille, et un MP3 prêt pour le trajet du matin.
 - [Réviser avec un TDAH](https://speechsynthe.si/reviser-avec-un-tdah/) : découper un cours en blocs courts à écouter en marchant, puis se tester.
+- [Apprendre en dormant ?](https://speechsynthe.si/apprendre-en-dormant/) : ce que dit la recherche sur les cours écoutés la nuit, et pourquoi réviser avant de dormir.
 
 [Écouter mon cours](https://speechsynthe.si/)
 
@@ -1258,7 +1264,7 @@ Utilisée pour ce qu’elle sait faire, elle libère du temps de bureau : chaque
 > La veille d’un examen, tout ne s’écoute pas. Les passages à réécouter, ceux à laisser sur papier, et un MP3 prêt pour le trajet du matin.
 
 Canonical: https://speechsynthe.si/reviser-veille-examen/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Ton examen est demain. Tu ne vas pas relire tout le syllabus ce soir, et tu te demandes ce que tu pourrais encore écouter : pendant le repas, dans le bus demain matin, dans la file devant l’auditoire. speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais la veille, le temps est compté et tout ne vaut pas la peine d’être écouté. Ce guide t’aide à choisir les quelques passages qui méritent encore ton oreille, à les préparer en quelques minutes, et à garder le reste de la soirée pour ce qui compte davantage.
 
@@ -1318,7 +1324,7 @@ Elle ne vérifie pas que tu sais : seul le test le fait. Et pour un exercice, l�
 
 La radio lit ton cours tel qu’il est écrit. Elle ne le résume pas, n’explique pas ce qui manque et ne décrit pas les schémas. Elle ne synchronise pas non plus tes cours entre ton ordinateur et ton téléphone : prépare le MP3 sur l’appareil que tu emporteras, ou, depuis le menu ⋯, utilise PARTAGER pour ouvrir le texte sur ton téléphone avec un lien valable 7 jours.
 
-Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée de syllabus en fond sonore, et une vraie nuit de sommeil.
+Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée de syllabus en fond sonore, et une vraie nuit de sommeil, sans cours dans les oreilles.
 
 ## Sources
 
@@ -1330,6 +1336,7 @@ Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée d
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots.
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant de partir.
 - [Écouter ses cours pour réviser](https://speechsynthe.si/ecouter-ses-cours/) : la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3, avec un cours d’exemple.
+- [Apprendre en dormant ?](https://speechsynthe.si/apprendre-en-dormant/) : pourquoi un cours écouté la nuit ne remplace pas la révision du soir.
 
 [Écouter mon cours](https://speechsynthe.si/)
 
@@ -1342,7 +1349,7 @@ Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée d
 > Rester assis à lire est difficile ? Découper un cours en blocs audio, écouter en marchant, puis se tester : ce qui peut aider, et les limites.
 
 Canonical: https://speechsynthe.si/reviser-avec-un-tdah/
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 Tu as un TDAH, ou tu te reconnais dans la description, et ton cours t’attend en PDF. Souvent, le problème n’est pas de le comprendre : c’est de rester assis devant, de démarrer, puis de tenir sans décrocher au bout de deux paragraphes. Écouter ce cours pourrait-il t’aider ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qu’on sait de l’écoute pour des étudiants avec un trouble de l’attention, comment découper un cours en petits blocs, et ce que la radio ne fera pas pour toi.
 
@@ -1408,6 +1415,89 @@ Ce qu’elle peut t’apporter tient en peu de choses : une autre porte d’entr
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, pour savoir combien de mots tiennent dans un bloc.
 - [Outil de lecture dyslexie](https://speechsynthe.si/outil-lecture-dyslexie/) : si ta difficulté est surtout de déchiffrer le texte, plutôt que d’y rester attentif.
 - [Écouter ses cours pour réviser](https://speechsynthe.si/ecouter-ses-cours/) : la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3.
+
+[Écouter mon cours](https://speechsynthe.si/)
+
+[Consulter le mode d’emploi](https://speechsynthe.si/#mode-emploi)
+
+---
+<!-- source: https://speechsynthe.si/apprendre-en-dormant/ -->
+# Apprendre en dormant : peut-on écouter ses cours la nuit ?
+
+> Mettre son cours en audio et dormir avec ? La recherche ne montre pas qu’on retient un cours nouveau en dormant. Ce qui aide : réviser avant, puis dormir.
+
+Canonical: https://speechsynthe.si/apprendre-en-dormant/
+Last updated: 2026-12-02
+
+Le blocus approche, et une idée revient chaque année : mettre son cours en audio, lancer la lecture au moment de se coucher, et le retrouver dans sa tête au réveil. speechsynthe.si transforme tes PDF et tes PowerPoint en MP3, gratuitement et sans compte : la question se pose donc vraiment. Ce guide résume ce que dit la recherche sur l’apprentissage pendant le sommeil, ce qu’elle ne dit pas, et comment placer l’écoute le soir sans y perdre ta nuit.
+
+Réponse courte : nous n’avons trouvé aucune étude qui montre qu’on retient un cours entendu pour la première fois en dormant. Ce qui est bien établi, c’est autre chose : le sommeil aide à garder ce qu’on a appris avant de dormir. Ce guide place donc l’écoute avant la nuit, pas pendant.
+
+## 1. Apprendre en dormant : ce que dit la recherche
+
+L’idée a un nom, l’hypnopédie, et on la teste depuis les années 1940. En 2023, une équipe de chercheurs (Ataei et collègues) a passé en revue 51 articles sur l’apprentissage pendant le sommeil chez l’humain. Leur bilan distingue deux choses. Des formes simples d’apprentissage, comme l’habituation et le conditionnement, semblent possibles pendant le sommeil. Pour un apprentissage plus complexe, comme apprendre une nouvelle langue en dormant, les résultats sont plus partagés.
+
+Leur phrase la plus utile pour un étudiant est la suivante : même quand des mesures du cerveau montrent que le son est traité pendant le sommeil, « les preuves comportementales d’un transfert de nouvelles connaissances vers l’éveil restent non concluantes » (notre traduction). Autrement dit, le cerveau réagit parfois à ce qu’il entend, mais on n’a pas montré qu’on se réveille en sachant quelque chose de nouveau.
+
+Un cours de trente pages, avec ses définitions, ses raisonnements et ses noms propres, est bien plus complexe que ce que ces études ont testé. Aucune de celles que nous avons lues ne fait écouter un cours entier pendant une nuit.
+
+## 2. Ce qui marche : dormir après avoir appris
+
+La recherche sur le sommeil et la mémoire dit pourtant quelque chose de très solide, mais dans l’autre sens. Dans une grande revue publiée en 2013, Björn Rasch et Jan Born écrivent que « plus d’un siècle de recherche a établi que le sommeil favorise la rétention de la mémoire » (notre traduction). Selon le modèle qu’ils décrivent, pendant le sommeil lent profond, le cerveau réactive les souvenirs encodés peu avant, et les intègre à la mémoire à long terme.
+
+Le point qui compte, ce sont les mots « encodés peu avant ». Le sommeil consolide ce que tu as travaillé dans la journée et le soir ; il ne fait pas ce travail à ta place. La dernière séance avant d’aller au lit a donc toute sa valeur, à condition d’être active : écouter un passage, puis le redire sans support.
+
+À l’inverse, rogner sur ta nuit pour réviser une heure de plus revient à te priver de ce moment de consolidation. Pendant le blocus, une nuit complète fait partie de la révision, au même titre que les questions et les exercices du guide blocus.
+
+## 3. Les sons joués pendant le sommeil : une piste de laboratoire
+
+Il existe bien une technique qui ressemble à l’idée de départ : la réactivation ciblée de la mémoire, souvent appelée TMR. Le soir, des participants apprennent une liste de mots ou d’associations, chacune liée à un son. Pendant la nuit, au laboratoire, on leur rejoue doucement une partie de ces sons, puis on compare au réveil ce qu’ils ont retenu.
+
+En 2020, une méta-analyse (Hu et collègues) a rassemblé 91 expériences et 2 004 participants. Elle trouve un effet réel mais modeste (g de Hedges = 0,29) quand les sons sont joués pendant le sommeil lent, et aucun effet, dans leurs analyses, pendant le sommeil paradoxal ni à l’éveil.
+
+Deux différences avec un cours qui tourne toute la nuit. D’abord, les sons rejoués servent de rappel à des choses apprises le soir même : ils ne contiennent pas un savoir nouveau. Ensuite, ils sont joués seulement pendant certaines phases du sommeil, que le laboratoire repère en suivant le sommeil des participants. Un cours nouveau, lu en continu toute la nuit, ne fait ni l’un ni l’autre.
+
+Et même en laboratoire, cela ne marche pas à chaque fois. Dans une étude de 2020 (Wilhelm et collègues), des adolescents de 11 à 13 ans apprenaient du vocabulaire néerlandais le soir, et la moitié des mots leur était rejouée pendant la nuit. Les chercheurs s’attendaient à un effet ; ils n’en ont trouvé aucun sur ce que les adolescents retenaient au réveil, même si, d’après les mesures de leur cerveau, une partie des mots rejoués avait bien été « réactivée » pendant la nuit.
+
+## 4. Ce que la radio fait, et ne fait pas, le soir
+
+La radio n’a pas de minuteur de sommeil. Dans le navigateur, elle lit ton texte jusqu’au bout, puis s’arrête ; elle ne s’arrête pas à une heure choisie et ne relit pas le cours en boucle. Pendant l’écoute dans la radio, garde l’onglet ouvert et, sur téléphone, évite de verrouiller l’écran.
+
+Pour le soir, le MP3 est plus pratique. Importe ton PDF ou ton PowerPoint (.pptx), choisis la voix et la vitesse, puis appuie sur MP3. Avec un PDF au texte sélectionnable, PAGES te laisse d’abord marquer le passage du jour : touche le premier mot, puis le dernier. Une fois téléchargé, le MP3 s’écoute sans connexion dans ton lecteur audio habituel, l’écran éteint. Le guide pour le téléphone détaille ces étapes sur écran tactile.
+
+Combien de texte prévoir ? Dans nos mesures, la voix Jessica lit environ 188 mots par minute à vitesse normale. Dix minutes d’écoute représentent donc environ 1 900 mots, soit environ quatre pages de cours rédigé : une taille raisonnable pour la dernière séance du soir.
+
+Si tu aimes t’endormir avec une voix, choisis un passage que tu connais déjà plutôt qu’un chapitre nouveau, et règle le minuteur d’arrêt de ton téléphone ou de ton lecteur audio s’il en a un. D’après ce qui précède, ne compte pas sur ce moment pour apprendre.
+
+## 5. La méthode qui tient : écouter, se tester, puis dormir
+
+Le soir, choisis un ou deux passages travaillés dans la journée, ceux qui te font encore hésiter. Écoute-les une fois en suivant le texte des yeux : pendant la lecture, la radio surligne le mot prononcé.
+
+Puis arrête l’audio et redis l’essentiel à voix haute, ou écris-le sur une feuille. Vérifie dans ton cours ce qui manque, réécoute seulement ce morceau, et va dormir. C’est ce que tu viens de travailler, et de retrouver de mémoire, que la nuit peut aider à consolider ; pas un chapitre qui joue pendant que tu dors.
+
+Le lendemain matin, le même MP3 sert à repasser le passage dans le bus ou en marchant, avant de te tester encore une fois. La veille d’un examen, le guide de la veille t’aide à choisir les quelques passages qui valent encore une écoute.
+
+## Ce que ce guide ne dit pas
+
+Les études citées portent sur des mots, des associations et des tâches simples, apprises en laboratoire. Elles ne disent rien de précis sur un syllabus de droit ou de biologie, et aucune ne compare une nuit avec un cours en fond sonore à une nuit en silence. Ce guide n’est pas un avis médical : si tu dors mal pendant le blocus, parles-en à un médecin ou au service d’aide de ton école.
+
+La radio lit ton cours tel qu’il est écrit. Elle ne le résume pas, ne décrit pas les schémas et ne lit pas les notes du présentateur d’un PowerPoint. Elle n’a ni minuteur, ni lecture en boucle, ni synchronisation entre ton ordinateur et ton téléphone : prépare le MP3 sur l’appareil que tu garderas près de toi.
+
+Ce que nous te conseillons tient en une phrase : écoute ton cours avant de dormir, teste-toi, et laisse la nuit faire sa part en silence.
+
+## Sources
+
+- [Ataei, Simo, Bergers, Schoch, Axmacher et Dresler (2023)](https://doi.org/10.1016/j.smrv.2023.101852) : « Learning during sleep in humans – A historical review », Sleep Medicine Reviews.
+- [Rasch et Born (2013)](https://doi.org/10.1152/physrev.00032.2012) : « About sleep’s role in memory », Physiological Reviews.
+- [Hu, Cheng, Chiu et Paller (2020)](https://doi.org/10.1037/bul0000223) : « Promoting memory consolidation during sleep: A meta-analysis of targeted memory reactivation », Psychological Bulletin.
+- [Wilhelm, Schreiner, Beck et Rasch (2020)](https://doi.org/10.1038/s41598-020-61183-z) : « No effect of targeted memory reactivation during sleep on retention of vocabulary in adolescents », Scientific Reports.
+
+## À lire aussi
+
+- [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : les quelques passages qui valent encore une écoute, et un MP3 prêt pour le trajet du matin.
+- [Réviser son blocus en écoutant ses cours](https://speechsynthe.si/blocus-reviser-en-ecoutant/) : trier ses cours en trois piles, et le test de deux minutes après chaque écoute.
+- [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots.
+- [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 sur l’appareil que tu emportes.
 
 [Écouter mon cours](https://speechsynthe.si/)
 
