@@ -3,7 +3,7 @@
 > La veille d’un examen, tout ne s’écoute pas. Les passages à réécouter, ceux à laisser sur papier, et un MP3 prêt pour le trajet du matin.
 
 Canonical: https://speechsynthe.si/reviser-veille-examen/
-Last updated: 2026-12-02
+Last updated: 2026-12-07
 
 Ton examen est demain. Tu ne vas pas relire tout le syllabus ce soir, et tu te demandes ce que tu pourrais encore écouter : pendant le repas, dans le bus demain matin, dans la file devant l’auditoire. speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais la veille, le temps est compté et tout ne vaut pas la peine d’être écouté. Ce guide t’aide à choisir les quelques passages qui méritent encore ton oreille, à les préparer en quelques minutes, et à garder le reste de la soirée pour ce qui compte davantage.
 
@@ -76,6 +76,7 @@ Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée d
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant de partir.
 - [Écouter ses cours pour réviser](https://speechsynthe.si/ecouter-ses-cours/) : la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3, avec un cours d’exemple.
 - [Apprendre en dormant ?](https://speechsynthe.si/apprendre-en-dormant/) : pourquoi un cours écouté la nuit ne remplace pas la révision du soir.
+- [Apprendre un cours par cœur](https://speechsynthe.si/apprendre-cours-par-coeur/) : pour les définitions à savoir au mot près : écouter, réciter, vérifier.
 
 [Écouter mon cours](https://speechsynthe.si/)
 
