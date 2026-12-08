@@ -3,7 +3,7 @@
 > La veille d’un examen, tout ne s’écoute pas. Les passages à réécouter, ceux à laisser sur papier, et un MP3 prêt pour le trajet du matin.
 
 Canonical: https://speechsynthe.si/reviser-veille-examen/
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 Ton examen est demain. Tu ne vas pas relire tout le syllabus ce soir, et tu te demandes ce que tu pourrais encore écouter : pendant le repas, dans le bus demain matin, dans la file devant l’auditoire. speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais la veille, le temps est compté et tout ne vaut pas la peine d’être écouté. Ce guide t’aide à choisir les quelques passages qui méritent encore ton oreille, à les préparer en quelques minutes, et à garder le reste de la soirée pour ce qui compte davantage.
 
@@ -71,7 +71,7 @@ Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée d
 
 ## À lire aussi
 
-- [Réviser son blocus en écoutant ses cours](https://speechsynthe.si/blocus-reviser-en-ecoutant/) : trier ses cours en trois piles, et placer l’écoute dans les semaines de blocus.
+- [Planning blocus](https://speechsynthe.si/planning-blocus/) : un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts.
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots.
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant de partir.
 - [Écouter ses cours pour réviser](https://speechsynthe.si/ecouter-ses-cours/) : la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3, avec un cours d’exemple.

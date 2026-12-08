@@ -7,7 +7,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { HOME, PAGES, PUBLIC_PAGES } from "./pages.mjs";
-import { SITE, absolute, pagePath, markdownPath, inlineLinks, plainText } from "./site.mjs";
+import { SITE, REDIRECTS, absolute, pagePath, markdownPath, inlineLinks, plainText } from "./site.mjs";
 import { generatedAiFiles } from "./ai-pages.mjs";
 import { ROOT, computeVersion, localModules, stamp } from "./stamp-version.mjs";
 import { renderArticle } from "./article-page.mjs";
@@ -122,6 +122,23 @@ export function renderPage(home, page) {
 
 // Un guide garde sa date de mise à jour (`updated`) : un lastmod qui change à chaque build pour toutes
 // les pages n'apprend rien à Google, qui finit par l'ignorer. Les autres pages suivent le build.
+export function redirectPage(target) {
+  const url = absolute(`/${target}/`);
+  return `<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Page déplacée</title>
+  <link rel="canonical" href="${url}">
+  <meta http-equiv="refresh" content="0; url=${url}">
+</head>
+<body>
+  <p>Cette page a déménagé : <a href="${url}">${url}</a></p>
+</body>
+</html>
+`;
+}
+
 export function sitemap(date) {
   const entries = PUBLIC_PAGES.map((page) => [absolute(pagePath(page)), page.updated ?? date]);
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -139,6 +156,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   for (const page of PUBLIC_PAGES.filter(page => page.slug)) {
     await mkdir(path.join(ROOT, page.slug), { recursive: true });
     await writeFile(path.join(ROOT, page.slug, "index.html"), renderPage(home, page));
+  }
+  for (const [from, to] of Object.entries(REDIRECTS)) {
+    await mkdir(path.join(ROOT, from), { recursive: true });
+    await writeFile(path.join(ROOT, from, "index.html"), redirectPage(to));
   }
   const date = new Date().toISOString().slice(0, 10);
   await writeFile(path.join(ROOT, "sitemap.xml"), sitemap(date));

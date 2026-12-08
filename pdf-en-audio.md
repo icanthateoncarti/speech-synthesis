@@ -3,7 +3,7 @@
 > Écoute tes cours PDF ou PowerPoint sans résumé, en français ou en anglais. Télécharge le MP3 pour réviser en sortant. Gratuit et sans compte.
 
 Canonical: https://speechsynthe.si/pdf-en-audio/
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 ## Glisse ton cours. Écoute-le en sortant.
 
@@ -91,7 +91,7 @@ Marque un chapitre « À lire » dans PAGES, choisis la voix et la vitesse, puis
 - [Transformer son cours en podcast : deux façons très différentes](https://speechsynthe.si/cours-en-podcast/)
 - [Faire lire un texte en anglais à voix haute : voix anglaise ou française ?](https://speechsynthe.si/texte-anglais-voix-haute/)
 - [Dyslexie : un outil gratuit pour écouter ses cours au lieu de les déchiffrer](https://speechsynthe.si/outil-lecture-dyslexie/)
-- [Réviser son blocus en écoutant ses cours : quoi écouter, et quand](https://speechsynthe.si/blocus-reviser-en-ecoutant/)
+- [Planning blocus : l’exemple qui te rend 15 heures](https://speechsynthe.si/planning-blocus/)
 - [Réviser la veille d’un examen : ce qui vaut encore la peine d’être écouté](https://speechsynthe.si/reviser-veille-examen/)
 - [Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester](https://speechsynthe.si/reviser-avec-un-tdah/)
 - [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)

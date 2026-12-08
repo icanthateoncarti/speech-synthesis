@@ -3,9 +3,9 @@ import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { HOME, PAGES, PUBLIC_PAGES } from "../../scripts/pages.mjs";
-import { SITE, SEARCH_BOTS, TRAINING_BOTS, BLOCKED_BOTS, EXCLUDED_PATHS, absolute, pagePath, markdownPath, plainText } from "../../scripts/site.mjs";
+import { SITE, REDIRECTS, SEARCH_BOTS, TRAINING_BOTS, BLOCKED_BOTS, EXCLUDED_PATHS, absolute, pagePath, markdownPath, plainText } from "../../scripts/site.mjs";
 import { generatedAiFiles, listMarkdownRoutes, renderMarkdown, renderRobots, escapeMarkdown } from "../../scripts/ai-pages.mjs";
-import { renderPage } from "../../scripts/build-pages.mjs";
+import { redirectPage, renderPage } from "../../scripts/build-pages.mjs";
 import { ROOT } from "../../scripts/stamp-version.mjs";
 
 const read = (file) => readFile(path.join(ROOT, file), "utf8");
@@ -30,12 +30,27 @@ async function htmlFiles(dir = ROOT) {
 test("chaque page HTML a une version Markdown, sauf les exclusions documentées", async () => {
   const registered = PUBLIC_PAGES.map((page) => page.slug ? `${page.slug}/index.html` : "index.html");
   const actual = await htmlFiles();
-  assert.deepEqual(actual.filter((file) => !SKIPPED_HTML.has(file)).sort(), registered.sort());
+  const redirects = Object.keys(REDIRECTS).map((from) => `${from}/index.html`);
+  assert.deepEqual(actual.filter((file) => !SKIPPED_HTML.has(file) && !redirects.includes(file)).sort(), registered.sort());
   const sitemap = await read("sitemap.xml");
   const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
   assert.deepEqual(urls, listMarkdownRoutes().map((route) => absolute(route.html)));
   assert.ok(!sitemap.includes(".md"));
   for (const file of SKIPPED_HTML.keys()) assert.ok(actual.includes(file));
+});
+
+test("une ancienne adresse redirige vers sa nouvelle page, hors sitemap et sans Markdown", async () => {
+  const sitemap = await read("sitemap.xml");
+  for (const [from, to] of Object.entries(REDIRECTS)) {
+    assert.ok(PUBLIC_PAGES.some((page) => page.slug === to), `${to} existe`);
+    assert.ok(!PUBLIC_PAGES.some((page) => page.slug === from), `${from} n’est plus une page`);
+    const html = await read(`${from}/index.html`);
+    assert.equal(html, redirectPage(to));
+    assert.match(html, new RegExp(`<meta http-equiv="refresh" content="0; url=${absolute(`/${to}/`)}">`));
+    assert.match(html, new RegExp(`<link rel="canonical" href="${absolute(`/${to}/`)}">`));
+    assert.ok(!sitemap.includes(`/${from}/`));
+    await assert.rejects(read(`${from}.md`));
+  }
 });
 
 test("Markdown, catalogue, politique et robots sont à jour et le build est idempotent", async () => {

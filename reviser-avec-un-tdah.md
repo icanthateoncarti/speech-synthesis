@@ -3,7 +3,7 @@
 > Rester assis à lire est difficile ? Découper un cours en blocs audio, écouter en marchant, puis se tester : ce qui peut aider, et les limites.
 
 Canonical: https://speechsynthe.si/reviser-avec-un-tdah/
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 Tu as un TDAH, ou tu te reconnais dans la description, et ton cours t’attend en PDF. Souvent, le problème n’est pas de le comprendre : c’est de rester assis devant, de démarrer, puis de tenir sans décrocher au bout de deux paragraphes. Écouter ce cours pourrait-il t’aider ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qu’on sait de l’écoute pour des étudiants avec un trouble de l’attention, comment découper un cours en petits blocs, et ce que la radio ne fera pas pour toi.
 
@@ -27,7 +27,7 @@ C’est une petite étude, ancienne, faite avec un autre logiciel que le nôtre.
 
 ## 3. Découpe ton cours en blocs courts
 
-Choisis d’abord ce qui s’écoute : les passages rédigés et les définitions, pas les formules, les tableaux ni les schémas, que la radio ne décrit pas. Le tri en trois piles du guide blocus t’aide à répartir tout un cours. Pour un premier essai, ne prends pas un chapitre entier : une seule notion, quelques paragraphes.
+Choisis d’abord ce qui s’écoute : les passages rédigés et les définitions, pas les formules, les tableaux ni les schémas, que la radio ne décrit pas. Le tri en trois piles du planning blocus t’aide à répartir tout un cours. Pour un premier essai, ne prends pas un chapitre entier : une seule notion, quelques paragraphes.
 
 Ouvre speechsynthe.si et glisse ton PDF ou ton PowerPoint (.pptx) sur la radio. Avec un PDF au texte sélectionnable, ouvre PAGES, touche ou clique le premier mot du passage puis le dernier, et touche « Revenir à la radio » : elle ne lira plus que ce passage. Appuie sur MP3 : le fichier ne contient que ce bloc. Tous les MP3 portent le même nom, renomme-le. Pour le bloc suivant, rouvre PAGES, touche « Effacer les marques » et marque le passage suivant ; sinon, les marques s’additionnent.
 
@@ -64,7 +64,7 @@ Ce qu’elle peut t’apporter tient en peu de choses : une autre porte d’entr
 
 ## À lire aussi
 
-- [Réviser son blocus en écoutant ses cours](https://speechsynthe.si/blocus-reviser-en-ecoutant/) : trier ses cours en trois piles, et le test de deux minutes après chaque écoute.
+- [Planning blocus](https://speechsynthe.si/planning-blocus/) : un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts.
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant de sortir.
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, pour savoir combien de mots tiennent dans un bloc.
 - [Outil de lecture dyslexie](https://speechsynthe.si/outil-lecture-dyslexie/) : si ta difficulté est surtout de déchiffrer le texte, plutôt que d’y rester attentif.

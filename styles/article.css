@@ -26,6 +26,11 @@
 .article-table thead th { font-weight: 700; border-bottom-width: 2px; }
 .article-table tbody th { font-weight: 600; }
 .article-table td { white-space: nowrap; }
+.article-table.wrap td { white-space: normal; }
+.article-body section ul, .article-body section ol { padding-left: 24px; }
+.article-body section li { margin: 10px 0; }
+.article-body section h3 { font-size: 19px; line-height: 1.35; margin: 30px 0 0; }
+.article-body section .article-button { display: inline-block; background: #071c17; color: #5effd6; padding: 12px 20px; border-radius: 9px; text-decoration: none; font-weight: 700; font-size: 16px; }
 .article-sample { margin: 36px 0; padding: 26px 30px; border: 1px solid #c8c4b7; border-left: 4px solid var(--orange); border-radius: 4px 16px 16px 4px; }
 .article-sample h2, .article-toc h2 { font-size: 21px; }
 .article-sample p { margin: 0 0 14px; font-size: 16px; }

@@ -3,7 +3,7 @@
 > Définitions, dates, articles : ce qui s’apprend mot pour mot. Découper son PDF, l’écouter, le réciter sans support, puis recommencer les jours suivants.
 
 Canonical: https://speechsynthe.si/apprendre-cours-par-coeur/
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 Ton cours fait quarante pages, et l’examen demande certaines définitions au mot près. Tu les relis, tu as l’impression de les connaître, puis elles s’effacent dès que tu fermes le PDF. Écouter ces passages peut-il aider à les retenir ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qui mérite d’être appris par cœur, comment découper un cours dense en passages récitables, et une méthode simple : écouter, réciter sans regarder, vérifier.
 
@@ -15,13 +15,13 @@ Apprendre par cœur n’est pas comprendre, et la plupart d’un cours se compre
 
 Ce sont ces passages-là, courts et rédigés en phrases, qui s’écoutent bien. La radio les lit tels qu’ils sont écrits, sans les résumer ni les reformuler ; si ton PDF est en colonnes ou contient des tableaux, vérifie après l’import que le texte est dans le bon ordre. Seuls quelques signes sont dits en mots (une flèche devient « vers », par exemple), et quelques mots anglais courants, comme « dashboard » ou « business », sont prononcés à l’anglaise. Pour un passage plein de symboles, garde le texte sous les yeux.
 
-À l’inverse, n’essaie pas d’apprendre à l’oreille ce qui se comprend ou se pratique : un raisonnement, une démonstration, un exercice, un schéma. Les formules et les tableaux non plus : la radio lit les nombres sans leur disposition, et elle ne décrit pas les images. Ceux-là restent sur papier, comme l’explique le tri en trois piles du guide blocus.
+À l’inverse, n’essaie pas d’apprendre à l’oreille ce qui se comprend ou se pratique : un raisonnement, une démonstration, un exercice, un schéma. Les formules et les tableaux non plus : la radio lit les nombres sans leur disposition, et elle ne décrit pas les images. Ceux-là restent sur papier, comme l’explique le tri en trois piles du planning blocus.
 
 ## 2. Pourquoi relire ne suffit pas
 
 Relire donne une impression de maîtrise : le texte paraît familier, donc on croit le savoir. Dans les expériences de Roediger et Karpicke (2006), des étudiants qui essayaient d’écrire de mémoire ce qu’ils retenaient d’un texte, sans correction, s’en souvenaient mieux deux jours ou une semaine plus tard que ceux qui l’avaient relu ; l’étude notait les idées retrouvées, pas le mot exact, et la méthode ci-dessous est notre application, pas un protocole testé.
 
-Écouter un passage revient à le relire par l’oreille, et rien ne permet de penser que cela fasse mieux qu’une relecture sur papier. Le guide blocus détaille ce que dit la recherche sur relire, se tester et étaler ses révisions.
+Écouter un passage revient à le relire par l’oreille, et rien ne permet de penser que cela fasse mieux qu’une relecture sur papier. Le planning blocus résume ce que dit la recherche sur relire, se tester et étaler ses révisions.
 
 ## 3. Découpe ton cours en passages récitables
 
@@ -66,7 +66,7 @@ Ce que l’écoute t’apporte tient en peu de choses : entendre la formulation 
 
 ## À lire aussi
 
-- [Réviser son blocus en écoutant ses cours](https://speechsynthe.si/blocus-reviser-en-ecoutant/) : trier ses cours en trois piles, et ce que dit la recherche sur relire et se tester.
+- [Planning blocus](https://speechsynthe.si/planning-blocus/) : un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts.
 - [Écouter ses cours pour réviser](https://speechsynthe.si/ecouter-ses-cours/) : la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3.
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, pour savoir combien de minutes dure un passage.
 - [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : les quelques passages qui valent encore une écoute, et ce qui doit rester sur papier.

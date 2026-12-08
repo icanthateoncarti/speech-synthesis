@@ -3,7 +3,7 @@
 > Mettre son cours en audio et dormir avec ? La recherche ne montre pas qu’on retient un cours nouveau en dormant. Ce qui aide : réviser avant, puis dormir.
 
 Canonical: https://speechsynthe.si/apprendre-en-dormant/
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 Le blocus approche, et une idée revient chaque année : mettre son cours en audio, lancer la lecture au moment de se coucher, et le retrouver dans sa tête au réveil. speechsynthe.si transforme tes PDF et tes PowerPoint en MP3, gratuitement et sans compte : la question se pose donc vraiment. Ce guide résume ce que dit la recherche sur l’apprentissage pendant le sommeil, ce qu’elle ne dit pas, et comment placer l’écoute le soir sans y perdre ta nuit.
 
@@ -23,7 +23,7 @@ La recherche sur le sommeil et la mémoire dit pourtant quelque chose de très s
 
 Le point qui compte, ce sont les mots « encodés peu avant ». Le sommeil consolide ce que tu as travaillé dans la journée et le soir ; il ne fait pas ce travail à ta place. La dernière séance avant d’aller au lit a donc toute sa valeur, à condition d’être active : écouter un passage, puis le redire sans support.
 
-À l’inverse, rogner sur ta nuit pour réviser une heure de plus revient à te priver de ce moment de consolidation. Pendant le blocus, une nuit complète fait partie de la révision, au même titre que les questions et les exercices du guide blocus.
+À l’inverse, rogner sur ta nuit pour réviser une heure de plus revient à te priver de ce moment de consolidation. Pendant le blocus, une nuit complète fait partie de la révision, au même titre que les questions et les exercices du planning blocus.
 
 ## 3. Les sons joués pendant le sommeil : une piste de laboratoire
 
@@ -71,7 +71,7 @@ Ce que nous te conseillons tient en une phrase : écoute ton cours avant de dorm
 ## À lire aussi
 
 - [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : les quelques passages qui valent encore une écoute, et un MP3 prêt pour le trajet du matin.
-- [Réviser son blocus en écoutant ses cours](https://speechsynthe.si/blocus-reviser-en-ecoutant/) : trier ses cours en trois piles, et le test de deux minutes après chaque écoute.
+- [Planning blocus](https://speechsynthe.si/planning-blocus/) : un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts.
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots.
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 sur l’appareil que tu emportes.
 

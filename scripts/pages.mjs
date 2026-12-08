@@ -288,7 +288,7 @@ export const HOME = {
       "Appuie sur PARLE pour écouter, ou télécharge le MP3 pour réviser en marchant, dans les transports ou quand tu sors."
     ],
     "whyTitle": "Ton cours, sans résumé automatique",
-    "why": "La radio lit le texte de ton cours [sans le résumer](/cours-en-podcast/) : les explications et les exemples restent dans la lecture. Un long cours peut donc donner un long audio ; [pour cibler tes révisions](/blocus-reviser-en-ecoutant/), sélectionne des passages dans PAGES avant de télécharger le MP3. C’est gratuit et sans compte, et tes documents restent sur ton appareil."
+    "why": "La radio lit le texte de ton cours [sans le résumer](/cours-en-podcast/) : les explications et les exemples restent dans la lecture. Un long cours peut donc donner un long audio ; [pour cibler tes révisions](/planning-blocus/), sélectionne des passages dans PAGES avant de télécharger le MP3. C’est gratuit et sans compte, et tes documents restent sur ton appareil."
   },
   "faq": [
     [

@@ -21,7 +21,17 @@ export function renderMarkdown(page, date) {
         const row = (cells) => `| ${cells.map(escapeMarkdown).join(" | ")} |`;
         lines.push(escapeMarkdown(section.table.caption), "", row(section.table.head), `|${section.table.head.map(() => " --- |").join("")}`, ...section.table.rows.map(row), "");
       }
+      if (section.list) {
+        if (section.list.intro) lines.push(escapeMarkdown(section.list.intro), "");
+        lines.push(...section.list.items.map((item, i) => `${section.list.ordered ? `${i + 1}.` : "-"} ${escapeMarkdown(item)}`), "");
+      }
+      if (section.cta) lines.push(link(`${section.cta} →`, SITE.url), "");
+      lines.push(...(section.outro ?? []).flatMap(text => [escapeMarkdown(text), ""]));
       if (section.figure) lines.push(`![${escapeMarkdown(section.figure.alt)}](${absolute(section.figure.src)})`, "", escapeMarkdown(section.figure.caption), "");
+    }
+    if (page.faq?.length) {
+      lines.push("## Questions fréquentes", "");
+      for (const [question, answer] of page.faq) lines.push(`### ${escapeMarkdown(question)}`, "", escapeMarkdown(answer), "");
     }
     if (page.sources?.length) lines.push("## Sources", "", ...page.sources.map(r => `- ${link(r.label, r.href)} : ${escapeMarkdown(r.text)}`), "");
     if (page.related?.length) lines.push("## À lire aussi", "", ...page.related.map(r => `- ${link(r.label, absolute(r.href))} : ${escapeMarkdown(r.text)}`), "");

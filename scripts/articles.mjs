@@ -18,7 +18,7 @@ export const ARTICLES = [{
     { href: "/cours-en-podcast/", label: "Transformer son cours en podcast", text: "podcast résumé par une IA ou cours lu mot pour mot : ce qui change, et comment faire un MP3 par chapitre." },
     { href: "/texte-anglais-voix-haute/", label: "Lire un texte en anglais à voix haute", text: "quand la radio prend une voix anglaise, et que faire d’un cours moitié français, moitié anglais." },
     { href: "/outil-lecture-dyslexie/", label: "Dyslexie : écouter ses cours au lieu de les déchiffrer", text: "le mot lu surligné, la vitesse, et ce que la radio ne fait pas pour un lecteur dys." },
-    { href: "/blocus-reviser-en-ecoutant/", label: "Réviser son blocus en écoutant ses cours", text: "quels cours écouter, à quel moment du blocus, et le test à faire après chaque écoute." },
+    { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
     { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "ce qui vaut encore la peine d’être écouté la veille, et un MP3 prêt pour le trajet du matin." }
   ],
   sample: { href: "/assets/guides/cours-exemple-moyenne-mediane.pdf", label: "Télécharger le cours d’exemple (PDF, 2 pages)", description: "Un mini-cours original sur la moyenne et la médiane, créé pour ce guide. Aucun document d’étudiant n’est utilisé dans les captures." },
@@ -316,7 +316,7 @@ export const ARTICLES = [{
     { href: "/pdf-en-audio/", label: "PDF en audio", text: "le mode d’emploi complet de la radio pour les PDF, avec le choix des pages." },
     { href: "/powerpoint-en-mp3/", label: "Convertir un PowerPoint en MP3", text: "ce que la radio lit dans un diaporama .pptx, et ce qu’elle laisse de côté." },
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "préparer le MP3 avant de partir, sans installer d’application." },
-    { href: "/blocus-reviser-en-ecoutant/", label: "Réviser son blocus en écoutant ses cours", text: "combien d’heures d’écoute représentent tes cours, et où les placer dans le blocus." }
+    { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." }
   ],
   sample: { href: "/assets/guides/texte-mesure-duree.txt", label: "Télécharger le texte mesuré (TXT, 669 mots)", description: "Le texte de cours écrit pour cette mesure, sur la mémoire et les révisions. Colle-le dans la radio pour refaire le test sur ton appareil et comparer la durée affichée." },
   sections: [
@@ -651,24 +651,19 @@ export const ARTICLES = [{
   ]
 }, {
   kind: "article",
-  slug: "blocus-reviser-en-ecoutant",
-  title: "Blocus : quels cours écouter plutôt que relire",
-  h1: "Réviser son blocus en écoutant ses cours : quoi écouter, et quand",
-  navLabel: "Blocus",
-  description: "Pendant le blocus, tout ne se révise pas à l’oral. Quels cours écouter, à quel moment, à quelle vitesse, et ce qui doit rester sur papier.",
-  published: "2026-11-23",
-  updated: "2026-12-02",
+  slug: "planning-blocus",
+  title: "Planning blocus : l’exemple qui te rend 15 heures",
+  h1: "Planning blocus : l’exemple qui te rend 15 heures",
+  navLabel: "Planning blocus",
+  description: "Un exemple de planning blocus sur 3 semaines pour 6 cours : quoi faire au bureau, quoi écouter dans le bus, et combien de temps prend chaque cours.",
+  published: "2026-12-08",
+  updated: "2026-12-08",
   tocTitle: "Dans cette page",
-  intro: "Le blocus commence, tu as six cours à revoir et quelques semaines devant toi. Relire chaque syllabus deux fois ne tiendra pas dans le planning, et tu te demandes si tu pourrais en écouter une partie, dans le bus ou en marchant. C’est possible : speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais tout ne se révise pas bien à l’oreille. Ce guide t’aide à trier tes cours, à placer l’écoute au bon moment du blocus, et à vérifier qu’elle sert à quelque chose.",
-  premise: "Écouter son cours, c’est le repasser, pas le tester. La recherche sur les techniques de révision montre que relire aide moins que se tester. Ce guide utilise donc l’écoute pour sortir une partie des relectures du bureau, et garde l’essentiel du blocus pour les questions, la récitation et les exercices.",
+  intro: "Six cours. Trois semaines. Et chaque soir, la même pensée : « je n’aurai jamais le temps de tout relire ».",
+  premise: "Tu as raison. Tu n’auras pas le temps. Mais le problème n’est pas ton planning. C’est ce que tu mets dedans.",
   related: [
-    { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3, avec un cours d’exemple." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots." },
-    { href: "/cours-en-podcast/", label: "Transformer son cours en podcast", text: "un MP3 par chapitre, et pourquoi un cours lu n’est pas un résumé." },
-    { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant le trajet." },
     { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "ce qui vaut encore la peine d’être écouté la veille, et un MP3 prêt pour le trajet du matin." },
-    { href: "/reviser-avec-un-tdah/", label: "Réviser avec un TDAH", text: "découper un cours en blocs courts à écouter en marchant, puis se tester." },
-    { href: "/apprendre-en-dormant/", label: "Apprendre en dormant ?", text: "ce que dit la recherche sur les cours écoutés la nuit, et pourquoi réviser avant de dormir." },
     { href: "/apprendre-cours-par-coeur/", label: "Apprendre un cours par cœur", text: "découper son PDF en passages, les écouter, les réciter sans support, puis vérifier." }
   ],
   sources: [
@@ -678,72 +673,106 @@ export const ARTICLES = [{
   ],
   sections: [
     {
-      id: "relire", title: "1. Écouter, c’est relire : ce qu’en dit la recherche",
+      id: "pourquoi", title: "Pourquoi ton planning de blocus explose toujours en deuxième semaine",
       paragraphs: [
-        "En 2013, Dunlosky et quatre collègues ont passé en revue dix techniques de révision utilisées par les étudiants. Deux ont reçu la meilleure note : se tester (practice testing) et étaler ses révisions dans le temps (distributed practice). Cinq ont reçu la plus basse, dont le surlignage, le résumé et la relecture. Leur conclusion sur la relecture et le surlignage est nette : « Most students report rereading and highlighting, yet these techniques do not consistently boost students’ performance ».",
-        "L’écoute d’un cours ne fait pas partie des dix techniques étudiées. Mais quand une voix lit ton syllabus, tu repasses le texte sans avoir à retrouver toi-même l’information : c’est une relecture par l’oreille. Rien ne permet de penser qu’elle fasse mieux qu’une relecture sur papier. Son avantage pratique : elle peut se faire loin du bureau, dans un trajet, en marchant, pendant une pause, ou quand tes yeux sont fatigués.",
-        "Deux expériences de Roediger et Karpicke (2006) montrent le piège. Des étudiants lisaient des textes, puis les relisaient ou essayaient plutôt de les écrire de mémoire, sans correction. Au test passé cinq minutes plus tard, relire donnait de meilleurs résultats. Deux jours ou une semaine plus tard, c’était l’inverse, et pourtant relire plusieurs fois rendait les étudiants plus confiants. Un examen tombe rarement cinq minutes après la révision. Nous en tirons un conseil : fais suivre chaque écoute d’un moment où tu redis le cours sans support."
+        "Tu fais un beau tableau le premier jour. Deux chapitres par jour, un cours par jour, une journée de marge. Puis la deuxième semaine arrive, tu as trois jours de retard, et tu te mets à relire en diagonale en espérant que ça rentre.",
+        "Ce qui a mangé ton temps, ce n’est pas la paresse. C’est la relecture.",
+        "Relire un syllabus, c’est l’activité qui prend le plus d’heures au bureau. Et c’est aussi celle qui rapporte le moins. Les chercheurs qui ont comparé dix techniques de révision (Dunlosky et son équipe, 2013) ont classé la relecture parmi les moins efficaces. Les deux qui marchent le mieux : te tester et étaler tes révisions sur plusieurs jours.",
+        "Autrement dit : tu passes tes meilleures heures, assis à ton bureau, sur ce qui marche le moins."
       ]
     },
     {
-      id: "trier", title: "2. Trie tes cours en trois piles",
+      id: "deplacer", title: "Le vrai changement : sortir la relecture de ton bureau",
       paragraphs: [
-        "Avant de transformer quoi que ce soit en audio, passe tes cours en revue. La radio lit le texte, du premier au dernier mot, dans l’ordre. Elle ne décrit pas les images, ne lit pas les notes du présentateur d’un PowerPoint et ne résume rien.",
-        "La pile « à écouter » contient les cours rédigés en phrases complètes : droit, histoire, sociologie, philosophie, psychologie, la partie théorique d’un cours de gestion, les définitions à connaître mot pour mot. C’est là que l’écoute a le plus de chances de remplacer une relecture.",
-        "La pile « sur papier » contient ce qui perd son sens à l’oral : formules, tableaux, schémas, graphiques, et les diaporamas faits de trois mots par diapo, dont l’explication était à l’oral pendant le cours. Une suite de nombres s’écoute mal, et elle s’écoute aussi plus lentement : dans nos mesures, un exercice chiffré est lu à 144 mots par minute avec la voix Jessica, contre 188 pour un cours rédigé.",
-        "La troisième pile, « à faire », contient tout ce qui se travaille en le pratiquant : exercices, problèmes, traductions, cas pratiques. Les écouter ne t’apprendra pas à les résoudre. Un même cours peut se répartir entre les piles : écoute la théorie d’un cours de statistique, et garde les exercices pour ton bureau."
+        "Tu ne peux pas supprimer la relecture. Il faut bien revoir la matière au moins une fois. Mais tu peux la déplacer.",
+        "Fais le compte de tes temps morts pendant le blocus : le trajet, les courses, la marche pour t’aérer, la vaisselle, la file à la cafét’. Même 45 minutes par jour, sur trois semaines, ça fait près de 16 heures.",
+        "16 heures, c’est plus de trois relectures complètes de six cours de 12 000 mots, si tu les écoutes en accéléré au lieu de les lire.",
+        "Et ton bureau ne sert plus qu’à ce qui marche vraiment : les questions, les exercices, la feuille blanche."
+      ]
+    },
+    {
+      id: "exemple", title: "L’exemple de planning (3 semaines, 6 cours)",
+      paragraphs: [
+        "À adapter à tes dates d’examen. Le principe ne change pas : à l’oreille, tu revois. Au bureau, tu te testes."
       ],
       table: {
-        caption: "Exemples de répartition (à adapter à tes propres cours)",
-        head: ["Pile", "Ce qu’on y met", "Ce que la radio en fait"],
+        caption: "Planning blocus sur 3 semaines, pour 6 cours", wrap: true,
+        head: ["Période", "Au bureau (matin et après-midi)", "En dehors (trajets, marche, pauses)"],
         rows: [
-          ["À écouter", "Cours rédigés, définitions, chronologies racontées, théorie", "Lit tout le texte, dans l’ordre, mot pour mot"],
-          ["Sur papier", "Formules, tableaux, schémas, diapos de mots-clés", "Ne décrit pas les images ; lit les nombres sans leur disposition"],
-          ["À faire", "Exercices, problèmes, cas pratiques, traductions", "Peut lire l’énoncé, ne t’entraîne pas à le résoudre"]
+          ["Semaine 1", "Lis une fois chaque chapitre, fais tes fiches, note les questions probables", "Écoute les chapitres du jour à vitesse normale"],
+          ["Semaine 2", "Teste-toi : anciens examens, questions du cours, feuille blanche. Note les chapitres où tu bloques", "Réécoute seulement les chapitres ratés, en accéléré (1,5×)"],
+          ["Semaine 3", "Exercices, récitation, révision du premier examen en priorité", "Écoutes courtes et ciblées : une définition, une page, rien de plus"],
+          ["Veille d’examen", "Feuille blanche sur tout le cours", "Un seul MP3 pour le trajet du matin"]
+        ]
+      },
+      list: {
+        intro: "Trois règles qui font marcher ce planning :",
+        ordered: true,
+        items: [
+          "Après chaque écoute, deux minutes sans support. Coupe le son, redis à voix haute ce que tu viens d’entendre. C’est ce moment-là qui fait d’une écoute une vraie révision.",
+          "Laisse quelques jours entre deux passages sur le même chapitre, plutôt que de le réécouter trois fois le même soir.",
+          "En Belgique, les examens de janvier sont étalés. Refais le cycle pour chaque cours, en commençant par le premier examen."
         ]
       }
     },
     {
-      id: "duree", title: "3. Fais le compte des heures avant de planifier",
+      id: "trier", title: "Quels cours écouter, et lesquels garder sur papier",
       paragraphs: [
-        "L’écoute prend du temps, et un cours lu en entier dure plus longtemps qu’on ne l’imagine. Nous avons mesuré les deux voix françaises de la radio : à vitesse normale, Jessica lit environ 188 mots par minute et Tom environ 175. À 1,5×, elles passent à 253 et 247 mots par minute.",
-        "Fais le calcul pour tes cours. Un syllabus de 12 000 mots demande environ 1 h 04 d’écoute avec Jessica à vitesse normale, et environ 47 minutes à 1,5×. Six cours de cette taille représentent, avec Jessica, plus de six heures d’écoute à 1,0×, et encore 4 h 45 à 1,5×. Ce sont des calculs à partir de nos mesures, pas des mesures sur un vrai syllabus.",
-        "Tu ne réécouteras donc pas tout plusieurs fois. Garde l’écoute complète pour la pile « à écouter », et réserve les réécoutes aux chapitres que tu ne sais pas encore redire. Pour compter les mots de ton cours, ouvre-le dans un traitement de texte : Word et Google Docs affichent le nombre de mots."
+        "Tout ne passe pas à l’oreille. Trie avant de commencer."
+      ],
+      list: {
+        items: [
+          "À écouter : les cours rédigés en phrases. Droit, histoire, socio, psycho, philo, la théorie d’un cours de gestion.",
+          "Sur papier : formules, tableaux, schémas, diapos de trois mots.",
+          "À faire : exercices, problèmes, cas pratiques. Les écouter ne t’apprendra pas à les résoudre."
+        ]
+      },
+      outro: [
+        "Un même cours peut se partager : écoute la théorie de stat, garde les exercices pour ton bureau."
       ]
     },
     {
-      id: "calendrier", title: "4. Où placer l’écoute dans le blocus",
+      id: "duree", title: "Combien de temps prend l’écoute d’un cours ?",
       paragraphs: [
-        "Le second résultat solide de la recherche, c’est l’espacement. Dans leur synthèse de 317 expériences de mémorisation, surtout de mots et de faits, Cepeda et ses collègues ont trouvé que l’écart idéal entre deux révisions augmente avec le délai jusqu’au test final. Ce qui suit n’est pas un protocole testé : c’est notre façon d’appliquer ces deux résultats à l’écoute. Pour un examen dans trois semaines, nous te conseillons de revenir sur un chapitre à quelques jours d’intervalle plutôt que de le réécouter trois fois le même soir.",
-        "Au début du blocus, fais une première écoute de chaque chapitre de la pile « à écouter », à vitesse normale, en suivant le texte des yeux si tu peux. À la fin de chaque chapitre, mets en pause et redis-en l’essentiel. Note les chapitres où tu bloques.",
-        "Au milieu du blocus, inverse l’ordre : teste-toi d’abord, avec les questions du cours, d’anciens examens ou une feuille blanche. Ne réécoute que les chapitres que tu n’as pas su redire, à une vitesse plus haute si tu les connais déjà. Laisse quelques jours entre deux passages sur le même chapitre, et alterne les cours d’un jour à l’autre.",
-        "Les derniers jours avant un examen, arrête les écoutes complètes. Il reste les tests et quelques réécoutes très ciblées : une définition ratée, un passage d’une page. Le guide sur la veille d’un examen détaille ces dernières vingt-quatre heures. En Belgique, les examens de janvier sont souvent étalés sur plusieurs semaines : recommence ce cycle pour chaque cours, en commençant par le premier examen."
+        "[On a mesuré](/temps-lecture-voix-haute/). À vitesse normale, la voix lit environ 188 mots par minute. En accéléré (1,5×), 253."
+      ],
+      table: {
+        caption: "Durée d’écoute selon la taille du syllabus",
+        head: ["Ton syllabus", "Vitesse normale", "En accéléré"],
+        rows: [
+          ["6 000 mots", "environ 32 min", "environ 24 min"],
+          ["12 000 mots", "environ 1 h 04", "environ 47 min"],
+          ["6 cours de 12 000 mots", "plus de 6 h", "environ 4 h 45"]
+        ]
+      },
+      outro: [
+        "Pour connaître le nombre de mots de ton cours, ouvre-le dans Word ou Google Docs : le compteur est en bas."
       ]
     },
     {
-      id: "preparer", title: "5. Prépare tes cours en quelques minutes",
+      id: "audio", title: "Transformer ton syllabus en audio, en 2 minutes",
       paragraphs: [
-        "Importe ton PDF ou ton PowerPoint (.pptx) dans la radio. Avec un PDF au texte sélectionnable, PAGES te permet de sauter les pages de la pile « sur papier » ; le guide pour écouter ses cours détaille les autres réglages.",
-        "Pour écouter loin de ton bureau, appuie sur MP3 et emporte un fichier par chapitre, qui s’écoute sans connexion. Pour un long chapitre, la radio peut proposer MP3 RAPIDE, avec une voix proche : ton texte est alors envoyé à Microsoft Azure ; « Sur mon appareil » le garde chez toi. Le guide sur le podcast de cours détaille le découpage en épisodes.",
-        "Pour reprendre un cours là où tu l’as laissé, ouvre le menu ⋯ puis MES COURS : la radio garde jusqu’à 20 cours, avec ta position, sur ce navigateur. Cette bibliothèque ne se synchronise pas entre ton ordinateur et ton téléphone."
-      ]
-    },
-    {
-      id: "tester", title: "6. Le test de deux minutes après chaque écoute",
-      paragraphs: [
-        "C’est la partie qui fait d’une écoute une révision. À la fin d’un chapitre, arrête l’audio, détourne les yeux et redis à voix haute ce que tu viens d’entendre : les idées dans l’ordre, les définitions, les exemples. Deux minutes suffisent souvent pour repérer ce qui manque. Puis vérifie dans ton cours ce que tu as oublié ou déformé.",
-        "Si un passage t’a échappé, la radio te permet d’y revenir sans le chercher. Le bouton « ↶ 30 s » recule de trente secondes. Dans COMMANDES, tu peux aussi écrire « phrase précédente », « reviens 3 phrases en arrière » ou « recommence le chapitre ».",
-        "Si, après deux écoutes, tu n’arrives toujours pas à redire un chapitre, l’écoute n’est sans doute pas le bon outil pour lui. Repasse-le sur papier : fais-en un schéma, réécris-le, ou transforme-le en questions."
-      ]
-    },
-    {
-      id: "limites", title: "Ce que l’écoute ne fera pas pour toi",
-      paragraphs: [
-        "Elle ne vérifie pas que tu sais, et elle ne remplace pas les exercices : on ne devient pas meilleur en résolution de problèmes en écoutant leur énoncé.",
-        "La radio lit ton cours tel qu’il est écrit, avec ses fautes et ses passages confus. Elle ne le résume pas et n’explique pas ce qui manque, par exemple les explications données oralement en classe. Si tes diapos ne contiennent que des mots-clés, l’audio ne contiendra que ces mots-clés.",
-        "Utilisée pour ce qu’elle sait faire, elle libère du temps de bureau : chaque relecture écoutée dans le bus laisse plus de temps, à ton bureau, pour te tester et faire des exercices."
+        "C’est exactement ce que fait [speechsynthe.si](/) : tu y déposes ton PDF ou ton PowerPoint, et une voix te le lit. Gratuit, sans compte, sans rien installer."
+      ],
+      list: {
+        items: [
+          "Tu ne gardes que les pages utiles. Dans un PDF, tu choisis les pages à lire, et tu sautes les tableaux et les schémas.",
+          "Tu emportes ton cours sans connexion. Un MP3 par chapitre, sur ton téléphone, pour le bus ou le train.",
+          "Tu reprends là où tu t’étais arrêté. Le site garde jusqu’à 20 cours avec ta position.",
+          "Tu as raté une phrase ? Un bouton te ramène 30 secondes en arrière."
+        ]
+      },
+      cta: "Écoute ton premier chapitre maintenant",
+      outro: [
+        "Commence par un seul chapitre ce soir. Si tu arrives à le redire après l’avoir écouté, tu viens de gagner ta première heure de blocus."
       ]
     }
+  ],
+  faq: [
+    ["Écouter son cours, ça marche vraiment ?", "Écouter, c’est une relecture par l’oreille : ça ne vaut pas mieux qu’une relecture sur papier, et ça ne remplace pas le fait de te tester. Ce que ça change, c’est où tu relis. Tu récupères tes temps morts, et ton bureau reste libre pour ce qui marche le mieux."],
+    ["Je peux écouter mes cours en dormant ?", "Non, ça ne fonctionne pas pour apprendre un cours. Par contre, revoir un chapitre juste avant de dormir aide à le retenir. On l’explique dans [notre guide sur l’apprentissage en dormant](/apprendre-en-dormant/)."],
+    ["Et si mes slides n’ont que des mots-clés ?", "La voix lit ce qui est écrit, rien de plus. Si tes diapos tiennent en trois mots, garde-les pour ton bureau et écoute plutôt le syllabus."],
+    ["C’est vraiment gratuit ?", "Oui. Pas de compte, pas de carte bancaire, rien à installer."]
   ]
 }, {
   kind: "article",
@@ -758,7 +787,7 @@ export const ARTICLES = [{
   intro: "Ton examen est demain. Tu ne vas pas relire tout le syllabus ce soir, et tu te demandes ce que tu pourrais encore écouter : pendant le repas, dans le bus demain matin, dans la file devant l’auditoire. speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais la veille, le temps est compté et tout ne vaut pas la peine d’être écouté. Ce guide t’aide à choisir les quelques passages qui méritent encore ton oreille, à les préparer en quelques minutes, et à garder le reste de la soirée pour ce qui compte davantage.",
   premise: "La veille, on ne découvre plus un cours : on remet en mémoire ce qu’on a déjà travaillé, et on vérifie qu’on sait le redire. L’écoute sert à la première partie, pas à la seconde. Ce guide la réserve donc à des passages courts et choisis, et garde l’essentiel de la soirée pour te tester.",
   related: [
-    { href: "/blocus-reviser-en-ecoutant/", label: "Réviser son blocus en écoutant ses cours", text: "trier ses cours en trois piles, et placer l’écoute dans les semaines de blocus." },
+    { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots." },
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant de partir." },
     { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3, avec un cours d’exemple." },
@@ -840,7 +869,7 @@ export const ARTICLES = [{
   intro: "Tu as un TDAH, ou tu te reconnais dans la description, et ton cours t’attend en PDF. Souvent, le problème n’est pas de le comprendre : c’est de rester assis devant, de démarrer, puis de tenir sans décrocher au bout de deux paragraphes. Écouter ce cours pourrait-il t’aider ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qu’on sait de l’écoute pour des étudiants avec un trouble de l’attention, comment découper un cours en petits blocs, et ce que la radio ne fera pas pour toi.",
   premise: "Ce guide ne parle ni de diagnostic ni de traitement : pour cela, adresse-toi à un professionnel de santé. Il ne promet pas non plus que l’écoute marche mieux que la lecture. Il propose une façon pratique de réviser par petits blocs, en suivant le texte des yeux puis en bougeant, avec un moment de test après chaque bloc, et il dit franchement ce qu’on ne sait pas.",
   related: [
-    { href: "/blocus-reviser-en-ecoutant/", label: "Réviser son blocus en écoutant ses cours", text: "trier ses cours en trois piles, et le test de deux minutes après chaque écoute." },
+    { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant de sortir." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, pour savoir combien de mots tiennent dans un bloc." },
     { href: "/outil-lecture-dyslexie/", label: "Outil de lecture dyslexie", text: "si ta difficulté est surtout de déchiffrer le texte, plutôt que d’y rester attentif." },
@@ -873,7 +902,7 @@ export const ARTICLES = [{
     {
       id: "blocs", title: "3. Découpe ton cours en blocs courts",
       paragraphs: [
-        "Choisis d’abord ce qui s’écoute : les passages rédigés et les définitions, pas les formules, les tableaux ni les schémas, que la radio ne décrit pas. Le [tri en trois piles du guide blocus](/blocus-reviser-en-ecoutant/) t’aide à répartir tout un cours. Pour un premier essai, ne prends pas un chapitre entier : une seule notion, quelques paragraphes.",
+        "Choisis d’abord ce qui s’écoute : les passages rédigés et les définitions, pas les formules, les tableaux ni les schémas, que la radio ne décrit pas. Le [tri en trois piles du planning blocus](/planning-blocus/) t’aide à répartir tout un cours. Pour un premier essai, ne prends pas un chapitre entier : une seule notion, quelques paragraphes.",
         "Ouvre speechsynthe.si et glisse ton PDF ou ton PowerPoint (.pptx) sur la radio. Avec un PDF au texte sélectionnable, ouvre PAGES, touche ou clique le premier mot du passage puis le dernier, et touche « Revenir à la radio » : elle ne lira plus que ce passage. Appuie sur MP3 : le fichier ne contient que ce bloc. Tous les MP3 portent le même nom, renomme-le. Pour le bloc suivant, rouvre PAGES, touche « Effacer les marques » et marque le passage suivant ; sinon, les marques s’additionnent.",
         "Avec un PowerPoint, chaque diapo devient un chapitre, que tu retrouves dans le menu des chapitres pendant l’écoute, et les diapos masquées sont sautées. Le MP3 d’un PowerPoint contient toutes ses diapos : pour un bloc plus court, appuie sur EFFACE, puis colle le texte de quelques diapos dans la radio.",
         "Combien de texte par bloc ? Dans nos mesures, la voix Jessica lit environ 188 mots par minute à vitesse normale. Un bloc de 500 mots, environ une page de cours rédigé, dure donc un peu moins de trois minutes. Commence court, et allonge si tu tiens. La vitesse se règle de 0,7× à 1,5× : plus vite pour ce que tu connais déjà, plus lentement pour un passage dense."
@@ -916,7 +945,7 @@ export const ARTICLES = [{
   premise: "Réponse courte : nous n’avons trouvé aucune étude qui montre qu’on retient un cours entendu pour la première fois en dormant. Ce qui est bien établi, c’est autre chose : le sommeil aide à garder ce qu’on a appris avant de dormir. Ce guide place donc l’écoute avant la nuit, pas pendant.",
   related: [
     { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "les quelques passages qui valent encore une écoute, et un MP3 prêt pour le trajet du matin." },
-    { href: "/blocus-reviser-en-ecoutant/", label: "Réviser son blocus en écoutant ses cours", text: "trier ses cours en trois piles, et le test de deux minutes après chaque écoute." },
+    { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots." },
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 sur l’appareil que tu emportes." }
   ],
@@ -940,7 +969,7 @@ export const ARTICLES = [{
       paragraphs: [
         "La recherche sur le sommeil et la mémoire dit pourtant quelque chose de très solide, mais dans l’autre sens. Dans une grande revue publiée en 2013, Björn Rasch et Jan Born écrivent que « plus d’un siècle de recherche a établi que le sommeil favorise la rétention de la mémoire » (notre traduction). Selon le modèle qu’ils décrivent, pendant le sommeil lent profond, le cerveau réactive les souvenirs encodés peu avant, et les intègre à la mémoire à long terme.",
         "Le point qui compte, ce sont les mots « encodés peu avant ». Le sommeil consolide ce que tu as travaillé dans la journée et le soir ; il ne fait pas ce travail à ta place. La dernière séance avant d’aller au lit a donc toute sa valeur, à condition d’être active : écouter un passage, puis le redire sans support.",
-        "À l’inverse, rogner sur ta nuit pour réviser une heure de plus revient à te priver de ce moment de consolidation. Pendant le blocus, une nuit complète fait partie de la révision, au même titre que les questions et les exercices du [guide blocus](/blocus-reviser-en-ecoutant/)."
+        "À l’inverse, rogner sur ta nuit pour réviser une heure de plus revient à te priver de ce moment de consolidation. Pendant le blocus, une nuit complète fait partie de la révision, au même titre que les questions et les exercices du [planning blocus](/planning-blocus/)."
       ]
     },
     {
@@ -991,7 +1020,7 @@ export const ARTICLES = [{
   intro: "Ton cours fait quarante pages, et l’examen demande certaines définitions au mot près. Tu les relis, tu as l’impression de les connaître, puis elles s’effacent dès que tu fermes le PDF. Écouter ces passages peut-il aider à les retenir ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qui mérite d’être appris par cœur, comment découper un cours dense en passages récitables, et une méthode simple : écouter, réciter sans regarder, vérifier.",
   premise: "Écouter un passage ne suffit pas à le savoir par cœur : c’est une façon de le repasser, comme une relecture. Ce qui fixe un texte mot pour mot, c’est de le redire sans support, de vérifier ce qui manque, et de recommencer les jours suivants. La radio sert à la première partie et à la vérification ; la récitation, c’est toi.",
   related: [
-    { href: "/blocus-reviser-en-ecoutant/", label: "Réviser son blocus en écoutant ses cours", text: "trier ses cours en trois piles, et ce que dit la recherche sur relire et se tester." },
+    { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
     { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, pour savoir combien de minutes dure un passage." },
     { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "les quelques passages qui valent encore une écoute, et ce qui doit rester sur papier." }
@@ -1006,14 +1035,14 @@ export const ARTICLES = [{
       paragraphs: [
         "Apprendre par cœur n’est pas comprendre, et la plupart d’un cours se comprend plutôt qu’il ne se récite. Mais certains examens demandent vraiment le mot exact : une définition de droit, un article de loi, une liste d’éléments en anatomie, une chronologie, la formulation précise d’un concept que le professeur attend telle quelle.",
         "Ce sont ces passages-là, courts et rédigés en phrases, qui s’écoutent bien. La radio les lit tels qu’ils sont écrits, sans les résumer ni les reformuler ; si ton PDF est en colonnes ou contient des tableaux, vérifie après l’import que le texte est dans le bon ordre. Seuls quelques signes sont dits en mots (une flèche devient « vers », par exemple), et quelques mots anglais courants, comme « dashboard » ou « business », sont prononcés à l’anglaise. Pour un passage plein de symboles, garde le texte sous les yeux.",
-        "À l’inverse, n’essaie pas d’apprendre à l’oreille ce qui se comprend ou se pratique : un raisonnement, une démonstration, un exercice, un schéma. Les formules et les tableaux non plus : la radio lit les nombres sans leur disposition, et elle ne décrit pas les images. Ceux-là restent sur papier, comme l’explique le [tri en trois piles du guide blocus](/blocus-reviser-en-ecoutant/)."
+        "À l’inverse, n’essaie pas d’apprendre à l’oreille ce qui se comprend ou se pratique : un raisonnement, une démonstration, un exercice, un schéma. Les formules et les tableaux non plus : la radio lit les nombres sans leur disposition, et elle ne décrit pas les images. Ceux-là restent sur papier, comme l’explique le [tri en trois piles du planning blocus](/planning-blocus/)."
       ]
     },
     {
       id: "relire", title: "2. Pourquoi relire ne suffit pas",
       paragraphs: [
         "Relire donne une impression de maîtrise : le texte paraît familier, donc on croit le savoir. Dans les expériences de Roediger et Karpicke (2006), des étudiants qui essayaient d’écrire de mémoire ce qu’ils retenaient d’un texte, sans correction, s’en souvenaient mieux deux jours ou une semaine plus tard que ceux qui l’avaient relu ; l’étude notait les idées retrouvées, pas le mot exact, et la méthode ci-dessous est notre application, pas un protocole testé.",
-        "Écouter un passage revient à le relire par l’oreille, et rien ne permet de penser que cela fasse mieux qu’une relecture sur papier. Le [guide blocus](/blocus-reviser-en-ecoutant/) détaille ce que dit la recherche sur relire, se tester et étaler ses révisions."
+        "Écouter un passage revient à le relire par l’oreille, et rien ne permet de penser que cela fasse mieux qu’une relecture sur papier. Le [planning blocus](/planning-blocus/) résume ce que dit la recherche sur relire, se tester et étaler ses révisions."
       ]
     },
     {

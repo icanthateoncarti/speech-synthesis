@@ -14,6 +14,10 @@ export const BLOCKED_BOTS = ["Bytespider"];
 // robots.txt est une consigne d’exploration, jamais un contrôle d’accès.
 export const EXCLUDED_PATHS = ["/admin/", "/api/", "/dashboard/", "/auth/", "/tests/", "/scripts/", "/docs/", "/node_modules/", "/.git/", "/.env"];
 
+// Anciennes adresses : GitHub Pages ne sait pas répondre 301, on publie une page de redirection
+// immédiate (meta refresh à 0 + canonical), que Google traite comme une redirection permanente.
+export const REDIRECTS = { "blocus-reviser-en-ecoutant": "planning-blocus" };
+
 export const pagePath = (page) => page.slug ? `/${page.slug}/` : "/";
 export const markdownPath = (page) => page.slug ? `/${page.slug}.md` : "/index.md";
 export const absolute = (pathname) => new URL(pathname, SITE.url).href;
