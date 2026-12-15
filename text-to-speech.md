@@ -3,7 +3,7 @@
 > Transforme ton texte en voix : colle-le, choisis une voix et écoute ou télécharge le MP3. Synthèse vocale gratuite en français et en anglais, sans compte.
 
 Canonical: https://speechsynthe.si/text-to-speech/
-Last updated: 2026-12-08
+Last updated: 2026-12-15
 
 ## Colle ton texte. Écoute la suite.
 
@@ -76,3 +76,4 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 - [Réviser avec un TDAH : écouter ses cours par petits blocs, puis se tester](https://speechsynthe.si/reviser-avec-un-tdah/)
 - [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 - [Apprendre un cours par cœur : écouter, réciter sans support, vérifier](https://speechsynthe.si/apprendre-cours-par-coeur/)
+- [Réviser un examen oral : la méthode à voix haute](https://speechsynthe.si/reviser-examen-oral/)

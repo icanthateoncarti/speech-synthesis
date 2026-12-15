@@ -3,7 +3,7 @@
 > Un exemple de planning blocus sur 3 semaines pour 6 cours : quoi faire au bureau, quoi écouter dans le bus, et combien de temps prend chaque cours.
 
 Canonical: https://speechsynthe.si/planning-blocus/
-Last updated: 2026-12-08
+Last updated: 2026-12-15
 
 Six cours. Trois semaines. Et chaque soir, la même pensée : « je n’aurai jamais le temps de tout relire ».
 

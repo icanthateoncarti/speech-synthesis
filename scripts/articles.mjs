@@ -792,7 +792,8 @@ export const ARTICLES = [{
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant de partir." },
     { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3, avec un cours d’exemple." },
     { href: "/apprendre-en-dormant/", label: "Apprendre en dormant ?", text: "pourquoi un cours écouté la nuit ne remplace pas la révision du soir." },
-    { href: "/apprendre-cours-par-coeur/", label: "Apprendre un cours par cœur", text: "pour les définitions à savoir au mot près : écouter, réciter, vérifier." }
+    { href: "/apprendre-cours-par-coeur/", label: "Apprendre un cours par cœur", text: "pour les définitions à savoir au mot près : écouter, réciter, vérifier." },
+    { href: "/reviser-examen-oral/", label: "Réviser un examen oral", text: "répondre à voix haute sans ses notes, préparer les relances, écouter ses réponses modèles." }
   ],
   sources: [
     { href: "https://doi.org/10.1111/j.1467-9280.2006.01693.x", label: "Roediger et Karpicke (2006)", text: "« Test-enhanced learning: taking memory tests improves long-term retention », Psychological Science." }
@@ -1023,7 +1024,8 @@ export const ARTICLES = [{
     { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
     { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, pour savoir combien de minutes dure un passage." },
-    { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "les quelques passages qui valent encore une écoute, et ce qui doit rester sur papier." }
+    { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "les quelques passages qui valent encore une écoute, et ce qui doit rester sur papier." },
+    { href: "/reviser-examen-oral/", label: "Réviser un examen oral", text: "quand il ne suffit pas de réciter : répondre aux questions et aux relances, à voix haute." }
   ],
   sources: [
     { href: "https://doi.org/10.1111/j.1467-9280.2006.01693.x", label: "Roediger et Karpicke (2006)", text: "« Test-enhanced learning: taking memory tests improves long-term retention », Psychological Science." },
@@ -1079,5 +1081,129 @@ export const ARTICLES = [{
         "Ce que l’écoute t’apporte tient en peu de choses : entendre la formulation exacte, la réentendre sans chercher dans ton PDF, et emporter tes définitions là où tu ne peux pas ouvrir ton cours. Le reste, c’est la récitation."
       ]
     }
+  ]
+}, {
+  kind: "article",
+  slug: "reviser-examen-oral",
+  title: "Réviser un examen oral : la méthode à voix haute",
+  h1: "Réviser un examen oral : la méthode à voix haute",
+  navLabel: "Examen oral",
+  description: "Tu sais ton cours, mais devant l’examinateur les mots ne viennent pas. Trois temps pour répondre à voix haute, vérifier, puis répéter jusqu’au jour J.",
+  published: "2026-12-15",
+  updated: "2026-12-15",
+  tocTitle: "Dans cette page",
+  intro: "Devant le prof, tu ouvres la bouche… et rien ne sort dans le bon ordre. Tu connais ton cours, pourtant : relu trois fois, surligné, résumé.",
+  premise: "Ce n’est pas un problème de mémoire. C’est un problème d’entraînement : tu as préparé le contenu, jamais la façon de le dire. Relire donne l’impression de savoir ; l’oral demande de retrouver et de dire, sans le texte.",
+  related: [
+    { href: "/apprendre-cours-par-coeur/", label: "Apprendre un cours par cœur", text: "pour les définitions à savoir au mot près : écouter, réciter, vérifier." },
+    { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
+    { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "les quelques passages qui valent encore une écoute, et ce qui doit rester sur papier." }
+  ],
+  sources: [
+    { href: "https://doi.org/10.1111/j.1467-9280.2006.01693.x", label: "Roediger et Karpicke (2006)", text: "« Test-enhanced learning: taking memory tests improves long-term retention », Psychological Science." },
+    { href: "https://doi.org/10.1037/a0018785", label: "MacLeod, Gopie, Hourihan, Neary et Ozubko (2010)", text: "« The production effect: Delineation of a phenomenon », Journal of Experimental Psychology: Learning, Memory, and Cognition." },
+    { href: "https://blog.univie.ac.at/en/studies/oral-exam", label: "Université de Vienne, « Preparing for an oral exam »", text: "« Formulate possible questions and practise answering them – in a loud voice, if you want. » (consulté le 11/12/2026)" }
+  ],
+  sections: [
+    {
+      id: "methode", title: "La méthode en trois temps, tout de suite",
+      paragraphs: [],
+      list: {
+        intro: "Pour chaque chapitre :",
+        ordered: true,
+        items: [
+          "Écris les questions. Dix à quinze questions que le prof pourrait poser. Les titres du cours, les définitions, les schémas, les « pourquoi ».",
+          "Réponds à voix haute, sans tes notes. Une phrase de réponse, puis l’explication, puis un exemple. Même si c’est maladroit. Surtout si c’est maladroit.",
+          "Vérifie, puis note ce qui a raté. Rouvre le cours, compare, et mets une croix à côté de la question. Demain, tu recommences par les croix."
+        ]
+      },
+      outro: [
+        "C’est tout. Le reste de ce guide explique pourquoi ça marche, et comment le faire tenir dans tes journées de blocus."
+      ]
+    },
+    {
+      id: "relire", title: "Pourquoi relire ne prépare pas à l’oral",
+      paragraphs: [
+        "Quand tu relis, tout te semble familier. Tu reconnais les phrases, tu sais où se trouve le schéma. Cette impression de « je sais » est trompeuse : reconnaître un texte n’est pas la même chose que le retrouver seul, de mémoire, et le formuler.",
+        "Or l’oral demande exactement ça. Personne ne te tend le syllabus. On te pose une question, et tu dois aller chercher la réponse, la mettre en ordre et la dire, en même temps, devant quelqu’un."
+      ],
+      list: {
+        intro: "Deux résultats de recherche vont dans ce sens :",
+        items: [
+          "Se tester fixe mieux que relire. Des étudiants qui ont dû rappeler un texte de mémoire s’en souvenaient mieux une semaine plus tard que ceux qui l’avaient relu plusieurs fois (Roediger et Karpicke, 2006).",
+          "Dire à voix haute aide à retenir. Dans des tests de mémoire de mots, ceux lus à voix haute sont mieux reconnus que ceux lus en silence. Les chercheurs appellent ça l’effet de production (MacLeod et ses collègues, 2010)."
+        ]
+      },
+      outro: [
+        "La méthode en trois temps combine les deux : tu te testes, et tu le fais à voix haute."
+      ]
+    },
+    {
+      id: "relances", title: "Préparer les relances, pas seulement les réponses",
+      paragraphs: [
+        "À l’oral, la première réponse compte moins que la suite. L’examinateur relance : « pourquoi ? », « donne-moi un exemple », « et si on change ce paramètre ? ». C’est là que beaucoup perdent pied."
+      ],
+      list: {
+        intro: "Pour t’y préparer :",
+        items: [
+          "Après chaque réponse, demande-toi deux fois « pourquoi ? » et réponds encore, à voix haute.",
+          "Garde un exemple concret par notion. Un exemple bien choisi rattrape une définition hésitante.",
+          "Si tu bloques, entraîne-toi à le dire proprement : « Je ne me souviens plus du terme exact, mais le principe, c’est… ». Ça s’entraîne aussi."
+        ]
+      },
+      outro: [
+        "Le mieux reste quelqu’un qui te pose les questions : un ami du même cours, un colocataire, un parent avec ta liste sous les yeux. Il n’a pas besoin de comprendre la matière pour lire une question et dire « pourquoi ? »."
+      ]
+    },
+    {
+      id: "ecouter", title: "Entendre la bonne réponse entre deux essais",
+      paragraphs: [
+        "Il manque une étape à la plupart des méthodes : après avoir raté une question, comment remettre la bonne réponse dans ta tête sans tout relire ?",
+        "La solution : l’écouter. Tu écris ta réponse modèle une fois, proprement, puis tu l’entends autant de fois qu’il faut, dans le bus, en marchant, en faisant la vaisselle. Ton bureau reste pour les essais sans notes.",
+        "Sur [speechsynthe.si](/), c’est gratuit et sans compte :"
+      ],
+      list: {
+        items: [
+          "Colle tes réponses modèles dans la zone de texte, ou importe ton cours en PDF ou en PowerPoint (.pptx).",
+          "Commence chaque réponse par une ligne « Partie 1 : » suivie de la question, puis « Partie 2 : … », et ainsi de suite. Garde « Partie 1 : » et la question sur la même ligne, 120 caractères en tout, sinon le menu n’affiche que « Partie 1 ». Le site en fait des chapitres : tu sautes directement à une question dans le menu des chapitres, et le bouton ↤ la reprend au début.",
+          "Mets sur pause avant de répondre. Pendant la lecture, le bouton PARLE devient PAUSE. Tu lances la question, tu appuies sur PAUSE, tu réponds à voix haute, puis tu reprends pour comparer.",
+          "Réécoute la phrase ratée. Le bouton ↶ 30 s recule de trente secondes. Dans le panneau COMMANDES, le menu sous le lecteur, tu peux aussi écrire « reviens 3 phrases en arrière ».",
+          "Règle la vitesse entre 0,7× et 1,5× : plus lent pour une matière nouvelle, plus rapide quand tu la connais.",
+          "Télécharge le MP3 du texte (ou des seules pages choisies dans un PDF) pour l’écouter sans écran."
+        ]
+      },
+      cta: "Écouter mes réponses modèles",
+      outro: [
+        "Ce que le site ne fait pas, pour que tu ne perdes pas de temps à le chercher : il ne conserve aucun enregistrement de ta voix (le bouton MICRO sert seulement à dicter une commande, comme « pause », et ne marche que si ton navigateur sait reconnaître la voix sur l’appareil), il ne te pose pas de questions, il ne note pas tes réponses et ne fabrique ni fiches ni quiz. Il lit ce que tu lui donnes. Les questions et le « pourquoi ? », c’est toi ou ton binôme."
+      ]
+    },
+    {
+      id: "planning", title: "Les deux dernières semaines avant l’oral",
+      paragraphs: [
+        "Un exemple pour un cours de six chapitres, à adapter :"
+      ],
+      table: {
+        caption: "Préparer un examen oral sur deux semaines", wrap: true,
+        head: ["Quand", "Ce que tu fais", "Durée"],
+        rows: [
+          ["J-14 à J-8", "Un chapitre par jour : écrire les questions, répondre sans notes, vérifier, écrire les réponses modèles", "2 à 3 h"],
+          ["J-7 à J-3", "Les questions marquées d’une croix, puis les relances (« pourquoi ? »)", "1 h 30"],
+          ["Temps morts", "Écouter les réponses modèles des questions ratées", "20 à 45 min"],
+          ["J-2", "Un oral blanc complet, chronométré avec le minuteur de ton téléphone, si possible devant quelqu’un", "1 h"],
+          ["J-1", "Relire la liste des questions, pas le cours. Répondre en une phrase à chacune", "1 h"]
+        ]
+      },
+      outro: [
+        "Si tu as plusieurs examens à caser, le [planning blocus](/planning-blocus/) montre comment répartir six cours sur trois semaines.",
+        "Pour savoir combien de temps prend l’écoute d’un texte, compte environ 5 à 6 minutes pour 1 000 mots à vitesse normale (mesures dans notre [guide sur le temps de lecture à voix haute](/temps-lecture-voix-haute/))."
+      ]
+    }
+  ],
+  faq: [
+    ["Je n’ai que trois jours. Je fais quoi ?", "Garde seulement les temps 2 et 3 : réponds à voix haute aux questions les plus probables, vérifie, recommence par celles que tu as ratées. Oublie les réponses modèles écrites au propre."],
+    ["Faut-il apprendre ses réponses par cœur ?", "Pas mot pour mot. Un examinateur repère vite une réponse récitée, et une relance la fait dérailler. Retiens la structure (réponse, explication, exemple) et les mots-clés. Les définitions et les formules, elles, gagnent à être sues exactement : notre guide pour [apprendre un cours par cœur](/apprendre-cours-par-coeur/) explique comment."],
+    ["Le site peut-il m’interroger ?", "Non. Il lit à voix haute le texte que tu lui donnes. Si tu écris la question avant la réponse et que tu mets sur pause entre les deux, tu obtiens un effet proche, mais personne ne vérifie ce que tu dis."],
+    ["Est-ce que ça marche pour un oral en anglais ?", "Le site reconnaît un texte en anglais et le lit avec une voix anglaise (accent américain). Il ne corrige pas ta prononciation."],
+    ["Mes cours sont-ils envoyés quelque part ?", "Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis : l’option MP3 RAPIDE envoie le texte à Microsoft Azure pour fabriquer le fichier plus vite, et un lien de partage héberge une copie chiffrée du texte pendant 7 jours."]
   ]
 }];
