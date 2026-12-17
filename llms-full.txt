@@ -2,7 +2,7 @@
 
 > Du texte en audio pour réviser : écoute tes cours sans résumé et garde le MP3 pour sortir. Synthèse vocale gratuite en français et en anglais, sans compte.
 
-Generated: 2026-12-15
+Generated: 2026-12-17
 
 ---
 <!-- source: https://speechsynthe.si/ -->
@@ -11,7 +11,7 @@ Generated: 2026-12-15
 > Du texte en audio pour réviser : écoute tes cours sans résumé et garde le MP3 pour sortir. Synthèse vocale gratuite en français et en anglais, sans compte.
 
 Canonical: https://speechsynthe.si/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 ## Révise tes cours en les écoutant
 
@@ -105,6 +105,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 - [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 - [Apprendre un cours par cœur : écouter, réciter sans support, vérifier](https://speechsynthe.si/apprendre-cours-par-coeur/)
 - [Réviser un examen oral : la méthode à voix haute](https://speechsynthe.si/reviser-examen-oral/)
+- [Réviser ses partiels en 1 semaine : le plan J-7](https://speechsynthe.si/reviser-partiels-une-semaine/)
 
 ---
 <!-- source: https://speechsynthe.si/pdf-en-audio/ -->
@@ -113,7 +114,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 > Écoute tes cours PDF ou PowerPoint sans résumé, en français ou en anglais. Télécharge le MP3 pour réviser en sortant. Gratuit et sans compte.
 
 Canonical: https://speechsynthe.si/pdf-en-audio/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 ## Glisse ton cours. Écoute-le en sortant.
 
@@ -207,6 +208,7 @@ Marque un chapitre « À lire » dans PAGES, choisis la voix et la vitesse, puis
 - [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 - [Apprendre un cours par cœur : écouter, réciter sans support, vérifier](https://speechsynthe.si/apprendre-cours-par-coeur/)
 - [Réviser un examen oral : la méthode à voix haute](https://speechsynthe.si/reviser-examen-oral/)
+- [Réviser ses partiels en 1 semaine : le plan J-7](https://speechsynthe.si/reviser-partiels-une-semaine/)
 
 ---
 <!-- source: https://speechsynthe.si/text-to-speech/ -->
@@ -215,7 +217,7 @@ Marque un chapitre « À lire » dans PAGES, choisis la voix et la vitesse, puis
 > Transforme ton texte en voix : colle-le, choisis une voix et écoute ou télécharge le MP3. Synthèse vocale gratuite en français et en anglais, sans compte.
 
 Canonical: https://speechsynthe.si/text-to-speech/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 ## Colle ton texte. Écoute la suite.
 
@@ -289,6 +291,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 - [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 - [Apprendre un cours par cœur : écouter, réciter sans support, vérifier](https://speechsynthe.si/apprendre-cours-par-coeur/)
 - [Réviser un examen oral : la méthode à voix haute](https://speechsynthe.si/reviser-examen-oral/)
+- [Réviser ses partiels en 1 semaine : le plan J-7](https://speechsynthe.si/reviser-partiels-une-semaine/)
 
 ---
 <!-- source: https://speechsynthe.si/voix-off/ -->
@@ -297,7 +300,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 > Donne une voix à tes vidéos : écris ton script, écoute le résultat et télécharge le MP3. Deux voix par langue, en français et en anglais. Gratuit, sans compte.
 
 Canonical: https://speechsynthe.si/voix-off/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 ## Exemples de textes
 
@@ -377,6 +380,7 @@ Importe le MP3 dans ton logiciel de montage comme une piste audio. Ajuste sa pos
 - [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 - [Apprendre un cours par cœur : écouter, réciter sans support, vérifier](https://speechsynthe.si/apprendre-cours-par-coeur/)
 - [Réviser un examen oral : la méthode à voix haute](https://speechsynthe.si/reviser-examen-oral/)
+- [Réviser ses partiels en 1 semaine : le plan J-7](https://speechsynthe.si/reviser-partiels-une-semaine/)
 
 ---
 <!-- source: https://speechsynthe.si/message-repondeur/ -->
@@ -385,7 +389,7 @@ Importe le MP3 dans ton logiciel de montage comme une piste audio. Ajuste sa pos
 > Prépare ton message de répondeur sans t’enregistrer : adapte un exemple, choisis une voix et télécharge le MP3. Gratuit et sans compte.
 
 Canonical: https://speechsynthe.si/message-repondeur/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 ## Exemples de textes
 
@@ -473,6 +477,7 @@ Choisis la voix et la vitesse, puis appuie sur MP3. Garde l’onglet ouvert pend
 - [Apprendre en dormant : peut-on réviser en écoutant ses cours la nuit ?](https://speechsynthe.si/apprendre-en-dormant/)
 - [Apprendre un cours par cœur : écouter, réciter sans support, vérifier](https://speechsynthe.si/apprendre-cours-par-coeur/)
 - [Réviser un examen oral : la méthode à voix haute](https://speechsynthe.si/reviser-examen-oral/)
+- [Réviser ses partiels en 1 semaine : le plan J-7](https://speechsynthe.si/reviser-partiels-une-semaine/)
 
 ---
 <!-- source: https://speechsynthe.si/ecouter-ses-cours/ -->
@@ -481,7 +486,7 @@ Choisis la voix et la vitesse, puis appuie sur MP3. Garde l’onglet ouvert pend
 > Un cours à réviser dans le train ou en marchant ? Prépare ton PDF ou PowerPoint, retire les répétitions et emporte le MP3. Exemple et captures à l’appui.
 
 Canonical: https://speechsynthe.si/ecouter-ses-cours/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Tu as un cours de vingt pages à revoir et un trajet devant toi. Avec speechsynthe.si, tu peux transformer le texte de ton PDF ou PowerPoint en audio, puis télécharger le MP3 pour l’écouter sans connexion. C’est gratuit et sans compte.
 
@@ -564,7 +569,7 @@ Les documents sont traités dans ton navigateur. Si tu choisis PARTAGER, une cop
 > Transforme les diapos de ton cours PowerPoint (.pptx) en MP3 à écouter hors ligne, une diapo par chapitre. Ce que la voix lit, ce qu’elle laisse de côté.
 
 Canonical: https://speechsynthe.si/powerpoint-en-mp3/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Ton prof a déposé son cours en PowerPoint et tu voudrais le réviser dans le bus ou en marchant. Avec speechsynthe.si, tu importes le fichier .pptx, la radio lit le texte de tes diapos et tu télécharges le MP3. C’est gratuit, sans compte, et ta présentation est lue sur ton appareil.
 
@@ -648,7 +653,7 @@ Dans les deux cas, l’audio sert mieux la révision si tu l’écoutes par peti
 > Ton cours PDF lu à voix haute sur ton téléphone, sans installer d’application : choisis les pages du doigt, écoute, puis garde le MP3 pour le trajet.
 
 Canonical: https://speechsynthe.si/pdf-voix-haute-telephone/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Ton cours est un PDF sur ton téléphone et tu préférerais l’écouter plutôt que de le relire sur un petit écran. Pas besoin d’installer une application : speechsynthe.si s’ouvre dans le navigateur. Tu importes le PDF, la radio le lit à voix haute, et tu peux télécharger le MP3. C’est gratuit et sans compte.
 
@@ -730,7 +735,7 @@ Tes documents restent sur ton appareil. Si tu appuies sur PARTAGER, une copie ch
 > Polycopié passé au scanner ou photos de pages : fais reconnaître le texte sur ton appareil, corrige-le, puis écoute ton cours ou garde le MP3.
 
 Canonical: https://speechsynthe.si/pdf-scanne-a-voix-haute/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Ton cours est un polycopié passé au scanner, ou une série de photos de pages réunies en PDF. Tu l’ouvres pour l’écouter et rien ne se passe : il n’y a pas de texte, seulement des images. Avec speechsynthe.si, tu peux faire reconnaître ce texte dans ton navigateur, le relire, puis l’écouter ou le télécharger en MP3. C’est gratuit et sans compte.
 
@@ -811,7 +816,7 @@ Enfin, la reconnaissance ne fonctionne que sur les PDF. Si ton PowerPoint est fa
 > Mesuré sur un cours de 669 mots : 188 mots par minute avec la voix Jessica, 175 avec Tom. Durées de 1 000 à 10 000 mots et effet de la vitesse.
 
 Canonical: https://speechsynthe.si/temps-lecture-voix-haute/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Avant de transformer un cours en audio, une question revient : combien de temps va durer l’écoute ? Nous avons mesuré la réponse avec les deux voix de synthèse françaises de speechsynthe.si, sur un texte de cours écrit pour l’occasion. Cette page donne les chiffres obtenus, la méthode, et une table pour estimer la durée de ton propre cours.
 
@@ -920,7 +925,7 @@ Ils ne disent rien de ce que tu retiens. Une heure d’écoute n’équivaut pas
 > Un « podcast » de cours peut être un dialogue d’IA qui résume, ou ton cours lu mot pour mot. Comment faire le second, gratuitement, un MP3 par chapitre.
 
 Canonical: https://speechsynthe.si/cours-en-podcast/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Tu voudrais réviser ton cours en l’écoutant, comme un podcast, dans le train ou en marchant. En cherchant comment le transformer, tu tombes surtout sur des outils d’intelligence artificielle qui fabriquent une émission à deux voix à partir de ton PDF. C’est une possibilité. Il en existe une autre : faire lire ton cours tel qu’il est écrit, et l’emporter en MP3. Ce guide explique la différence, puis montre comment faire la seconde avec speechsynthe.si, gratuitement et sans compte.
 
@@ -1015,7 +1020,7 @@ Rien n’empêche de combiner les deux formats. Un podcast généré peut t’ai
 > Un texte ou un cours en anglais à écouter ? Quand la radio prend une voix anglaise, pourquoi une phrase seule reste en français, et le cas du cours mixte.
 
 Canonical: https://speechsynthe.si/texte-anglais-voix-haute/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Tu as un article en anglais à préparer, un chapitre de ton syllabus rédigé en anglais ou un texte à lire pour ton cours de langue. Tu voudrais l’entendre lu à voix haute, avec une prononciation anglaise et pas un anglais prononcé à la française. Avec speechsynthe.si, c’est gratuit et sans compte : tu colles le texte, et la radio choisit seule une voix anglaise. Ce guide explique quand elle le fait, et les cas où elle reste en français.
 
@@ -1096,7 +1101,7 @@ Une voix de synthèse peut aussi mal prononcer un nom propre, un sigle ou un mot
 > Dyslexique ? speechsynthe.si lit ton PDF ou PowerPoint à voix haute et surligne le mot lu, de 0,7× à 1,5×, avec export MP3. Et ce qu’il ne fait pas.
 
 Canonical: https://speechsynthe.si/outil-lecture-dyslexie/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Tu es dyslexique, tu es dans le supérieur, et ton cours tient en quatre-vingts pages de PDF. Le lire, c’est déchiffrer ligne après ligne et arriver au bout fatigué, sans être sûr d’avoir tout compris. speechsynthe.si lit ce PDF ou ce PowerPoint à voix haute, gratuitement et sans compte. La radio a été créée par un étudiant dys pour réviser en écoutant. Cette page dit ce qu’elle fait pour un lecteur dys, et surtout ce qu’elle ne fait pas.
 
@@ -1173,7 +1178,7 @@ Garde le PDF sous les yeux pour les tableaux, les schémas et les formules : ent
 > Un exemple de planning blocus sur 3 semaines pour 6 cours : quoi faire au bureau, quoi écouter dans le bus, et combien de temps prend chaque cours.
 
 Canonical: https://speechsynthe.si/planning-blocus/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Six cours. Trois semaines. Et chaque soir, la même pensée : « je n’aurai jamais le temps de tout relire ».
 
@@ -1281,7 +1286,7 @@ Oui. Pas de compte, pas de carte bancaire, rien à installer.
 
 ## À lire aussi
 
-- [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots.
+- [Réviser ses partiels en 1 semaine](https://speechsynthe.si/reviser-partiels-une-semaine/) : la version courte : le plan J-7, et quoi faire s’il ne reste que 3 jours.
 - [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : ce qui vaut encore la peine d’être écouté la veille, et un MP3 prêt pour le trajet du matin.
 - [Apprendre un cours par cœur](https://speechsynthe.si/apprendre-cours-par-coeur/) : découper son PDF en passages, les écouter, les réciter sans support, puis vérifier.
 
@@ -1296,7 +1301,7 @@ Oui. Pas de compte, pas de carte bancaire, rien à installer.
 > La veille d’un examen, tout ne s’écoute pas. Les passages à réécouter, ceux à laisser sur papier, et un MP3 prêt pour le trajet du matin.
 
 Canonical: https://speechsynthe.si/reviser-veille-examen/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Ton examen est demain. Tu ne vas pas relire tout le syllabus ce soir, et tu te demandes ce que tu pourrais encore écouter : pendant le repas, dans le bus demain matin, dans la file devant l’auditoire. speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais la veille, le temps est compté et tout ne vaut pas la peine d’être écouté. Ce guide t’aide à choisir les quelques passages qui méritent encore ton oreille, à les préparer en quelques minutes, et à garder le reste de la soirée pour ce qui compte davantage.
 
@@ -1365,6 +1370,7 @@ Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée d
 ## À lire aussi
 
 - [Planning blocus](https://speechsynthe.si/planning-blocus/) : un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts.
+- [Réviser ses partiels en 1 semaine](https://speechsynthe.si/reviser-partiels-une-semaine/) : le plan J-7, jour par jour, et la version en 3 jours.
 - [Combien de temps dure l’écoute d’un cours ?](https://speechsynthe.si/temps-lecture-voix-haute/) : nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots.
 - [Lire un PDF à voix haute sur son téléphone](https://speechsynthe.si/pdf-voix-haute-telephone/) : choisir les pages du doigt et préparer le MP3 avant de partir.
 - [Écouter ses cours pour réviser](https://speechsynthe.si/ecouter-ses-cours/) : la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3, avec un cours d’exemple.
@@ -1383,7 +1389,7 @@ Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée d
 > Rester assis à lire est difficile ? Découper un cours en blocs audio, écouter en marchant, puis se tester : ce qui peut aider, et les limites.
 
 Canonical: https://speechsynthe.si/reviser-avec-un-tdah/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Tu as un TDAH, ou tu te reconnais dans la description, et ton cours t’attend en PDF. Souvent, le problème n’est pas de le comprendre : c’est de rester assis devant, de démarrer, puis de tenir sans décrocher au bout de deux paragraphes. Écouter ce cours pourrait-il t’aider ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qu’on sait de l’écoute pour des étudiants avec un trouble de l’attention, comment découper un cours en petits blocs, et ce que la radio ne fera pas pour toi.
 
@@ -1462,7 +1468,7 @@ Ce qu’elle peut t’apporter tient en peu de choses : une autre porte d’entr
 > Mettre son cours en audio et dormir avec ? La recherche ne montre pas qu’on retient un cours nouveau en dormant. Ce qui aide : réviser avant, puis dormir.
 
 Canonical: https://speechsynthe.si/apprendre-en-dormant/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Le blocus approche, et une idée revient chaque année : mettre son cours en audio, lancer la lecture au moment de se coucher, et le retrouver dans sa tête au réveil. speechsynthe.si transforme tes PDF et tes PowerPoint en MP3, gratuitement et sans compte : la question se pose donc vraiment. Ce guide résume ce que dit la recherche sur l’apprentissage pendant le sommeil, ce qu’elle ne dit pas, et comment placer l’écoute le soir sans y perdre ta nuit.
 
@@ -1545,7 +1551,7 @@ Ce que nous te conseillons tient en une phrase : écoute ton cours avant de dorm
 > Définitions, dates, articles : ce qui s’apprend mot pour mot. Découper son PDF, l’écouter, le réciter sans support, puis recommencer les jours suivants.
 
 Canonical: https://speechsynthe.si/apprendre-cours-par-coeur/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Ton cours fait quarante pages, et l’examen demande certaines définitions au mot près. Tu les relis, tu as l’impression de les connaître, puis elles s’effacent dès que tu fermes le PDF. Écouter ces passages peut-il aider à les retenir ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qui mérite d’être appris par cœur, comment découper un cours dense en passages récitables, et une méthode simple : écouter, réciter sans regarder, vérifier.
 
@@ -1625,7 +1631,7 @@ Ce que l’écoute t’apporte tient en peu de choses : entendre la formulation 
 > Tu sais ton cours, mais devant l’examinateur les mots ne viennent pas. Trois temps pour répondre à voix haute, vérifier, puis répéter jusqu’au jour J.
 
 Canonical: https://speechsynthe.si/reviser-examen-oral/
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Devant le prof, tu ouvres la bouche… et rien ne sort dans le bon ordre. Tu connais ton cours, pourtant : relu trois fois, surligné, résumé.
 
@@ -1736,6 +1742,133 @@ Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis :
 - [Apprendre un cours par cœur](https://speechsynthe.si/apprendre-cours-par-coeur/) : pour les définitions à savoir au mot près : écouter, réciter, vérifier.
 - [Planning blocus](https://speechsynthe.si/planning-blocus/) : un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts.
 - [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : les quelques passages qui valent encore une écoute, et ce qui doit rester sur papier.
+
+[Écouter mon cours](https://speechsynthe.si/)
+
+[Consulter le mode d’emploi](https://speechsynthe.si/#mode-emploi)
+
+---
+<!-- source: https://speechsynthe.si/reviser-partiels-une-semaine/ -->
+# Réviser ses partiels en 1 semaine : le plan J-7
+
+> Sept jours avant tes partiels : le plan jour par jour, ce qui se fait au bureau, ce qui s’écoute dans le bus, et la version si tu n’as que 3 jours.
+
+Canonical: https://speechsynthe.si/reviser-partiels-une-semaine/
+Last updated: 2026-12-17
+
+Une semaine. Cinq partiels. Et la moitié de tes cours que tu n’as pas encore vraiment ouverts.
+
+Le réflexe, c’est de tout relire une fois, du premier chapitre au dernier, en espérant que ça tienne. C’est précisément ce qui coule une semaine de révision : tu passes sept jours à relire, et tu arrives devant la copie sans t’être testé une seule fois.
+
+## Le plan J-7, jour par jour
+
+Le jour J, c’est ton premier partiel. À adapter, mais garde l’ordre.
+
+Réviser ses partiels en une semaine
+
+| Jour | Au bureau | En dehors (trajet, repas, marche) |
+| --- | --- | --- |
+| J-7 | Trier chaque cours en trois listes (voir plus bas). Rassembler les anciens examens et les questions données en cours | Rien d’obligatoire. Si tu veux, écoute un chapitre de la liste « à sauver » |
+| J-6 et J-5 | Liste « à sauver » de chaque cours, dans l’ordre des examens : un chapitre à la fois, lu une fois, puis les questions sans tes notes. Une croix à chaque question ratée | Écoute les chapitres travaillés le jour même |
+| J-4 | Un ancien examen du premier partiel, chronométré, puis la correction | Réécoute seulement les chapitres où tu as mis des croix |
+| J-3 | Liste « à rafraîchir » : feuille blanche (écris tout ce dont tu te souviens), puis compare avec le cours | Écoute en accéléré les chapitres « à rafraîchir » |
+| J-2 | Deuxième passage sur toutes les croix depuis J-6 | Réécoute les passages ratés, rien d’autre |
+| J-1 | Feuille blanche sur les grandes parties du premier partiel. Coucher à l’heure habituelle | Un seul MP3 court pour le trajet du matin |
+
+Pas d’ancien examen ? Avant de lire un chapitre, transforme chacun de ses titres en question. Tu y répondras sans notes. Et deux règles tiennent ce plan debout :
+
+1. Le bureau sert à comprendre et à te tester, l’écoute sert à revoir.
+2. Chaque chapitre important passe deux fois : une fois à J-6 ou J-5, puis ses points ratés à J-2. Pas trois fois le même soir.
+
+Tes partiels s’étalent sur plusieurs jours ? Le plan ne change pas jusqu’au premier. Ensuite, chaque soirée et chaque jour libre entre deux examens vont au partiel suivant, et seulement à sa liste « à sauver » et à ses croix. Deux partiels coup sur coup ? La soirée entre les deux suffit pour la liste « à sauver » du second ; le reste, tu le revois en l’écoutant, pas en le relisant.
+
+## Trier : trois listes par cours
+
+Sept jours ne suffisent pas pour tout revoir à fond. Ce n’est pas grave, à condition de choisir avant de commencer, et pas à J-2 dans la panique. Pour chaque cours, fais trois listes de chapitres :
+
+- À sauver : ce qui pèse le plus dans la note, les chapitres sur lesquels le prof a insisté, ceux qui tombent dans les anciens examens. C’est là que vont tes meilleures heures.
+- À rafraîchir : ce que tu as déjà travaillé pendant le semestre et qui doit juste revenir.
+- À mettre de côté : les détails, les annexes, les chapitres que tu ne pourras pas reprendre de zéro en une semaine. Tu y reviens seulement s’il reste du temps.
+
+Écris-les sur une feuille. Ça prend une heure à J-7, et ça t’en fait gagner bien plus ensuite.
+
+## Pourquoi se tester rapporte plus que relire
+
+En relisant, tu vérifies que tu reconnais. Le partiel, lui, demande de produire : une définition, un plan, un exemple, sans le cours sous les yeux.
+
+Deux résultats de recherche expliquent la forme du plan :
+
+- Écrire de mémoire bat la relecture. Une semaine après, les étudiants qui avaient écrit de mémoire ce qu’ils savaient d’un texte en retrouvaient plus que ceux qui l’avaient relu plusieurs fois (Roediger et Karpicke, 2006).
+- Espacer vaut mieux que répéter d’affilée. Revoir une matière en deux fois, avec quelques jours entre les deux, la fait mieux tenir que la même durée en une seule séance (Cepeda et ses collègues, 2006).
+
+C’est pour ça que les questions viennent dès J-6, et que les croix reviennent à J-2.
+
+## Les temps morts : là où la relecture va se loger
+
+Il faut quand même revoir la matière. Mais rien n’oblige à le faire assis. Une semaine de partiels compte plein de minutes creuses : le bus, l’attente du café, le repas seul, le tour du quartier pour souffler. 45 minutes par jour pendant sept jours, c’est un peu plus de 5 heures.
+
+On a mesuré le temps d’écoute : environ 188 mots par minute à vitesse normale avec la voix Jessica (175 avec Tom), 253 en accéléré (1,5×). Un cours de 12 000 mots s’écoute donc en un peu plus d’une heure, ou en 47 minutes environ en accéléré. Tes 5 heures de temps morts suffisent, en accéléré, pour cinq cours de cette taille (environ 4 heures) ; à vitesse normale, il en faudrait environ 5 h 20.
+
+Garde sur papier les formules, les schémas et les exercices : le tri détaillé est dans le planning blocus. Et après chaque écoute, coupe le son et note sur ton téléphone les trois idées qui te restent. C’est ce petit test qui transforme l’écoute en révision.
+
+## Mettre tes cours en audio ce soir
+
+C’est ce que fait speechsynthe.si : tu y déposes ton PDF ou ton PowerPoint (.pptx), ou tu colles ton texte, et une voix te le lit. C’est gratuit et il n’y a pas de compte à créer.
+
+- Tu n’écoutes que les chapitres utiles. Dans un PDF dont le texte se sélectionne (pas un scan), le bouton PAGES te laisse marquer les passages à lire et ceux à sauter.
+- Ton cours tient dans ta poche, même hors réseau. Télécharge-le en MP3 avant de partir.
+- Tu vas plus vite sur ce que tu connais déjà. La vitesse se règle de 0,7× à 1,5×. À 1,5×, l’écoute prend environ un quart de temps en moins.
+- Une phrase t’a échappé ? Le bouton ↶ 30 s la repasse.
+- Tu retrouves ta place le lendemain. MES COURS garde jusqu’à 20 cours sur ton appareil, chacun avec l’endroit où tu t’étais arrêté.
+
+[Mettre mon premier cours en audio →](https://speechsynthe.si/)
+
+Ce que le site ne fait pas : il lit ce que tu lui donnes, il ne résume pas, n’explique pas, ne pose pas de questions et ne fabrique ni fiches ni quiz. Les questions, c’est toi.
+
+Prépare ce soir le premier chapitre de ta liste « à sauver ». Demain matin, dans le bus, ta première relecture de la semaine sera faite.
+
+## S’il ne te reste que 3 jours
+
+Même logique, en plus serré. Une seule chose par jour :
+
+- J-3 : tri en dix minutes, puis les questions sur la liste « à sauver » de chaque cours, en commençant par le premier partiel.
+- J-2 : un ancien examen ou les questions du cours, chronométré, puis un second passage sur les croix.
+- J-1 : les croix restantes, une feuille blanche, et une nuit complète.
+
+L’écoute se limite aux réponses que tu as ratées, pas au cours entier. Pour la dernière soirée, notre guide pour réviser la veille d’un examen détaille ce qui vaut encore la peine d’être écouté.
+
+## Questions fréquentes
+
+### Je n’ai encore rien commencé. C’est fichu ?
+
+Non, mais tu ne couvriras pas tout, et le tri sert à ça. Mieux vaut maîtriser la liste « à sauver » que survoler tout le programme.
+
+### Combien d’heures réviser par jour ?
+
+Aucun chiffre ne vaut pour tout le monde. Ce qui compte davantage que le total : des blocs où tu te testes vraiment, des pauses, et tes nuits. Revoir un chapitre juste avant de dormir aide même à le retenir, on l’explique dans notre guide sur l’apprentissage en dormant.
+
+### Est-ce que je peux écouter au lieu de faire des exercices ?
+
+Non. L’écoute remplace une relecture, pas le fait de te tester. Elle libère du temps de bureau, pour que tu le passes sur les questions et les exercices.
+
+### Mes cours sont scannés. Ça marche quand même ?
+
+Le site peut reconnaître le texte de pages scannées, en français ou en anglais, jusqu’à 50 pages par import. Ça peut prendre plusieurs minutes et se tromper sur des mots ou des nombres : relis le texte avant de l’écouter.
+
+### Mes cours sont-ils envoyés quelque part ?
+
+Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis : l’option MP3 RAPIDE envoie le texte à Microsoft Azure pour fabriquer le fichier plus vite, et un lien de partage héberge une copie chiffrée du texte pendant 7 jours.
+
+## Sources
+
+- [Roediger et Karpicke (2006)](https://doi.org/10.1111/j.1467-9280.2006.01693.x) : « Test-enhanced learning: Taking memory tests improves long-term retention », Psychological Science, 17(3), 249-255.
+- [Cepeda, Pashler, Vul, Wixted et Rohrer (2006)](https://doi.org/10.1037/0033-2909.132.3.354) : « Distributed practice in verbal recall tasks: A review and quantitative synthesis », Psychological Bulletin, 132(3), 354-380.
+
+## À lire aussi
+
+- [Planning blocus](https://speechsynthe.si/planning-blocus/) : la version sur trois semaines, pour six cours.
+- [Réviser un examen oral](https://speechsynthe.si/reviser-examen-oral/) : la méthode à voix haute.
+- [Apprendre un cours par cœur](https://speechsynthe.si/apprendre-cours-par-coeur/) : écouter, réciter sans support, vérifier.
 
 [Écouter mon cours](https://speechsynthe.si/)
 
