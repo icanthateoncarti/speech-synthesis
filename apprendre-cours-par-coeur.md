@@ -3,7 +3,7 @@
 > Définitions, dates, articles : ce qui s’apprend mot pour mot. Découper son PDF, l’écouter, le réciter sans support, puis recommencer les jours suivants.
 
 Canonical: https://speechsynthe.si/apprendre-cours-par-coeur/
-Last updated: 2026-12-17
+Last updated: 2026-12-21
 
 Ton cours fait quarante pages, et l’examen demande certaines définitions au mot près. Tu les relis, tu as l’impression de les connaître, puis elles s’effacent dès que tu fermes le PDF. Écouter ces passages peut-il aider à les retenir ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qui mérite d’être appris par cœur, comment découper un cours dense en passages récitables, et une méthode simple : écouter, réciter sans regarder, vérifier.
 

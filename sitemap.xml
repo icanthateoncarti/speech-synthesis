@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://speechsynthe.si/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://speechsynthe.si/pdf-en-audio/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://speechsynthe.si/text-to-speech/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://speechsynthe.si/voix-off/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://speechsynthe.si/message-repondeur/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://speechsynthe.si/ecouter-ses-cours/</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://speechsynthe.si/planning-blocus/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://speechsynthe.si/reviser-veille-examen/</loc>
@@ -79,5 +79,9 @@
   <url>
     <loc>https://speechsynthe.si/reviser-partiels-une-semaine/</loc>
     <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://speechsynthe.si/se-concentrer-pour-reviser/</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

@@ -29,6 +29,7 @@ Contact : [Signaler un problème](https://github.com/icanthateoncarti/speech-syn
 - [Apprendre un cours par cœur : écouter, réciter sans support, vérifier](https://speechsynthe.si/apprendre-cours-par-coeur.md): Définitions, dates, articles : ce qui s’apprend mot pour mot. Découper son PDF, l’écouter, le réciter sans support, puis recommencer les jours suivants.
 - [Réviser un examen oral : la méthode à voix haute](https://speechsynthe.si/reviser-examen-oral.md): Tu sais ton cours, mais devant l’examinateur les mots ne viennent pas. Trois temps pour répondre à voix haute, vérifier, puis répéter jusqu’au jour J.
 - [Réviser ses partiels en 1 semaine : le plan J-7](https://speechsynthe.si/reviser-partiels-une-semaine.md): Sept jours avant tes partiels : le plan jour par jour, ce qui se fait au bureau, ce qui s’écoute dans le bus, et la version si tu n’as que 3 jours.
+- [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser.md): Tu relis la même page depuis une heure ? Blocs à durée fixe, vraies pauses, téléphone, sommeil : 4 règles pour rester concentré pendant ta session.
 
 ## Agents (WebMCP)
 Sur https://speechsynthe.si/, la page déclare deux outils via `document.modelContext`, avec les paramètres `texte` (obligatoire), `voix` (`jessica` ou `tom`) et `vitesse` (0,7 à 1,5) :
@@ -36,7 +37,7 @@ Sur https://speechsynthe.si/, la page déclare deux outils via `document.modelCo
 - `exporter-mp3` : convertit le texte en MP3 et le télécharge.
 
 ## Machine-readable
-- [Contenu complet](https://speechsynthe.si/llms-full.txt): les 20 pages réunies.
+- [Contenu complet](https://speechsynthe.si/llms-full.txt): les 21 pages réunies.
 - [Catalogue Markdown](https://speechsynthe.si/markdown-catalog.json): correspondance entre les pages HTML et Markdown.
 - [Sitemap](https://speechsynthe.si/sitemap.xml): pages HTML publiques.
 - [Politique IA](https://speechsynthe.si/ai.txt): permissions, restrictions et attribution.

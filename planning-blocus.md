@@ -3,7 +3,7 @@
 > Un exemple de planning blocus sur 3 semaines pour 6 cours : quoi faire au bureau, quoi écouter dans le bus, et combien de temps prend chaque cours.
 
 Canonical: https://speechsynthe.si/planning-blocus/
-Last updated: 2026-12-17
+Last updated: 2026-12-21
 
 Six cours. Trois semaines. Et chaque soir, la même pensée : « je n’aurai jamais le temps de tout relire ».
 
@@ -113,7 +113,7 @@ Oui. Pas de compte, pas de carte bancaire, rien à installer.
 
 - [Réviser ses partiels en 1 semaine](https://speechsynthe.si/reviser-partiels-une-semaine/) : la version courte : le plan J-7, et quoi faire s’il ne reste que 3 jours.
 - [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : ce qui vaut encore la peine d’être écouté la veille, et un MP3 prêt pour le trajet du matin.
-- [Apprendre un cours par cœur](https://speechsynthe.si/apprendre-cours-par-coeur/) : découper son PDF en passages, les écouter, les réciter sans support, puis vérifier.
+- [Comment se concentrer pour réviser](https://speechsynthe.si/se-concentrer-pour-reviser/) : des blocs à durée fixe, de vraies pauses et des nuits complètes pour tenir ces trois semaines.
 
 [Écouter mon cours](https://speechsynthe.si/)
 
