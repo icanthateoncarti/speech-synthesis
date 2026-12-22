@@ -141,7 +141,8 @@ test('guide cours en podcast : tableau comparatif lisible sur mobile, liens croi
   const errors=[];
   page.on('console', msg=>{if(msg.type()==='error') errors.push(msg.text());});
   await page.goto(server.url+'/cours-en-podcast/',{waitUntil:'networkidle0'});
-  assert.match(await page.$eval('h1',el=>el.textContent), /podcast/);
+  assert.match(await page.$eval('h1',el=>el.textContent), /cours en audio/);
+  assert.match(await page.title(), /podcast/);
   const tables=await page.$$eval('.article-table table',els=>els.map(t=>({caption:t.caption?.textContent,cols:t.querySelectorAll('thead th').length,rows:t.querySelectorAll('tbody tr').length,rowHeads:t.querySelectorAll('tbody th[scope=row]').length})));
   assert.equal(tables.length,1);
   assert.equal(tables[0].cols,3);

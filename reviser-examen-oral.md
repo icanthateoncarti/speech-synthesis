@@ -3,7 +3,7 @@
 > Tu sais ton cours, mais devant l’examinateur les mots ne viennent pas. Trois temps pour répondre à voix haute, vérifier, puis répéter jusqu’au jour J.
 
 Canonical: https://speechsynthe.si/reviser-examen-oral/
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 Devant le prof, tu ouvres la bouche… et rien ne sort dans le bon ordre. Tu connais ton cours, pourtant : relu trois fois, surligné, résumé.
 

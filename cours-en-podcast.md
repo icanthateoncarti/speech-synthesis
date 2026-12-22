@@ -1,11 +1,11 @@
-# Transformer son cours en podcast : résumé IA ou cours lu ?
+# Transformer un cours en audio : podcast IA ou cours lu ?
 
-> Un « podcast » de cours peut être un dialogue d’IA qui résume, ou ton cours lu mot pour mot. Comment faire le second, gratuitement, un MP3 par chapitre.
+> Transformer un cours en audio : un podcast IA qui résume, ou ton cours lu mot pour mot, gratuitement, sans compte, avec un MP3 par chapitre à emporter.
 
 Canonical: https://speechsynthe.si/cours-en-podcast/
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
-Tu voudrais réviser ton cours en l’écoutant, comme un podcast, dans le train ou en marchant. En cherchant comment le transformer, tu tombes surtout sur des outils d’intelligence artificielle qui fabriquent une émission à deux voix à partir de ton PDF. C’est une possibilité. Il en existe une autre : faire lire ton cours tel qu’il est écrit, et l’emporter en MP3. Ce guide explique la différence, puis montre comment faire la seconde avec speechsynthe.si, gratuitement et sans compte.
+Tu voudrais transformer ton cours en audio et le réviser en l’écoutant, comme un podcast, dans le train ou en marchant. En cherchant comment le transformer, tu tombes surtout sur des outils d’intelligence artificielle qui fabriquent une émission à deux voix à partir de ton PDF. C’est une possibilité. Il en existe une autre : faire lire ton cours tel qu’il est écrit, et l’emporter en MP3. Ce guide explique la différence, puis montre comment faire la seconde avec speechsynthe.si, gratuitement et sans compte.
 
 Les deux approches ne donnent pas le même fichier et ne servent pas au même moment de l’étude. Un podcast généré par une IA raconte ton cours avec ses propres mots. Une voix de synthèse qui lit ton cours n’ajoute et ne retire rien. Aucune n’est meilleure dans l’absolu : tout dépend de ce que tu dois savoir le jour de l’examen.
 

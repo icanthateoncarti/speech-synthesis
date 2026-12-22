@@ -15,7 +15,7 @@ export const ARTICLES = [{
     { href: "/pdf-en-audio/", label: "Lire un PDF à voix haute", text: "pour un cours en PDF, avec le choix des pages et la lecture des pages scannées." },
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant de partir." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, et une table de 1 000 à 10 000 mots." },
-    { href: "/cours-en-podcast/", label: "Transformer son cours en podcast", text: "podcast résumé par une IA ou cours lu mot pour mot : ce qui change, et comment faire un MP3 par chapitre." },
+    { href: "/cours-en-podcast/", label: "Transformer un cours en audio", text: "podcast résumé par une IA ou cours lu mot pour mot : ce qui change, et comment faire un MP3 par chapitre." },
     { href: "/texte-anglais-voix-haute/", label: "Lire un texte en anglais à voix haute", text: "quand la radio prend une voix anglaise, et que faire d’un cours moitié français, moitié anglais." },
     { href: "/outil-lecture-dyslexie/", label: "Dyslexie : écouter ses cours au lieu de les déchiffrer", text: "le mot lu surligné, la vitesse, et ce que la radio ne fait pas pour un lecteur dys." },
     { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
@@ -85,7 +85,7 @@ export const ARTICLES = [{
     { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, avec un petit cours d’exemple en PDF à télécharger." },
     { href: "/pdf-en-audio/", label: "Lire un PDF à voix haute", text: "pour un cours en PDF, avec le choix des pages et la lecture des pages scannées." },
     { href: "/pdf-voix-haute-telephone/", label: "Lire un PDF à voix haute sur son téléphone", text: "choisir les pages du doigt et préparer le MP3 avant de partir." },
-    { href: "/cours-en-podcast/", label: "Transformer son cours en podcast", text: "podcast résumé par une IA ou cours lu mot pour mot : ce qui change pour réviser." }
+    { href: "/cours-en-podcast/", label: "Transformer un cours en audio", text: "podcast résumé par une IA ou cours lu mot pour mot : ce qui change pour réviser." }
   ],
   sections: [
     {
@@ -406,14 +406,14 @@ export const ARTICLES = [{
 }, {
   kind: "article",
   slug: "cours-en-podcast",
-  title: "Transformer son cours en podcast : résumé IA ou cours lu ?",
-  h1: "Transformer son cours en podcast : deux façons très différentes",
+  title: "Transformer un cours en audio : podcast IA ou cours lu ?",
+  h1: "Transformer un cours en audio : deux façons très différentes",
   navLabel: "Cours en podcast",
-  description: "Un « podcast » de cours peut être un dialogue d’IA qui résume, ou ton cours lu mot pour mot. Comment faire le second, gratuitement, un MP3 par chapitre.",
+  description: "Transformer un cours en audio : un podcast IA qui résume, ou ton cours lu mot pour mot, gratuitement, sans compte, avec un MP3 par chapitre à emporter.",
   published: "2026-11-13",
-  updated: "2026-11-13",
+  updated: "2026-12-22",
   tocTitle: "Dans cette page",
-  intro: "Tu voudrais réviser ton cours en l’écoutant, comme un podcast, dans le train ou en marchant. En cherchant comment le transformer, tu tombes surtout sur des outils d’intelligence artificielle qui fabriquent une émission à deux voix à partir de ton PDF. C’est une possibilité. Il en existe une autre : faire lire ton cours tel qu’il est écrit, et l’emporter en MP3. Ce guide explique la différence, puis montre comment faire la seconde avec speechsynthe.si, gratuitement et sans compte.",
+  intro: "Tu voudrais transformer ton cours en audio et le réviser en l’écoutant, comme un podcast, dans le train ou en marchant. En cherchant comment le transformer, tu tombes surtout sur des outils d’intelligence artificielle qui fabriquent une émission à deux voix à partir de ton PDF. C’est une possibilité. Il en existe une autre : faire lire ton cours tel qu’il est écrit, et l’emporter en MP3. Ce guide explique la différence, puis montre comment faire la seconde avec speechsynthe.si, gratuitement et sans compte.",
   premise: "Les deux approches ne donnent pas le même fichier et ne servent pas au même moment de l’étude. Un podcast généré par une IA raconte ton cours avec ses propres mots. Une voix de synthèse qui lit ton cours n’ajoute et ne retire rien. Aucune n’est meilleure dans l’absolu : tout dépend de ce que tu dois savoir le jour de l’examen.",
   related: [
     { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, avec un petit cours d’exemple en PDF à télécharger." },
@@ -1069,7 +1069,7 @@ export const ARTICLES = [{
       id: "espacer", title: "5. Recommencer les jours suivants, avec un MP3 par passage",
       paragraphs: [
         "Savoir réciter un passage ce soir ne veut pas dire le savoir dans une semaine. Reviens-y le lendemain, puis quelques jours plus tard, et commence chaque fois par réciter avant d’écouter : si le passage revient sans aide, tu peux sauter l’écoute ce jour-là.",
-        "Pour emporter tes passages, prépare-les en MP3. Marque une série de définitions dans PAGES, puis appuie sur MP3 : le fichier ne contient que les passages retenus, avec la voix et la vitesse choisies. Dès 1 500 caractères, si l’audio n’est pas encore prêt, la radio peut proposer MP3 RAPIDE : une voix proche, plus vite prête, mais ton texte est alors envoyé à Microsoft Azure. Les MP3 d’une même voix portent tous le même nom (speechsynthe-si-jessica.mp3, ou speechsynthe-si-jessica-rapide.mp3 pour MP3 RAPIDE) ; renomme chacun tout de suite, par exemple « droit-civil-definitions-1 ». Ils s’écoutent ensuite sans connexion, dans le bus ou en marchant, comme expliqué dans le guide [Transformer son cours en podcast](/cours-en-podcast/).",
+        "Pour emporter tes passages, prépare-les en MP3. Marque une série de définitions dans PAGES, puis appuie sur MP3 : le fichier ne contient que les passages retenus, avec la voix et la vitesse choisies. Dès 1 500 caractères, si l’audio n’est pas encore prêt, la radio peut proposer MP3 RAPIDE : une voix proche, plus vite prête, mais ton texte est alors envoyé à Microsoft Azure. Les MP3 d’une même voix portent tous le même nom (speechsynthe-si-jessica.mp3, ou speechsynthe-si-jessica-rapide.mp3 pour MP3 RAPIDE) ; renomme chacun tout de suite, par exemple « droit-civil-definitions-1 ». Ils s’écoutent ensuite sans connexion, dans le bus ou en marchant, comme expliqué dans le guide [Transformer un cours en audio](/cours-en-podcast/).",
         "Dans un MP3, il n’y a plus de commandes écrites ni de surlignage : c’est le bouton retour de ton lecteur audio qui sert à réentendre. Pour savoir combien de minutes représente une série, compte environ 188 mots par minute avec la voix Jessica à vitesse normale, d’après [nos mesures](/temps-lecture-voix-haute/).",
         "Dans la radio, MES COURS (menu ⋯) garde jusqu’à 20 cours, ta position et tes réglages sur cet appareil ; ils ne se synchronisent pas entre ton ordinateur et ton téléphone. La radio ne t’envoie aucun rappel : note toi-même dans ton planning quand revenir à chaque série."
       ]

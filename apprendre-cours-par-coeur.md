@@ -3,7 +3,7 @@
 > Définitions, dates, articles : ce qui s’apprend mot pour mot. Découper son PDF, l’écouter, le réciter sans support, puis recommencer les jours suivants.
 
 Canonical: https://speechsynthe.si/apprendre-cours-par-coeur/
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 Ton cours fait quarante pages, et l’examen demande certaines définitions au mot près. Tu les relis, tu as l’impression de les connaître, puis elles s’effacent dès que tu fermes le PDF. Écouter ces passages peut-il aider à les retenir ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qui mérite d’être appris par cœur, comment découper un cours dense en passages récitables, et une méthode simple : écouter, réciter sans regarder, vérifier.
 
@@ -45,7 +45,7 @@ Quand tu peux réciter la définition d’un trait, rouvre le texte et compare m
 
 Savoir réciter un passage ce soir ne veut pas dire le savoir dans une semaine. Reviens-y le lendemain, puis quelques jours plus tard, et commence chaque fois par réciter avant d’écouter : si le passage revient sans aide, tu peux sauter l’écoute ce jour-là.
 
-Pour emporter tes passages, prépare-les en MP3. Marque une série de définitions dans PAGES, puis appuie sur MP3 : le fichier ne contient que les passages retenus, avec la voix et la vitesse choisies. Dès 1 500 caractères, si l’audio n’est pas encore prêt, la radio peut proposer MP3 RAPIDE : une voix proche, plus vite prête, mais ton texte est alors envoyé à Microsoft Azure. Les MP3 d’une même voix portent tous le même nom (speechsynthe-si-jessica.mp3, ou speechsynthe-si-jessica-rapide.mp3 pour MP3 RAPIDE) ; renomme chacun tout de suite, par exemple « droit-civil-definitions-1 ». Ils s’écoutent ensuite sans connexion, dans le bus ou en marchant, comme expliqué dans le guide Transformer son cours en podcast.
+Pour emporter tes passages, prépare-les en MP3. Marque une série de définitions dans PAGES, puis appuie sur MP3 : le fichier ne contient que les passages retenus, avec la voix et la vitesse choisies. Dès 1 500 caractères, si l’audio n’est pas encore prêt, la radio peut proposer MP3 RAPIDE : une voix proche, plus vite prête, mais ton texte est alors envoyé à Microsoft Azure. Les MP3 d’une même voix portent tous le même nom (speechsynthe-si-jessica.mp3, ou speechsynthe-si-jessica-rapide.mp3 pour MP3 RAPIDE) ; renomme chacun tout de suite, par exemple « droit-civil-definitions-1 ». Ils s’écoutent ensuite sans connexion, dans le bus ou en marchant, comme expliqué dans le guide Transformer un cours en audio.
 
 Dans un MP3, il n’y a plus de commandes écrites ni de surlignage : c’est le bouton retour de ton lecteur audio qui sert à réentendre. Pour savoir combien de minutes représente une série, compte environ 188 mots par minute avec la voix Jessica à vitesse normale, d’après nos mesures.
 

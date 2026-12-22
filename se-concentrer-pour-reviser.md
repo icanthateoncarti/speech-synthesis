@@ -3,7 +3,7 @@
 > Tu relis la même page depuis une heure ? Blocs à durée fixe, vraies pauses, téléphone, sommeil : 4 règles pour rester concentré pendant ta session.
 
 Canonical: https://speechsynthe.si/se-concentrer-pour-reviser/
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 22 h. Tu lis la même page pour la troisième fois, et tu serais incapable de dire ce qu’elle raconte. Ton téléphone est posé à côté du cours, écran vers le bas, et tu sais déjà que tu vas le retourner.
 
