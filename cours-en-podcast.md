@@ -3,7 +3,7 @@
 > Transformer un cours en audio : un podcast IA qui résume, ou ton cours lu mot pour mot, gratuitement, sans compte, avec un MP3 par chapitre à emporter.
 
 Canonical: https://speechsynthe.si/cours-en-podcast/
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 Tu voudrais transformer ton cours en audio et le réviser en l’écoutant, comme un podcast, dans le train ou en marchant. En cherchant comment le transformer, tu tombes surtout sur des outils d’intelligence artificielle qui fabriquent une émission à deux voix à partir de ton PDF. C’est une possibilité. Il en existe une autre : faire lire ton cours tel qu’il est écrit, et l’emporter en MP3. Ce guide explique la différence, puis montre comment faire la seconde avec speechsynthe.si, gratuitement et sans compte.
 

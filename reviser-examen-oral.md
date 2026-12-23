@@ -3,7 +3,7 @@
 > Tu sais ton cours, mais devant l’examinateur les mots ne viennent pas. Trois temps pour répondre à voix haute, vérifier, puis répéter jusqu’au jour J.
 
 Canonical: https://speechsynthe.si/reviser-examen-oral/
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 Devant le prof, tu ouvres la bouche… et rien ne sort dans le bon ordre. Tu connais ton cours, pourtant : relu trois fois, surligné, résumé.
 
@@ -113,7 +113,7 @@ Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis :
 
 - [Apprendre un cours par cœur](https://speechsynthe.si/apprendre-cours-par-coeur/) : pour les définitions à savoir au mot près : écouter, réciter, vérifier.
 - [Planning blocus](https://speechsynthe.si/planning-blocus/) : un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts.
-- [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : les quelques passages qui valent encore une écoute, et ce qui doit rester sur papier.
+- [Réviser en groupe ou à deux](https://speechsynthe.si/reviser-en-groupe/) : expliquer cours fermé et s’interroger à tour de rôle, en 90 minutes.
 
 [Écouter mon cours](https://speechsynthe.si/)
 

@@ -3,7 +3,7 @@
 > Sept jours avant tes partiels : le plan jour par jour, ce qui se fait au bureau, ce qui s’écoute dans le bus, et la version si tu n’as que 3 jours.
 
 Canonical: https://speechsynthe.si/reviser-partiels-une-semaine/
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 Une semaine. Cinq partiels. Et la moitié de tes cours que tu n’as pas encore vraiment ouverts.
 
