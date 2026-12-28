@@ -3,7 +3,7 @@
 > Prépare ton message de répondeur sans t’enregistrer : adapte un exemple, choisis une voix et télécharge le MP3. Gratuit et sans compte.
 
 Canonical: https://speechsynthe.si/message-repondeur/
-Last updated: 2026-12-23
+Last updated: 2026-12-28
 
 ## Exemples de textes
 
@@ -94,3 +94,4 @@ Choisis la voix et la vitesse, puis appuie sur MP3. Garde l’onglet ouvert pend
 - [Réviser ses partiels en 1 semaine : le plan J-7](https://speechsynthe.si/reviser-partiels-une-semaine/)
 - [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser/)
 - [Réviser en groupe ou à deux : la méthode en 4 temps](https://speechsynthe.si/reviser-en-groupe/)
+- [Comment faire un résumé de cours : la méthode en 4 étapes](https://speechsynthe.si/resume-de-cours/)

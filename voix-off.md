@@ -3,7 +3,7 @@
 > Donne une voix à tes vidéos : écris ton script, écoute le résultat et télécharge le MP3. Deux voix par langue, en français et en anglais. Gratuit, sans compte.
 
 Canonical: https://speechsynthe.si/voix-off/
-Last updated: 2026-12-23
+Last updated: 2026-12-28
 
 ## Exemples de textes
 
@@ -86,3 +86,4 @@ Importe le MP3 dans ton logiciel de montage comme une piste audio. Ajuste sa pos
 - [Réviser ses partiels en 1 semaine : le plan J-7](https://speechsynthe.si/reviser-partiels-une-semaine/)
 - [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser/)
 - [Réviser en groupe ou à deux : la méthode en 4 temps](https://speechsynthe.si/reviser-en-groupe/)
+- [Comment faire un résumé de cours : la méthode en 4 étapes](https://speechsynthe.si/resume-de-cours/)

@@ -1017,7 +1017,7 @@ export const ARTICLES = [{
   navLabel: "Par cœur",
   description: "Définitions, dates, articles : ce qui s’apprend mot pour mot. Découper son PDF, l’écouter, le réciter sans support, puis recommencer les jours suivants.",
   published: "2026-12-07",
-  updated: "2026-12-07",
+  updated: "2026-12-28",
   tocTitle: "Dans cette page",
   intro: "Ton cours fait quarante pages, et l’examen demande certaines définitions au mot près. Tu les relis, tu as l’impression de les connaître, puis elles s’effacent dès que tu fermes le PDF. Écouter ces passages peut-il aider à les retenir ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qui mérite d’être appris par cœur, comment découper un cours dense en passages récitables, et une méthode simple : écouter, réciter sans regarder, vérifier.",
   premise: "Écouter un passage ne suffit pas à le savoir par cœur : c’est une façon de le repasser, comme une relecture. Ce qui fixe un texte mot pour mot, c’est de le redire sans support, de vérifier ce qui manque, et de recommencer les jours suivants. La radio sert à la première partie et à la vérification ; la récitation, c’est toi.",
@@ -1025,7 +1025,7 @@ export const ARTICLES = [{
     { href: "/planning-blocus/", label: "Planning blocus", text: "un exemple sur trois semaines pour six cours : se tester au bureau, écouter dans les temps morts." },
     { href: "/ecouter-ses-cours/", label: "Écouter ses cours pour réviser", text: "la méthode pas à pas, du PDF ou du PowerPoint jusqu’au MP3." },
     { href: "/temps-lecture-voix-haute/", label: "Combien de temps dure l’écoute d’un cours ?", text: "nos mesures avec les deux voix, pour savoir combien de minutes dure un passage." },
-    { href: "/reviser-veille-examen/", label: "Réviser la veille d’un examen", text: "les quelques passages qui valent encore une écoute, et ce qui doit rester sur papier." },
+    { href: "/resume-de-cours/", label: "Comment faire un résumé de cours", text: "trier, écrire de mémoire, compléter, réciter : la méthode en 4 étapes." },
     { href: "/reviser-examen-oral/", label: "Réviser un examen oral", text: "quand il ne suffit pas de réciter : répondre aux questions et aux relances, à voix haute." }
   ],
   sources: [
@@ -1534,5 +1534,109 @@ export const ARTICLES = [{
     ["On n’a pas tous le même niveau. C’est un problème ?", "Non, à condition que chacun explique à son tour. Celui qui est en avance apprend en expliquant ; celui qui est en retard repart avec une liste précise."],
     ["Le site peut-il faire les questions, les fiches ou un quiz ?", "Non. Il lit à voix haute ce que tu lui donnes : ton cours, ou les questions que tu as écrites. Les questions, c’est le travail du temps 1."],
     ["Mes cours sont-ils envoyés quelque part ?", "Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis : l’option MP3 RAPIDE envoie le texte à Microsoft Azure pour fabriquer le fichier plus vite, et un lien de partage héberge une copie chiffrée du texte pendant 7 jours. Toute personne qui a le lien complet peut l’ouvrir : partage-le seulement avec ton groupe."]
+  ]
+}, {
+  kind: "article",
+  slug: "resume-de-cours",
+  title: "Comment faire un résumé de cours : la méthode en 4 étapes",
+  h1: "Comment faire un résumé de cours : la méthode en 4 étapes",
+  navLabel: "Faire un résumé de cours",
+  description: "Ton résumé fait la moitié du cours ? Trier, écrire de mémoire, compléter, réciter : 4 étapes pour un résumé de cours qui sert vraiment à l’examen.",
+  published: "2026-12-28",
+  updated: "2026-12-28",
+  tocTitle: "Dans cette page",
+  intro: "Trois heures sur un chapitre, quatre pages de résumé bien propres, et le lendemain tu ne sais plus en dire une phrase sans regarder. Tu n’as pas résumé ton cours : tu l’as recopié en plus court.",
+  premise: "Le problème ne vient pas de ton écriture ni de tes couleurs. Un résumé fait le cours ouvert sous les yeux te demande seulement de choisir quoi recopier. À aucun moment tu n’as dû retrouver une idée toi-même. Or c’est ce que l’examen va te demander.",
+  related: [
+    { href: "/apprendre-cours-par-coeur/", label: "Apprendre un cours par cœur", text: "pour les définitions et les listes à restituer mot pour mot." },
+    { href: "/planning-blocus/", label: "Planning blocus", text: "trois semaines pour six cours, avec le test de deux minutes." },
+    { href: "/ecouter-ses-cours/", label: "Écouter ses cours", text: "mettre un PDF ou un PowerPoint en audio, pas à pas." }
+  ],
+  sources: [
+    { href: "https://doi.org/10.1111/j.1467-9280.2006.01693.x", label: "Roediger et Karpicke (2006)", text: "« Test-enhanced learning: Taking memory tests improves long-term retention », Psychological Science, 17(3), 249-255." },
+    { href: "https://doi.org/10.1037/0278-7393.4.6.592", label: "Slamecka et Graf (1978)", text: "« The generation effect: Delineation of a phenomenon », Journal of Experimental Psychology: Human Learning and Memory, 4(6), 592-604." }
+  ],
+  sections: [
+    {
+      id: "methode", title: "La méthode en 4 étapes",
+      paragraphs: [],
+      list: {
+        ordered: true,
+        items: [
+          "Trier (10 minutes). Parcours le chapitre sans rien écrire. Repère le plan : les titres, les définitions, les listes, ce que le prof a répété ou dit « important ». Note seulement le plan, en une dizaine de lignes.",
+          "Écrire de mémoire (15 minutes). Ferme le cours. Sous chaque titre de ton plan, écris ce dont tu te souviens, avec tes mots, même si c’est maigre et faux par endroits. C’est le vrai travail du résumé.",
+          "Compléter (15 minutes). Rouvre le cours. Corrige ce qui est faux, ajoute ce qui manque, dans une autre couleur. Ce qui est écrit dans cette couleur, c’est ce que tu ne savais pas : c’est là que tu reviendras en premier.",
+          "Réciter (5 minutes). Le lendemain, cache ton résumé et redis-le à voix haute, titre par titre. Ce que tu n’arrives pas à redire, tu le relis, puis tu réessaies."
+        ]
+      },
+      outro: [
+        "Compte environ 40 minutes pour un chapitre moyen, puis 5 minutes de récitation le lendemain. C’est plus court que de recopier, et ce temps-là travaille ta mémoire."
+      ]
+    },
+    {
+      id: "pourquoi", title: "Pourquoi écrire de mémoire marche mieux",
+      paragraphs: [
+        "Quand tu relis, tout te paraît connu, mais reconnaître n’est pas retrouver. Roediger et Karpicke (2006) ont fait étudier un texte à des étudiants : certains le relisaient plusieurs fois, d’autres écrivaient aussitôt de mémoire ce qu’ils en retenaient, une ou trois fois, sans voir de correction. Deux jours ou une semaine plus tard, ceux qui avaient écrit de mémoire s’en souvenaient mieux, alors que relire plusieurs fois rendait les étudiants plus sûrs de retenir. Cinq minutes après, c’était l’inverse : relire donne un avantage qui ne tient pas.",
+        "Une autre série d’expériences, plus ancienne, va dans le même sens : des mots que les participants devaient trouver eux-mêmes à partir d’un indice (le contraire d’un mot donné, par exemple) étaient mieux retenus que les mêmes mots simplement lus (Slamecka et Graf, 1978). Ces expériences portaient sur des mots isolés : la méthode en 4 étapes en est notre application, pas un protocole testé."
+      ]
+    },
+    {
+      id: "garder-couper", title: "Ce qui entre dans le résumé, ce qui reste dehors",
+      paragraphs: [],
+      table: {
+        caption: "Ce qu’on garde et ce qu’on coupe dans un résumé de cours", wrap: true,
+        head: ["À garder", "À couper"],
+        rows: [
+          ["Les définitions, mot pour mot si l’examen les demande", "Les exemples longs (garde-en un, en une ligne)"],
+          ["Les listes à connaître en entier, avec leur nombre (« 4 conditions »)", "Les répétitions d’une diapo à l’autre"],
+          ["Les étapes d’un raisonnement, dans l’ordre", "Les anecdotes et digressions du cours"],
+          ["Les dates, chiffres et formules que tu dois restituer", "Ce que tu sais déjà sans réfléchir"],
+          ["Les questions des anciens examens", "Les phrases d’introduction et de transition"]
+        ]
+      },
+      outro: [
+        "Un exemple. Dans le cours : « Le contrat de vente est le contrat par lequel une personne s’oblige à livrer une chose et l’autre à la payer. Il s’agit d’un contrat très courant dans la vie quotidienne, que nous concluons plusieurs fois par jour, par exemple en achetant notre pain. » Dans le résumé : « Vente : contrat par lequel une personne s’oblige à livrer une chose et l’autre à la payer (ex. : le pain). » La définition reste entière, l’exemple tient en trois mots.",
+        "Bonne longueur : si ton résumé fait plus d’un tiers du chapitre, tu as recopié. Recommence l’étape 2 sur les parties trop longues."
+      ]
+    },
+    {
+      id: "pdf-powerpoint", title: "Ton cours est un PDF ou un PowerPoint",
+      paragraphs: [
+        "Un PowerPoint te donne déjà un plan : un titre par diapo. Mais les diapos ne disent souvent que trois mots par idée, et le reste était dit à l’oral. Pour ces cours, ton résumé doit compléter les diapos avec tes notes de cours, pas les recopier. Pense aussi aux notes du présentateur, sous les diapos, si ton prof en a mis.",
+        "Un PDF rédigé (syllabus) est l’inverse : tout y est, trop longuement. Ton travail consiste surtout à couper. Les titres et les mots en gras sont ton plan de l’étape 1.",
+        "Un PDF scanné (photos de pages) se lit comme les autres, mais tu ne peux ni copier ni rechercher dedans. Il faudra tout écrire à la main, ce qui tombe bien : c’est l’étape 2."
+      ]
+    },
+    {
+      id: "ecoute", title: "Où l’écoute aide, et où elle ne remplace rien",
+      paragraphs: [
+        "Écouter ne fait pas ton résumé à ta place. Mais l’oreille rend deux services, aux moments où tu ne peux pas écrire.",
+        "Avant l’étape 1, dans le bus ou en marchant, écoute le chapitre une fois en entier. Au bureau, tu parcours un chapitre qui ne t’est plus inconnu.",
+        "Après l’étape 3, écoute ton résumé. Tape-le, puis fais-le lire : les trous et les phrases bancales s’entendent mieux qu’ils ne se voient. Une page de résumé tapée (300 à 400 mots) dure environ deux minutes à l’oreille, à vitesse normale ; tu peux le réécouter avant la récitation du lendemain.",
+        "C’est ce que fait [speechsynthe.si](/) : tu y déposes ton PDF ou ton PowerPoint (.pptx), ou tu colles ton texte, et une voix te le lit, à la vitesse que tu choisis, de 0,7× à 1,5×. C’est gratuit et sans compte. Tu peux télécharger le MP3 pour l’écouter hors ligne, et enregistrer jusqu’à 20 cours sur ton appareil dans MES COURS (menu ⋯ en haut à droite, puis « Enregistrer ce cours »). Le pas à pas pour un cours entier est dans le guide [écouter ses cours](/ecouter-ses-cours/).",
+        "Ce que le site ne fait pas : il lit ton texte mot pour mot, sans fabriquer de fiche ni de quiz, et il ne lit pas les notes du présentateur d’un PowerPoint. Le tri et l’écriture de mémoire, c’est toi."
+      ],
+      cta: "Écouter mon cours avant de le résumer"
+    },
+    {
+      id: "pieges", title: "Les 4 pièges qui annulent le bénéfice",
+      paragraphs: [],
+      list: {
+        ordered: true,
+        items: [
+          "Le résumé aussi long que le cours. Au-delà d’un tiers, c’est une copie.",
+          "Tout surligner. Si toute la page est jaune, rien n’est trié.",
+          "Laisser une IA résumer sans vérifier. Un résumé automatique choisit à ta place ce qui compte, et il peut laisser tomber le détail que ton prof juge essentiel. Surtout, tu sautes l’étape 2, celle qui fait retenir.",
+          "Relire son résumé au lieu de le réciter. Un résumé relu dix fois redevient un texte familier : cache-le et redis-le."
+        ]
+      }
+    }
+  ],
+  faq: [
+    ["Le site peut-il résumer mon cours à ma place ?", "Non. Il lit le texte tel qu’il est écrit. C’est voulu : une définition reste une définition. Le résumé, c’est l’étape où tu retiens."],
+    ["Je n’ai pas le temps de résumer tous mes cours.", "Alors ne résume que les chapitres que tu ne sais pas encore redire, et pour les autres passe directement à la récitation à partir du plan. Le [planning blocus](/planning-blocus/) montre comment répartir le travail sur trois semaines."],
+    ["Fiche ou résumé, c’est pareil ?", "Presque. Une fiche est un résumé très court, souvent une page par chapitre. La méthode est la même : plan, écriture de mémoire, complément, récitation."],
+    ["Mon PDF est scanné, le site peut le lire ?", "Oui : après l’import, dans l’écran de relecture, ouvre « Texte en désordre ou incomplet ? », coche « Lire aussi les pages scannées », choisis la langue (français ou anglais), puis appuie sur « Relire le PDF ». Jusqu’à 50 pages scannées par import, reconnues sur ton appareil. Relis le texte reconnu, car la reconnaissance peut se tromper sur des mots ou des nombres. Le guide sur les [PDF scannés](/pdf-scanne-a-voix-haute/) explique comment."],
+    ["À la main ou à l’ordinateur ?", "Comme tu veux pour l’étape 2, tant que le cours est fermé. Si tu veux écouter ton résumé ensuite, il faudra le taper."]
   ]
 }];
