@@ -32,6 +32,7 @@ Contact : [Signaler un problème](https://github.com/icanthateoncarti/speech-syn
 - [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser.md): Tu relis la même page depuis une heure ? Blocs à durée fixe, vraies pauses, téléphone, sommeil : 4 règles pour rester concentré pendant ta session.
 - [Réviser en groupe ou à deux : la méthode en 4 temps](https://speechsynthe.si/reviser-en-groupe.md): Réviser à deux ou en groupe sans que la séance parte en discussion : chacun prépare seul, explique sans notes, interroge, puis note ce qui reste.
 - [Comment faire un résumé de cours : la méthode en 4 étapes](https://speechsynthe.si/resume-de-cours.md): Ton résumé fait la moitié du cours ? Trier, écrire de mémoire, compléter, réciter : 4 étapes pour un résumé de cours qui sert vraiment à l’examen.
+- [Réviser en écoutant de la musique : avec ou sans paroles ?](https://speechsynthe.si/reviser-en-ecoutant-de-la-musique.md): Ta playlist t’aide ou te gêne ? Les paroles freinent la lecture et la mémoire, l’instrumental gêne peu. Ce qu’il faut écouter, et quand couper le son.
 
 ## Agents (WebMCP)
 Sur https://speechsynthe.si/, la page déclare deux outils via `document.modelContext`, avec les paramètres `texte` (obligatoire), `voix` (`jessica` ou `tom`) et `vitesse` (0,7 à 1,5) :
@@ -39,7 +40,7 @@ Sur https://speechsynthe.si/, la page déclare deux outils via `document.modelCo
 - `exporter-mp3` : convertit le texte en MP3 et le télécharge.
 
 ## Machine-readable
-- [Contenu complet](https://speechsynthe.si/llms-full.txt): les 23 pages réunies.
+- [Contenu complet](https://speechsynthe.si/llms-full.txt): les 24 pages réunies.
 - [Catalogue Markdown](https://speechsynthe.si/markdown-catalog.json): correspondance entre les pages HTML et Markdown.
 - [Sitemap](https://speechsynthe.si/sitemap.xml): pages HTML publiques.
 - [Politique IA](https://speechsynthe.si/ai.txt): permissions, restrictions et attribution.

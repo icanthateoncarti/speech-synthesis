@@ -2,7 +2,7 @@
 
 > Du texte en audio pour réviser : écoute tes cours sans résumé et garde le MP3 pour sortir. Synthèse vocale gratuite en français et en anglais, sans compte.
 
-Generated: 2026-12-28
+Generated: 2026-12-30
 
 ---
 <!-- source: https://speechsynthe.si/ -->
@@ -11,7 +11,7 @@ Generated: 2026-12-28
 > Du texte en audio pour réviser : écoute tes cours sans résumé et garde le MP3 pour sortir. Synthèse vocale gratuite en français et en anglais, sans compte.
 
 Canonical: https://speechsynthe.si/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Révise tes cours en les écoutant
 
@@ -109,6 +109,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 - [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser/)
 - [Réviser en groupe ou à deux : la méthode en 4 temps](https://speechsynthe.si/reviser-en-groupe/)
 - [Comment faire un résumé de cours : la méthode en 4 étapes](https://speechsynthe.si/resume-de-cours/)
+- [Réviser en écoutant de la musique : avec ou sans paroles ?](https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/)
 
 ---
 <!-- source: https://speechsynthe.si/pdf-en-audio/ -->
@@ -117,7 +118,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 > Écoute tes cours PDF ou PowerPoint sans résumé, en français ou en anglais. Télécharge le MP3 pour réviser en sortant. Gratuit et sans compte.
 
 Canonical: https://speechsynthe.si/pdf-en-audio/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Glisse ton cours. Écoute-le en sortant.
 
@@ -215,6 +216,7 @@ Marque un chapitre « À lire » dans PAGES, choisis la voix et la vitesse, puis
 - [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser/)
 - [Réviser en groupe ou à deux : la méthode en 4 temps](https://speechsynthe.si/reviser-en-groupe/)
 - [Comment faire un résumé de cours : la méthode en 4 étapes](https://speechsynthe.si/resume-de-cours/)
+- [Réviser en écoutant de la musique : avec ou sans paroles ?](https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/)
 
 ---
 <!-- source: https://speechsynthe.si/text-to-speech/ -->
@@ -223,7 +225,7 @@ Marque un chapitre « À lire » dans PAGES, choisis la voix et la vitesse, puis
 > Transforme ton texte en voix : colle-le, choisis une voix et écoute ou télécharge le MP3. Synthèse vocale gratuite en français et en anglais, sans compte.
 
 Canonical: https://speechsynthe.si/text-to-speech/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Colle ton texte. Écoute la suite.
 
@@ -301,6 +303,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 - [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser/)
 - [Réviser en groupe ou à deux : la méthode en 4 temps](https://speechsynthe.si/reviser-en-groupe/)
 - [Comment faire un résumé de cours : la méthode en 4 étapes](https://speechsynthe.si/resume-de-cours/)
+- [Réviser en écoutant de la musique : avec ou sans paroles ?](https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/)
 
 ---
 <!-- source: https://speechsynthe.si/voix-off/ -->
@@ -309,7 +312,7 @@ Ouvre le menu ⋯ en haut à droite : MES COURS enregistre le texte, les réglag
 > Donne une voix à tes vidéos : écris ton script, écoute le résultat et télécharge le MP3. Deux voix par langue, en français et en anglais. Gratuit, sans compte.
 
 Canonical: https://speechsynthe.si/voix-off/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Exemples de textes
 
@@ -393,6 +396,7 @@ Importe le MP3 dans ton logiciel de montage comme une piste audio. Ajuste sa pos
 - [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser/)
 - [Réviser en groupe ou à deux : la méthode en 4 temps](https://speechsynthe.si/reviser-en-groupe/)
 - [Comment faire un résumé de cours : la méthode en 4 étapes](https://speechsynthe.si/resume-de-cours/)
+- [Réviser en écoutant de la musique : avec ou sans paroles ?](https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/)
 
 ---
 <!-- source: https://speechsynthe.si/message-repondeur/ -->
@@ -401,7 +405,7 @@ Importe le MP3 dans ton logiciel de montage comme une piste audio. Ajuste sa pos
 > Prépare ton message de répondeur sans t’enregistrer : adapte un exemple, choisis une voix et télécharge le MP3. Gratuit et sans compte.
 
 Canonical: https://speechsynthe.si/message-repondeur/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 ## Exemples de textes
 
@@ -493,6 +497,7 @@ Choisis la voix et la vitesse, puis appuie sur MP3. Garde l’onglet ouvert pend
 - [Comment se concentrer pour réviser : 4 règles simples](https://speechsynthe.si/se-concentrer-pour-reviser/)
 - [Réviser en groupe ou à deux : la méthode en 4 temps](https://speechsynthe.si/reviser-en-groupe/)
 - [Comment faire un résumé de cours : la méthode en 4 étapes](https://speechsynthe.si/resume-de-cours/)
+- [Réviser en écoutant de la musique : avec ou sans paroles ?](https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/)
 
 ---
 <!-- source: https://speechsynthe.si/ecouter-ses-cours/ -->
@@ -501,7 +506,7 @@ Choisis la voix et la vitesse, puis appuie sur MP3. Garde l’onglet ouvert pend
 > Un cours à réviser dans le train ou en marchant ? Prépare ton PDF ou PowerPoint, retire les répétitions et emporte le MP3. Exemple et captures à l’appui.
 
 Canonical: https://speechsynthe.si/ecouter-ses-cours/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Tu as un cours de vingt pages à revoir et un trajet devant toi. Avec speechsynthe.si, tu peux transformer le texte de ton PDF ou PowerPoint en audio, puis télécharger le MP3 pour l’écouter sans connexion. C’est gratuit et sans compte.
 
@@ -584,7 +589,7 @@ Les documents sont traités dans ton navigateur. Si tu choisis PARTAGER, une cop
 > Transforme les diapos de ton cours PowerPoint (.pptx) en MP3 à écouter hors ligne, une diapo par chapitre. Ce que la voix lit, ce qu’elle laisse de côté.
 
 Canonical: https://speechsynthe.si/powerpoint-en-mp3/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Ton prof a déposé son cours en PowerPoint et tu voudrais le réviser dans le bus ou en marchant. Avec speechsynthe.si, tu importes le fichier .pptx, la radio lit le texte de tes diapos et tu télécharges le MP3. C’est gratuit, sans compte, et ta présentation est lue sur ton appareil.
 
@@ -668,7 +673,7 @@ Dans les deux cas, l’audio sert mieux la révision si tu l’écoutes par peti
 > Ton cours PDF lu à voix haute sur ton téléphone, sans installer d’application : choisis les pages du doigt, écoute, puis garde le MP3 pour le trajet.
 
 Canonical: https://speechsynthe.si/pdf-voix-haute-telephone/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Ton cours est un PDF sur ton téléphone et tu préférerais l’écouter plutôt que de le relire sur un petit écran. Pas besoin d’installer une application : speechsynthe.si s’ouvre dans le navigateur. Tu importes le PDF, la radio le lit à voix haute, et tu peux télécharger le MP3. C’est gratuit et sans compte.
 
@@ -750,7 +755,7 @@ Tes documents restent sur ton appareil. Si tu appuies sur PARTAGER, une copie ch
 > Polycopié passé au scanner ou photos de pages : fais reconnaître le texte sur ton appareil, corrige-le, puis écoute ton cours ou garde le MP3.
 
 Canonical: https://speechsynthe.si/pdf-scanne-a-voix-haute/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Ton cours est un polycopié passé au scanner, ou une série de photos de pages réunies en PDF. Tu l’ouvres pour l’écouter et rien ne se passe : il n’y a pas de texte, seulement des images. Avec speechsynthe.si, tu peux faire reconnaître ce texte dans ton navigateur, le relire, puis l’écouter ou le télécharger en MP3. C’est gratuit et sans compte.
 
@@ -831,7 +836,7 @@ Enfin, la reconnaissance ne fonctionne que sur les PDF. Si ton PowerPoint est fa
 > Mesuré sur un cours de 669 mots : 188 mots par minute avec la voix Jessica, 175 avec Tom. Durées de 1 000 à 10 000 mots et effet de la vitesse.
 
 Canonical: https://speechsynthe.si/temps-lecture-voix-haute/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Avant de transformer un cours en audio, une question revient : combien de temps va durer l’écoute ? Nous avons mesuré la réponse avec les deux voix de synthèse françaises de speechsynthe.si, sur un texte de cours écrit pour l’occasion. Cette page donne les chiffres obtenus, la méthode, et une table pour estimer la durée de ton propre cours.
 
@@ -940,7 +945,7 @@ Ils ne disent rien de ce que tu retiens. Une heure d’écoute n’équivaut pas
 > Transformer un cours en audio : un podcast IA qui résume, ou ton cours lu mot pour mot, gratuitement, sans compte, avec un MP3 par chapitre à emporter.
 
 Canonical: https://speechsynthe.si/cours-en-podcast/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Tu voudrais transformer ton cours en audio et le réviser en l’écoutant, comme un podcast, dans le train ou en marchant. En cherchant comment le transformer, tu tombes surtout sur des outils d’intelligence artificielle qui fabriquent une émission à deux voix à partir de ton PDF. C’est une possibilité. Il en existe une autre : faire lire ton cours tel qu’il est écrit, et l’emporter en MP3. Ce guide explique la différence, puis montre comment faire la seconde avec speechsynthe.si, gratuitement et sans compte.
 
@@ -1035,7 +1040,7 @@ Rien n’empêche de combiner les deux formats. Un podcast généré peut t’ai
 > Un texte ou un cours en anglais à écouter ? Quand la radio prend une voix anglaise, pourquoi une phrase seule reste en français, et le cas du cours mixte.
 
 Canonical: https://speechsynthe.si/texte-anglais-voix-haute/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Tu as un article en anglais à préparer, un chapitre de ton syllabus rédigé en anglais ou un texte à lire pour ton cours de langue. Tu voudrais l’entendre lu à voix haute, avec une prononciation anglaise et pas un anglais prononcé à la française. Avec speechsynthe.si, c’est gratuit et sans compte : tu colles le texte, et la radio choisit seule une voix anglaise. Ce guide explique quand elle le fait, et les cas où elle reste en français.
 
@@ -1116,7 +1121,7 @@ Une voix de synthèse peut aussi mal prononcer un nom propre, un sigle ou un mot
 > Dyslexique ? speechsynthe.si lit ton PDF ou PowerPoint à voix haute et surligne le mot lu, de 0,7× à 1,5×, avec export MP3. Et ce qu’il ne fait pas.
 
 Canonical: https://speechsynthe.si/outil-lecture-dyslexie/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Tu es dyslexique, tu es dans le supérieur, et ton cours tient en quatre-vingts pages de PDF. Le lire, c’est déchiffrer ligne après ligne et arriver au bout fatigué, sans être sûr d’avoir tout compris. speechsynthe.si lit ce PDF ou ce PowerPoint à voix haute, gratuitement et sans compte. La radio a été créée par un étudiant dys pour réviser en écoutant. Cette page dit ce qu’elle fait pour un lecteur dys, et surtout ce qu’elle ne fait pas.
 
@@ -1193,7 +1198,7 @@ Garde le PDF sous les yeux pour les tableaux, les schémas et les formules : ent
 > Un exemple de planning blocus sur 3 semaines pour 6 cours : quoi faire au bureau, quoi écouter dans le bus, et combien de temps prend chaque cours.
 
 Canonical: https://speechsynthe.si/planning-blocus/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Six cours. Trois semaines. Et chaque soir, la même pensée : « je n’aurai jamais le temps de tout relire ».
 
@@ -1316,7 +1321,7 @@ Oui. Pas de compte, pas de carte bancaire, rien à installer.
 > La veille d’un examen, tout ne s’écoute pas. Les passages à réécouter, ceux à laisser sur papier, et un MP3 prêt pour le trajet du matin.
 
 Canonical: https://speechsynthe.si/reviser-veille-examen/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Ton examen est demain. Tu ne vas pas relire tout le syllabus ce soir, et tu te demandes ce que tu pourrais encore écouter : pendant le repas, dans le bus demain matin, dans la file devant l’auditoire. speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Mais la veille, le temps est compté et tout ne vaut pas la peine d’être écouté. Ce guide t’aide à choisir les quelques passages qui méritent encore ton oreille, à les préparer en quelques minutes, et à garder le reste de la soirée pour ce qui compte davantage.
 
@@ -1404,7 +1409,7 @@ Nous te conseillons vingt minutes d’écoute choisie plutôt qu’une soirée d
 > Rester assis à lire est difficile ? Découper un cours en blocs audio, écouter en marchant, puis se tester : ce qui peut aider, et les limites.
 
 Canonical: https://speechsynthe.si/reviser-avec-un-tdah/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Tu as un TDAH, ou tu te reconnais dans la description, et ton cours t’attend en PDF. Souvent, le problème n’est pas de le comprendre : c’est de rester assis devant, de démarrer, puis de tenir sans décrocher au bout de deux paragraphes. Écouter ce cours pourrait-il t’aider ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qu’on sait de l’écoute pour des étudiants avec un trouble de l’attention, comment découper un cours en petits blocs, et ce que la radio ne fera pas pour toi.
 
@@ -1483,7 +1488,7 @@ Ce qu’elle peut t’apporter tient en peu de choses : une autre porte d’entr
 > Mettre son cours en audio et dormir avec ? La recherche ne montre pas qu’on retient un cours nouveau en dormant. Ce qui aide : réviser avant, puis dormir.
 
 Canonical: https://speechsynthe.si/apprendre-en-dormant/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Le blocus approche, et une idée revient chaque année : mettre son cours en audio, lancer la lecture au moment de se coucher, et le retrouver dans sa tête au réveil. speechsynthe.si transforme tes PDF et tes PowerPoint en MP3, gratuitement et sans compte : la question se pose donc vraiment. Ce guide résume ce que dit la recherche sur l’apprentissage pendant le sommeil, ce qu’elle ne dit pas, et comment placer l’écoute le soir sans y perdre ta nuit.
 
@@ -1566,7 +1571,7 @@ Ce que nous te conseillons tient en une phrase : écoute ton cours avant de dorm
 > Définitions, dates, articles : ce qui s’apprend mot pour mot. Découper son PDF, l’écouter, le réciter sans support, puis recommencer les jours suivants.
 
 Canonical: https://speechsynthe.si/apprendre-cours-par-coeur/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Ton cours fait quarante pages, et l’examen demande certaines définitions au mot près. Tu les relis, tu as l’impression de les connaître, puis elles s’effacent dès que tu fermes le PDF. Écouter ces passages peut-il aider à les retenir ? speechsynthe.si lit tes PDF et tes PowerPoint à voix haute, gratuitement et sans compte. Ce guide explique ce qui mérite d’être appris par cœur, comment découper un cours dense en passages récitables, et une méthode simple : écouter, réciter sans regarder, vérifier.
 
@@ -1646,7 +1651,7 @@ Ce que l’écoute t’apporte tient en peu de choses : entendre la formulation 
 > Tu sais ton cours, mais devant l’examinateur les mots ne viennent pas. Trois temps pour répondre à voix haute, vérifier, puis répéter jusqu’au jour J.
 
 Canonical: https://speechsynthe.si/reviser-examen-oral/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Devant le prof, tu ouvres la bouche… et rien ne sort dans le bon ordre. Tu connais ton cours, pourtant : relu trois fois, surligné, résumé.
 
@@ -1769,7 +1774,7 @@ Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis :
 > Sept jours avant tes partiels : le plan jour par jour, ce qui se fait au bureau, ce qui s’écoute dans le bus, et la version si tu n’as que 3 jours.
 
 Canonical: https://speechsynthe.si/reviser-partiels-une-semaine/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Une semaine. Cinq partiels. Et la moitié de tes cours que tu n’as pas encore vraiment ouverts.
 
@@ -1896,7 +1901,7 @@ Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis :
 > Tu relis la même page depuis une heure ? Blocs à durée fixe, vraies pauses, téléphone, sommeil : 4 règles pour rester concentré pendant ta session.
 
 Canonical: https://speechsynthe.si/se-concentrer-pour-reviser/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 22 h. Tu lis la même page pour la troisième fois, et tu serais incapable de dire ce qu’elle raconte. Ton téléphone est posé à côté du cours, écran vers le bas, et tu sais déjà que tu vas le retourner.
 
@@ -1987,7 +1992,7 @@ Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis :
 ## À lire aussi
 
 - [Planning blocus](https://speechsynthe.si/planning-blocus/) : trois semaines pour six cours, avec le test de deux minutes.
-- [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : ce qui vaut encore la peine la dernière soirée.
+- [Réviser en écoutant de la musique](https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/) : avec ou sans paroles, et quand couper le son.
 - [Apprendre en dormant](https://speechsynthe.si/apprendre-en-dormant/) : ce que le sommeil fait vraiment pour ta mémoire.
 
 [Écouter mon cours](https://speechsynthe.si/)
@@ -2001,7 +2006,7 @@ Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis :
 > Réviser à deux ou en groupe sans que la séance parte en discussion : chacun prépare seul, explique sans notes, interroge, puis note ce qui reste.
 
 Canonical: https://speechsynthe.si/reviser-en-groupe/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Deux heures à la bibliothèque avec ton groupe, trois cafés, le cours ouvert au milieu de la table… et en rentrant, tu serais incapable de dire ce que tu as appris de plus que seul.
 
@@ -2104,7 +2109,7 @@ Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis :
 > Ton résumé fait la moitié du cours ? Trier, écrire de mémoire, compléter, réciter : 4 étapes pour un résumé de cours qui sert vraiment à l’examen.
 
 Canonical: https://speechsynthe.si/resume-de-cours/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Trois heures sur un chapitre, quatre pages de résumé bien propres, et le lendemain tu ne sais plus en dire une phrase sans regarder. Tu n’as pas résumé ton cours : tu l’as recopié en plus court.
 
@@ -2202,6 +2207,107 @@ Comme tu veux pour l’étape 2, tant que le cours est fermé. Si tu veux écout
 - [Apprendre un cours par cœur](https://speechsynthe.si/apprendre-cours-par-coeur/) : pour les définitions et les listes à restituer mot pour mot.
 - [Planning blocus](https://speechsynthe.si/planning-blocus/) : trois semaines pour six cours, avec le test de deux minutes.
 - [Écouter ses cours](https://speechsynthe.si/ecouter-ses-cours/) : mettre un PDF ou un PowerPoint en audio, pas à pas.
+
+[Écouter mon cours](https://speechsynthe.si/)
+
+[Consulter le mode d’emploi](https://speechsynthe.si/#mode-emploi)
+
+---
+<!-- source: https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/ -->
+# Réviser en écoutant de la musique : avec ou sans paroles ?
+
+> Ta playlist t’aide ou te gêne ? Les paroles freinent la lecture et la mémoire, l’instrumental gêne peu. Ce qu’il faut écouter, et quand couper le son.
+
+Canonical: https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/
+Last updated: 2026-12-30
+
+Les écouteurs dans les oreilles, ta playlist en fond, le cours ouvert. Deux heures plus tard, tu as tourné quinze pages et tu connais toutes les paroles par cœur. Le cours, beaucoup moins.
+
+Tu te demandes si c’est la musique ou toi. La réponse courte : ça dépend surtout de ce que tu écoutes et de ce que tu fais pendant ce temps.
+
+## La réponse en un tableau
+
+Quoi écouter selon ce que tu fais pendant tes révisions
+
+| Ce que tu écoutes | Pendant que tu lis, apprends ou te testes | Pendant une tâche qui ne demande pas de lire |
+| --- | --- | --- |
+| Chansons avec paroles | À éviter : les mots chantés gênent la lecture et la mémoire | Pas de problème |
+| Musique sans paroles (instrumental, lo-fi, classique) | Gêne peu dans les études ; fais le test sur toi | Pas de problème |
+| Silence | Le meilleur choix pour un chapitre neuf et pour te tester | — |
+| Ton cours lu à voix haute | Non : ce sont des mots, comme des paroles | Oui : c’est là qu’il sert (trajet, marche, rangement) |
+
+Retiens surtout la première ligne : ce sont les mots qui gênent, pas la musique.
+
+## Pourquoi les paroles gênent, même dans une chanson que tu aimes
+
+Quand tu lis ou que tu apprends une liste, une partie de ta mémoire garde les mots « en attente », un peu comme si tu te les répétais dans ta tête. Des mots entendus, même sans y faire attention, entrent dans le même espace et brouillent ce que tu essaies de retenir.
+
+C’est ce qu’ont montré Salamé et Baddeley (1989) : des participants devaient retenir des suites de chiffres lus à l’écran, dans le silence ou avec de la musique en fond. La musique chantée gênait plus que la musique instrumentale, et dans une de leurs expériences, l’instrumental ne faisait pas significativement moins bien que le silence. Dans une autre, une voix qui parlait gênait encore plus que la musique instrumentale.
+
+Les études plus proches des révisions vont dans le même sens. Perham et Currie (2014) ont fait passer des tests de compréhension écrite à 30 étudiants de licence : ils réussissaient moins bien avec une chanson à paroles qu’en silence, que la chanson soit l’une de leurs préférées ou un morceau de thrash metal qu’ils n’aimaient pas. Avec de la musique sans paroles, la différence avec le silence n’était pas significative. Souza et Leal Barbosa (2023) ont testé la mémoire de mots, la mémoire d’images, la compréhension de lecture et le calcul : la musique à paroles faisait baisser les trois premiers, un peu mais de façon fiable ; la musique lo-fi sans paroles ne gênait ni n’aidait de façon claire.
+
+Le détail qui compte : dans cette dernière étude, la musique instrumentale était parfois perçue comme une aide, ce que les résultats ne montraient pas. Ton impression ne suffit pas : seul un test le dit.
+
+## Ce qu’on peut en faire, concrètement
+
+1. Chapitre neuf, exercices, questions sans tes notes : silence, ou bouchons d’oreilles si le lieu est bruyant. C’est le travail qui demande le plus de ta mémoire.
+2. Tu ne tiens pas dans le silence ? Musique sans paroles, volume bas, et une playlist que tu connais déjà, pour ne pas chercher la suivante toutes les deux minutes.
+3. Recopier un plan au propre, faire un schéma, classer tes notes : écoute ce que tu veux. Ces tâches demandent peu de lecture.
+4. Fais le test sur toi. Deux blocs de travail sur un chapitre de même difficulté, l’un avec ta musique, l’autre en silence. À la fin de chaque bloc, écris de mémoire ce que tu as retenu, puis compte. C’est ton résultat qui tranche, pas ton impression.
+5. Coupe le son quand tu te testes. À l’examen, il n’y aura pas ta playlist.
+
+## Le seul moment où écouter ton cours remplace la musique
+
+Il reste des heures où tu ne peux ni lire ni écrire : le bus, le train, la marche, la vaisselle, le rangement. D’habitude, c’est là que la playlist tourne. Ce sont aussi les heures où ton cours peut entrer par l’oreille.
+
+L’idée est simple : sur un chapitre que tu as déjà travaillé une fois, tu écoutes le texte lu à voix haute au lieu de ta musique. Tu ne fais rien d’autre qui demande des mots, donc rien ne vient se mettre en travers. Le soir, au bureau, tu te testes sur ce chapitre sans tes notes. L’écoute ne remplace pas ce test : elle te fait revoir la matière à un moment qui, sinon, serait perdu.
+
+C’est ce que fait speechsynthe.si : tu y déposes ton PDF ou ton PowerPoint (.pptx), ou tu colles ton texte, et une voix te le lit, à la vitesse que tu choisis, de 0,7× à 1,5×. C’est gratuit et sans compte. Tu peux télécharger le MP3 pour l’écouter hors ligne dans le bus, et enregistrer jusqu’à 20 cours sur ton appareil dans MES COURS (menu ⋯ en haut à droite, puis « Enregistrer ce cours »). Le pas à pas pour un cours entier est dans le guide écouter ses cours.
+
+Ce que le site ne fait pas : il lit ton texte mot pour mot, sans musique de fond, sans résumé ni quiz. Et ne l’écoute pas pendant que tu lis autre chose : une voix qui parle, c’est exactement ce qui gêne la lecture.
+
+[Écouter mon cours sur le trajet →](https://speechsynthe.si/)
+
+## Les 4 pièges
+
+1. Apprendre avec des paroles, puis se tester en silence en se croyant prêt. Tu as révisé avec un handicap que tu ne sentais pas.
+2. Croire que la musique classique rend plus intelligent. Sur la lecture, les études citées plus haut ne trouvent pas d’effet net de la musique sans paroles, ni dans un sens ni dans l’autre ; sur des suites de chiffres, Salamé et Baddeley la trouvent même plus gênante que le silence dans une de leurs expériences.
+3. Passer le temps de révision à choisir la playlist. Prépare-la avant, une fois pour toutes.
+4. Écouter son cours en lisant un autre cours. Deux textes en même temps, c’est le pire des deux mondes.
+
+## Questions fréquentes
+
+### Je n’arrive pas à réviser dans le silence total.
+
+Alors un fond sans paroles, à bas volume, ou un bruit régulier (pluie, ventilateur). Garde le silence pour le moment où tu te testes.
+
+### Et la musique classique ou le lo-fi ?
+
+Dans les études citées, la musique sans paroles gênait peu ou pas la lecture, sans l’aider non plus. Si elle t’aide à rester assis, garde-la.
+
+### Même une chanson que j’aime ?
+
+Oui. Dans l’étude de Perham et Currie, la chanson préférée gênait aussi, sans différence nette avec le morceau que les étudiants n’aimaient pas. Aimer une chanson ne rend pas ses paroles muettes.
+
+### Un podcast ou une vidéo en fond, c’est pareil ?
+
+Ce sont des mots, comme les paroles d’une chanson. Chez Salamé et Baddeley, une voix qui parlait gênait plus que la musique instrumentale. Garde-les pour les trajets.
+
+### Le site peut-il mettre une musique douce sous la voix ?
+
+Non. Il lit ton cours, rien d’autre. Si tu veux un fond musical, c’est l’heure de ta playlist, pas de ton cours.
+
+## Sources
+
+- [Salamé et Baddeley (1989)](https://doi.org/10.1080/14640748908402355) : « Effects of Background Music on Phonological Short-Term Memory », The Quarterly Journal of Experimental Psychology Section A, 41(1), 107-122.
+- [Perham et Currie (2014)](https://doi.org/10.1002/acp.2994) : « Does listening to preferred music improve reading comprehension performance? », Applied Cognitive Psychology, 28(2), 279-284.
+- [Souza et Leal Barbosa (2023)](https://doi.org/10.5334/joc.273) : « Should We Turn off the Music? Music with Lyrics Interferes with Cognitive Tasks », Journal of Cognition, 6(1), 24.
+
+## À lire aussi
+
+- [Comment se concentrer pour réviser](https://speechsynthe.si/se-concentrer-pour-reviser/) : blocs à durée fixe, vraies pauses, téléphone et sommeil.
+- [Écouter ses cours](https://speechsynthe.si/ecouter-ses-cours/) : mettre un PDF ou un PowerPoint en audio, pas à pas.
+- [Transformer un cours en audio](https://speechsynthe.si/cours-en-podcast/) : podcast IA ou cours lu : ce que chacun change pour réviser.
 
 [Écouter mon cours](https://speechsynthe.si/)
 

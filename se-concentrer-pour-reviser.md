@@ -3,7 +3,7 @@
 > Tu relis la même page depuis une heure ? Blocs à durée fixe, vraies pauses, téléphone, sommeil : 4 règles pour rester concentré pendant ta session.
 
 Canonical: https://speechsynthe.si/se-concentrer-pour-reviser/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 22 h. Tu lis la même page pour la troisième fois, et tu serais incapable de dire ce qu’elle raconte. Ton téléphone est posé à côté du cours, écran vers le bas, et tu sais déjà que tu vas le retourner.
 
@@ -94,7 +94,7 @@ Le texte est lu sur ton appareil. Deux exceptions, seulement si tu les choisis :
 ## À lire aussi
 
 - [Planning blocus](https://speechsynthe.si/planning-blocus/) : trois semaines pour six cours, avec le test de deux minutes.
-- [Réviser la veille d’un examen](https://speechsynthe.si/reviser-veille-examen/) : ce qui vaut encore la peine la dernière soirée.
+- [Réviser en écoutant de la musique](https://speechsynthe.si/reviser-en-ecoutant-de-la-musique/) : avec ou sans paroles, et quand couper le son.
 - [Apprendre en dormant](https://speechsynthe.si/apprendre-en-dormant/) : ce que le sommeil fait vraiment pour ta mémoire.
 
 [Écouter mon cours](https://speechsynthe.si/)

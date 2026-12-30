@@ -3,7 +3,7 @@
 > Ton résumé fait la moitié du cours ? Trier, écrire de mémoire, compléter, réciter : 4 étapes pour un résumé de cours qui sert vraiment à l’examen.
 
 Canonical: https://speechsynthe.si/resume-de-cours/
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 
 Trois heures sur un chapitre, quatre pages de résumé bien propres, et le lendemain tu ne sais plus en dire une phrase sans regarder. Tu n’as pas résumé ton cours : tu l’as recopié en plus court.
 
