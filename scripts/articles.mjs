@@ -1647,7 +1647,7 @@ export const ARTICLES = [{
   navLabel: "Réviser en musique",
   description: "Ta playlist t’aide ou te gêne ? Les paroles freinent la lecture et la mémoire, l’instrumental gêne peu. Ce qu’il faut écouter, et quand couper le son.",
   published: "2026-12-30",
-  updated: "2026-12-30",
+  updated: "2027-01-01",
   tocTitle: "Dans cette page",
   intro: "Les écouteurs dans les oreilles, ta playlist en fond, le cours ouvert. Deux heures plus tard, tu as tourné quinze pages et tu connais toutes les paroles par cœur. Le cours, beaucoup moins.",
   premise: "Tu te demandes si c’est la musique ou toi. La réponse courte : ça dépend surtout de ce que tu écoutes et de ce que tu fais pendant ce temps.",
@@ -1707,7 +1707,7 @@ export const ARTICLES = [{
       paragraphs: [
         "Il reste des heures où tu ne peux ni lire ni écrire : le bus, le train, la marche, la vaisselle, le rangement. D’habitude, c’est là que la playlist tourne. Ce sont aussi les heures où ton cours peut entrer par l’oreille.",
         "L’idée est simple : sur un chapitre que tu as déjà travaillé une fois, tu écoutes le texte lu à voix haute au lieu de ta musique. Tu ne fais rien d’autre qui demande des mots, donc rien ne vient se mettre en travers. Le soir, au bureau, tu te testes sur ce chapitre sans tes notes. L’écoute ne remplace pas ce test : elle te fait revoir la matière à un moment qui, sinon, serait perdu.",
-        "C’est ce que fait [speechsynthe.si](/) : tu y déposes ton PDF ou ton PowerPoint (.pptx), ou tu colles ton texte, et une voix te le lit, à la vitesse que tu choisis, de 0,7× à 1,5×. C’est gratuit et sans compte. Tu peux télécharger le MP3 pour l’écouter hors ligne dans le bus, et enregistrer jusqu’à 20 cours sur ton appareil dans MES COURS (menu ⋯ en haut à droite, puis « Enregistrer ce cours »). Le pas à pas pour un cours entier est dans le guide [écouter ses cours](/ecouter-ses-cours/).",
+        "Pour le faire, dépose le PDF ou le PowerPoint (.pptx) du chapitre sur [speechsynthe.si](/), ou colle son texte, puis télécharge le MP3 : il s’écoute sans connexion dans ton lecteur audio habituel, à la place d’un album. Choisis la vitesse avant de le télécharger, entre 0,7× et 1,5× : plus lent pour un chapitre dense, plus vite pour un chapitre que tu connais déjà, et le fichier la garde. Le site est gratuit et ne demande aucun compte. Le pas à pas pour un cours entier est dans le guide [écouter ses cours](/ecouter-ses-cours/).",
         "Ce que le site ne fait pas : il lit ton texte mot pour mot, sans musique de fond, sans résumé ni quiz. Et ne l’écoute pas pendant que tu lis autre chose : une voix qui parle, c’est exactement ce qui gêne la lecture."
       ],
       cta: "Écouter mon cours sur le trajet"

@@ -3,7 +3,7 @@
 > Réviser à deux ou en groupe sans que la séance parte en discussion : chacun prépare seul, explique sans notes, interroge, puis note ce qui reste.
 
 Canonical: https://speechsynthe.si/reviser-en-groupe/
-Last updated: 2026-12-30
+Last updated: 2027-01-01
 
 Deux heures à la bibliothèque avec ton groupe, trois cafés, le cours ouvert au milieu de la table… et en rentrant, tu serais incapable de dire ce que tu as appris de plus que seul.
 
